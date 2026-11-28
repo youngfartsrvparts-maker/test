@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T04:33:07.139514+00:00",
+  "generated_at": "2026-11-28T13:35:40.648267+00:00",
   "league_id": "1388315713940262912",
-  "count": 8,
+  "count": 7,
   "players": [
     {
       "player_id": "8408",
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 12595,
-      "drops_24h": 13805,
+      "adds_24h": 11950,
+      "drops_24h": 14075,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 13660,
-      "drops_24h": 18160,
+      "adds_24h": 13190,
+      "drops_24h": 18325,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 8130,
-      "drops_24h": 31818,
+      "adds_24h": 7722,
+      "drops_24h": 31998,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -162,10 +162,10 @@
         "home": "CLE",
         "away": "LV",
         "spread": 4.5,
-        "total": 39.5,
+        "total": 38.5,
         "opponent": "CLE",
         "home_game": false,
-        "implied_team_points": 22.0
+        "implied_team_points": 21.5
       }
     },
     {
@@ -199,39 +199,6 @@
         "opponent": "WAS",
         "home_game": true,
         "implied_team_points": 24.0
-      }
-    },
-    {
-      "player_id": "13346",
-      "name": "Denzel Boston",
-      "pos": "WR",
-      "team": "CLE",
-      "depth": 1,
-      "injury": "Questionable",
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": null,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 12,
-        "date": "2026-11-29",
-        "time": "20:20",
-        "home": "CLE",
-        "away": "LV",
-        "spread": 4.5,
-        "total": 39.5,
-        "opponent": "LV",
-        "home_game": true,
-        "implied_team_points": 17.5
       }
     },
     {
