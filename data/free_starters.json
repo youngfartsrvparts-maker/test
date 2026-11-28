@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:35:40.648267+00:00",
+  "generated_at": "2026-11-28T21:19:07.719640+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11950,
-      "drops_24h": 14075,
+      "adds_24h": 10265,
+      "drops_24h": 12220,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 13190,
-      "drops_24h": 18325,
+      "adds_24h": 8805,
+      "drops_24h": 16095,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -129,10 +129,10 @@
         "home": "LAC",
         "away": "NE",
         "spread": -3.0,
-        "total": 34.5,
+        "total": 35.5,
         "opponent": "LAC",
         "home_game": false,
-        "implied_team_points": 15.8
+        "implied_team_points": 16.2
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7722,
-      "drops_24h": 31998,
+      "adds_24h": 5232,
+      "drops_24h": 27468,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
