@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -53,9 +53,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -30.4,
     "kickoff_utc": "2026-11-27T20:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -69,9 +69,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -51.3,
+    "hours_to_lock": -56.4,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -85,7 +85,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -101,9 +101,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -117,9 +117,9 @@
   {
     "player_id": "4177",
     "name": "Mack Hollins",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 23.8,
+    "hours_to_lock": 18.7,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -133,44 +133,25 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 24.1,
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 19.0,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 66,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "49ers’ George Kittle doesn’t hold back on Brock Purdy expectations for 2026 - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWdNOUlacnN0cU5oR2JCX01uZUo3ZXVVcjZmX3RIcmpnLTlWdlZpaG11ZERsX2FpSnBPWWZCYkFPVFVTSUFfTm54QmxQV1NfT1R0aFFhbVFkOWhIZVBQbFpNMGNkVzdYTVNOMWtoX2NIOXdUNmpaOXE3NjZkTnBibldaYmNJdE5oY0llRVB3?oc=5",
-        "published": "2026-11-28T17:49:56+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
-        "published": "2026-11-28T09:42:50+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers share encouraging George Kittle update ahead of Week 1 vs. Rams - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG5rZ3ZVRkV0NzJSUDFVcHU3UG16aDFqclV6R0ctRndFVkFUZ0ZMT2NqV2pYdmtKM0JzT1JvM0NJVzh3bWNDaXp1Z0pqRGxNNVZwZzFVY3hSUUJkeXNRdVAwRDRpWWVwaDA1OFlhSko4czNobjJOT2lwS3M0aTVfcTZ1MzJjTF90TG50OQ?oc=5",
-        "published": "2026-11-28T06:23:17+00:00",
-        "source": "49ers Webzone"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 51.9,
+    "hours_to_lock": 46.9,
     "kickoff_utc": "2026-12-01T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -184,9 +165,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -47.8,
+    "hours_to_lock": -52.9,
     "kickoff_utc": "2026-11-26T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -200,9 +181,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -51.3,
+    "hours_to_lock": -56.4,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -216,9 +197,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -232,9 +213,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -248,9 +229,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 23.8,
+    "hours_to_lock": 18.7,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -301,9 +282,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.7,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -317,39 +298,21 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-11-28T21:19:05.411467+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 24.1,
+    "generated_at": "2026-11-29T02:23:12.550077+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 19.0,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 73,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "How to watch San Francisco 49ers vs Seattle Seahawks NFL game LIVE: NFC West-leading 49ers look to overpower Super Bowl champs, online streams, TV channels, and kick-off time - Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEhna2JibkpjRFh5YmFwaDBHWTl6WlczOXVyVmJOU2FtTkJXcTlGVnpqdl9qYUdLYUJMeG91Z0xwb1pUNTBhU0V2MnRZWlBCdVNQamNGLXdTU3FaaDZhOW9yMWxZUEgzVWh0Y2JUUkNnWF9GMFppQ1pfREQtcnA5NF9Wb1Axd2dMODlzdk5VeGd5QUZjVmI4anowOUlJbEdDelRyek5FY0lCY0w5N2J0SVFsM1FjQzdTQWR1cnJreUl4UQ?oc=5",
-        "published": "2026-11-28T03:19:52+00:00",
-        "source": "Goal.com"
-      },
-      {
-        "title": "San Francisco 49ers Roster 2026 - A to Z Sports",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhN2lqWDZVN3ZWZVhJeW5hOGwwRWZ6Mk53MGhRb1JoT0dXYk1ZVzlLQlRxbk1pWVZIckM3QkxGNWJKVzNseXdrUTdLeTNJcngwN1ZMY2twRnQzMDFJV2JjYnJpNVpGNmZ1VW1FV1Nn?oc=5",
-        "published": "2026-11-27T09:02:14+00:00",
-        "source": "A to Z Sports"
-      },
-      {
         "title": "San Francisco 49ers Depth Chart 2026 (Week 12) - A to Z Sports",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
         "published": "2026-11-27T08:00:56+00:00",
-        "source": "A to Z Sports"
-      },
-      {
-        "title": "San Francisco 49ers Injury Report Week 11 - A to Z Sports",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSTA5R25HNmczTVV1ZXFnRFpPTmsxc3hzQTVXM2RtVE5zZXJKMFZWSXBuOFF4TWlQWXN4YWFHdHEyd2hMUzBwUExxNE40dkZxclRwcmpFOFFWS3Ytb0FreTd5S0lfbE5VT3Y3N1FOWW4?oc=5",
-        "published": "2026-11-26T02:24:35+00:00",
         "source": "A to Z Sports"
       }
     ],
