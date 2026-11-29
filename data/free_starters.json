@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:23:15.021017+00:00",
+  "generated_at": "2026-11-29T10:44:53.272652+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 6185,
-      "drops_24h": 6710,
+      "adds_24h": 5785,
+      "drops_24h": 5800,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5420,
-      "drops_24h": 8835,
+      "adds_24h": 5215,
+      "drops_24h": 7710,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 4926,
-      "drops_24h": 14982,
+      "adds_24h": 5082,
+      "drops_24h": 12480,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -186,7 +186,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 0,
+      "adds_24h": 2584,
       "drops_24h": 0,
       "next_game": {
         "week": 12,
@@ -227,11 +227,11 @@
         "time": "13:00",
         "home": "IND",
         "away": "NYG",
-        "spread": -5.5,
+        "spread": -4.5,
         "total": 41.5,
         "opponent": "NYG",
         "home_game": true,
-        "implied_team_points": 23.5
+        "implied_team_points": 23.0
       }
     }
   ],
