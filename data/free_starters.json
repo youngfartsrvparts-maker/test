@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:44:53.272652+00:00",
+  "generated_at": "2026-11-29T18:53:35.912986+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5785,
-      "drops_24h": 5800,
+      "adds_24h": 12395,
+      "drops_24h": 13095,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5215,
-      "drops_24h": 7710,
+      "adds_24h": 11420,
+      "drops_24h": 18380,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -63,10 +63,10 @@
         "home": "ARI",
         "away": "WAS",
         "spread": -6.5,
-        "total": 41.5,
+        "total": 42.5,
         "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 24.0
+        "implied_team_points": 24.5
       }
     },
     {
@@ -129,10 +129,10 @@
         "home": "LAC",
         "away": "NE",
         "spread": -3.0,
-        "total": 35.5,
+        "total": 36.5,
         "opponent": "LAC",
         "home_game": false,
-        "implied_team_points": 16.2
+        "implied_team_points": 16.8
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5082,
-      "drops_24h": 12480,
+      "adds_24h": 15810,
+      "drops_24h": 27558,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -162,10 +162,10 @@
         "home": "CLE",
         "away": "LV",
         "spread": 6.0,
-        "total": 38.5,
+        "total": 37.5,
         "opponent": "CLE",
         "home_game": false,
-        "implied_team_points": 22.2
+        "implied_team_points": 21.8
       }
     },
     {
@@ -186,7 +186,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 2584,
+      "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
         "week": 12,
@@ -195,10 +195,10 @@
         "home": "ARI",
         "away": "WAS",
         "spread": -6.5,
-        "total": 41.5,
+        "total": 42.5,
         "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 24.0
+        "implied_team_points": 24.5
       }
     },
     {

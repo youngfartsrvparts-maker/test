@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T10:44:49.857113+00:00",
+  "generated_at": "2026-11-29T18:53:31.841536+00:00",
   "season": "2025",
-  "missing_count": 736,
+  "missing_count": 732,
   "players": [
     {
       "player_id": "11533",
@@ -100,15 +100,6 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11439",
-      "name": "Jaleel McLaughlin",
-      "pos": "RB",
-      "team": "CLE",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -404,15 +395,6 @@
       "name": "Jayden Reed",
       "pos": "WR",
       "team": "GB",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11311",
-      "name": "Jason Brownlee",
-      "pos": "WR",
-      "team": "TEN",
       "sleeper_gsis_id": null,
       "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
@@ -721,15 +703,6 @@
       "team": "NE",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "6768",
-      "name": "Tua Tagovailoa",
-      "pos": "QB",
-      "team": "ATL",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -1304,6 +1277,15 @@
       "name": "Myles Montgomery",
       "pos": "RB",
       "team": "NE",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13744",
+      "name": "Cameron Ross",
+      "pos": "WR",
+      "team": "KC",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -2020,15 +2002,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "11644",
-      "name": "Cody Schrader",
-      "pos": "RB",
-      "team": "DEN",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "6465",
       "name": "Thomas Ives",
       "pos": "WR",
@@ -2410,7 +2383,7 @@
       "player_id": "7946",
       "name": "Jack Stoll",
       "pos": "TE",
-      "team": "SF",
+      "team": "LAR",
       "sleeper_gsis_id": null,
       "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
@@ -3178,15 +3151,6 @@
       "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "7039",
-      "name": "Cody White",
-      "pos": "WR",
-      "team": "LV",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6630,16 +6594,16 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1633
+      "gsis": 1618
     },
     "2024": {
-      "gsis": 1593
+      "gsis": 1585
     },
     "2025": {
-      "gsis": 1482
+      "gsis": 1477
     },
     "2026": {
-      "gsis": 878
+      "gsis": 875
     }
   }
 }

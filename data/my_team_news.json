@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,17 +18,41 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 86,
+    "confidence": 95,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
     "headlines": [
+      {
+        "title": "Jaguars RB Depth Chart Has Opening After Bhayshul Tuten Injury - SSBCrack",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmdTczBUb1RmQnBhcWhPZVN5Q2hYVGJrYW55TzAwZU1HcGRQcDB1Wm5UbU1pUjlsUjFZZXc4cjhGZmRiSHd1M0h0a2NUdlZPMHZmWjFsTjNFczBiRE1Mb1EtVXF3VVhDQ0x0NGh3VVFBWU1FaVRudzdoY3lFNDV2eG0yRFNFR1o1N2IzZHZoZTNtcGs?oc=5",
+        "published": "2026-11-29T18:46:13+00:00",
+        "source": "SSBCrack"
+      },
+      {
+        "title": "Jaguars Get Brutal Bhayshul Tuten, Parker Washington Injury News - Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2hsVUFleWRpd2liUUpfVkZqSTVWcnJPcEZvZXF2RVVOcUxZYkJXRUs0bjV0YXZGX1BBSGl1NVJXeUtOWk1IN1NFVFRCZGVMNUkxZ0g1c2xyVUJ3NkcwdF9ESHBMNjdvQW5SeXFsVWN0aE1teVliQW1jZUdXdWFLWFF2VzdEVmlHcmI4VERfWVl1MzVzZTVGblc0anJVaTdvMWtxNU9R?oc=5",
+        "published": "2026-11-29T17:50:59+00:00",
+        "source": "Heavy.com"
+      },
+      {
+        "title": "Week 12 NFL live updates, injury news, schedule: Jaguars' Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWUg2OW93QkZqaEV4dGhfM01aSm4tTTNwRE8tYXlRMGRTc2o3MWNzVUhuSnl3blFBUHpQLTQzOTA3STZfbWxjN3JYWHF5dE9MNi04?oc=5",
+        "published": "2026-11-29T15:14:04+00:00",
+        "source": "شبكة تواصل الإخبارية"
+      },
+      {
+        "title": "Jaguars RB Depth Chart Has Opening After Bhayshul Tuten Injury - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGtvV21rSFRNZjQtUF9pd05QcnEwLWlBc3R3c290YlJNOVJtNVZXRlg5MVp0alFFby1wN3RaU0MwV2JaaGdEZUZYdnp1RDhQQkU2QW05Y1dJRjZVYWs3ZHp2RWRQb19YSlJQVHV6dEFPckxHcU5JSDBocnN3UGZWQVQ2X3Rva2laSC1j?oc=5",
+        "published": "2026-11-29T14:14:44+00:00",
+        "source": "Yahoo Sports"
+      },
       {
         "title": "11 players on Jaguars Week 12 injury report, including Bhayshul Tuten - Jaguars Wire",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX292YzVyN0xtTTBxZFd2SzU5NE83WW5zUGZ3RUhibXlEbnpJTlVsaW1tTTlVVFJjYUhTMXVQdlpnWEwwZ2Z3LXdIZGpaWlg4SmE0d3VhbXQyWjhRbjFLcEN0SVQwc1E2c3ZBZUtpN1JydnkwRGhXNERFMmYzVWpGbG0yUmZrOTltTEMtQVBSNHZmd3JXZi1FVTVKSHpGSWpvOG9OM3RzR0p0VmN3X0NBM2ROclpvVUp0S0hBc2NCTUxsX2daQkRwVHZ0SVEzRkNP?oc=5",
@@ -40,22 +64,16 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd05Ha0RWSm01Y28wTFpqamZ3Zm9LVFd6SHhDTVVxNUlORzBvcGxsZm5HTl92OGc3akkyNlpsNEx0alFUQTNVYUR3UWxTU3NVc1owQWFLa1dIT1FyM2hoaTNrOXBvc2ZVLVNUVnFTZVZUOV9QUFlJbXF1TVRnc2ZiZkQ3RkpONlBGUG1uY2QxMFpHQkpiRVdKb3ZOelNPUExCSzJJU1RsLTVUTnQySkhCMXlDOE1xdVVuWHc?oc=5",
         "published": "2026-11-25T21:45:20+00:00",
         "source": "Sports Illustrated"
-      },
-      {
-        "title": "Jaguars injury report: Bhayshul Tuten misses practice Wednesday - FL Times-Union",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOemFOZ2JWSk90QUhkZ1ZGT2U0ODRJaHZqQk1EZFJxb2tIdFo2Mmh5NkJJa3RHNjBETU05VF9VZ092MXBsc1RVNkE1Q25XUWQyVHRIemJETHQ1RTVvemE4cTNZN2JvT2JvRmk2RmdKRUk0dGd0S2JtbUFUSVJ5YnNSNVpGbXY0U3haR3JOWV9xYWlFTlNqUU0taE1MaXZBYTh5TXBuRGE0RnRmanJBTm5sNUZDN052ZVhEb3JhQnRTYk1aT2pxOVpaSE16Yw?oc=5",
-        "published": "2026-11-25T21:28:11+00:00",
-        "source": "FL Times-Union"
       }
     ],
-    "reason": "Sleeper injury/practice status is the main signal."
+    "reason": "Week 12 NFL live updates, injury news, schedule: Jaguars' Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns - شبكة تواصل الإخبارية"
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -38.7,
+    "hours_to_lock": -46.9,
     "kickoff_utc": "2026-11-27T20:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -69,9 +87,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -64.7,
+    "hours_to_lock": -72.9,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -85,7 +103,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -101,9 +119,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -117,9 +135,9 @@
   {
     "player_id": "4177",
     "name": "Mack Hollins",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 2.2,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -133,9 +151,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.7,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 2.5,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -162,9 +180,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 38.5,
+    "hours_to_lock": 30.4,
     "kickoff_utc": "2026-12-01T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -178,9 +196,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -61.2,
+    "hours_to_lock": -69.4,
     "kickoff_utc": "2026-11-26T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -194,9 +212,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -64.7,
+    "hours_to_lock": -72.9,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -210,9 +228,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -226,9 +244,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -242,9 +260,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 2.2,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -295,9 +313,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.3,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -0.9,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -311,22 +329,34 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-11-29T10:44:50.911862+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.7,
+    "generated_at": "2026-11-29T18:53:33.190644+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 2.5,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 80,
+    "confidence": 87,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
       {
+        "title": "Seattle Seahawks @ San Francisco 49ers odds, predictions and betting tips - Back the Under in a Defensive Slugfest - talkSPORT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0NHOFpGS0Z2bFBhQjFfbWNVWDZTaUQ0N3lYaXVRSmEzUFJsRXlMZ2xEMjFZNkdIdkZydlJNMDlKNERpNzVyMmtJTUdDVWpPSzMtS3htTkZYTEZUcHA5X2sxT3ZRM3FKT2w2ZE94OVJFdFlBQ2dhelNVRXJRNWx4aXZzUUtISjZoTVA3bzhnRGo1NXdOV08wa3hEY0FZY3RqbEZTV25ZdHl1R1QwRDFfbGszNHR4Rkk?oc=5",
+        "published": "2026-11-29T09:00:00+00:00",
+        "source": "talkSPORT"
+      },
+      {
         "title": "Seattle Seahawks at San Francisco 49ers - Where to Watch, Stream Info, TV Channel, and Live Updates (November 29, 2026) - Fubo",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVl4NWY0X2RVQXNUb2J2TE1BeDJQZFZoUkZkRm5WZDhLampsSmx2S2luQTBDUXNXV01iT2NWdnV1QVgxRGE0YXJzVVNLdHQxTmxacUJTaUxnMWxTcHhRZFRMOElDd0lnY0pxX3p1QzRmRGxiWnd5WlRXYkpQbU1tczNCaF9oMENHcFEzWk5mQVN4UWN3UE5OLUhkeWo5LVV2M3kyRnUzTGZJYkhoek9RenEzX0dwR1RtTWNSNHVhYUp1M0xhM3FZWHVOWHJWRE5VeDVpbWhVc0o?oc=5",
         "published": "2026-11-29T07:47:24+00:00",
         "source": "Fubo"
+      },
+      {
+        "title": "49ers Make a Series of Moves Ahead of #SEAvsSF - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93SGFBYzNlOWpyQ1F1dnlFSlM1Vy1Yd3F1b1R6Tk5ZVkJZYms5Mm1WOE83c05nTTVrMmwtblhaRWNkMTAyWVloT3VKUTNxQ2stQVNnQjFlVndDXzlzUW84NnVvUlRRUkQ4ZnJKcXMyQlNEWkJKQ1Y0SjJWcVg?oc=5",
+        "published": "2026-11-28T21:28:28+00:00",
+        "source": "San Francisco 49ers"
       },
       {
         "title": "How to watch San Francisco 49ers vs Seattle Seahawks NFL game LIVE: NFC West-leading 49ers look to overpower Super Bowl champs, online streams, TV channels, and kick-off time - Goal.com",
@@ -344,12 +374,6 @@
         "title": "San Francisco 49ers Roster 2026 - A to Z Sports",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhN2lqWDZVN3ZWZVhJeW5hOGwwRWZ6Mk53MGhRb1JoT0dXYk1ZVzlLQlRxbk1pWVZIckM3QkxGNWJKVzNseXdrUTdLeTNJcngwN1ZMY2twRnQzMDFJV2JjYnJpNVpGNmZ1VW1FV1Nn?oc=5",
         "published": "2026-11-27T09:02:14+00:00",
-        "source": "A to Z Sports"
-      },
-      {
-        "title": "San Francisco 49ers Depth Chart 2026 (Week 12) - A to Z Sports",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
-        "published": "2026-11-27T08:00:56+00:00",
         "source": "A to Z Sports"
       }
     ],
