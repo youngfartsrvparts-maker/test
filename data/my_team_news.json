@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -7.0,
+    "hours_to_lock": -15.5,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -20,12 +20,6 @@
         "source": "Heavy.com"
       },
       {
-        "title": "Jaguars RB Depth Chart Has Opening After Bhayshul Tuten Injury - SSBCrack",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmdTczBUb1RmQnBhcWhPZVN5Q2hYVGJrYW55TzAwZU1HcGRQcDB1Wm5UbU1pUjlsUjFZZXc4cjhGZmRiSHd1M0h0a2NUdlZPMHZmWjFsTjNFczBiRE1Mb1EtVXF3VVhDQ0x0NGh3VVFBWU1FaVRudzdoY3lFNDV2eG0yRFNFR1o1N2IzZHZoZTNtcGs?oc=5",
-        "published": "2026-11-29T18:46:13+00:00",
-        "source": "SSBCrack"
-      },
-      {
         "title": "Week 12 NFL live updates, injury news, schedule: Jaguars' Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns - شبكة تواصل الإخبارية",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWUg2OW93QkZqaEV4dGhfM01aSm4tTTNwRE8tYXlRMGRTc2o3MWNzVUhuSnl3blFBUHpQLTQzOTA3STZfbWxjN3JYWHF5dE9MNi04?oc=5",
         "published": "2026-11-29T15:14:04+00:00",
@@ -38,10 +32,22 @@
         "source": "Yahoo Sports"
       },
       {
+        "title": "Jaguars Make Final Decision on Bhayshul Tuten Ahead of Week 12 Match - Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUdyYUl5cWR3YUtMMm9lUGU1cERiRXVidE8tSDBKS2xscTJjN3A1enkyMjltRS1ybjVuNTF5WmhPMTh4a3FMZDlIc1V3cW53Nm9sSnpaRUgwYXduN25RUUJWeUxrOEZKa3dLNlNrNGxSYXRPVHZJQVVielFKbkVjSHhjOENXN25RWlBJdGhKNmxfVnJQSWdRLTllSDNVLU1rVlRpYg?oc=5",
+        "published": "2026-11-27T21:50:44+00:00",
+        "source": "Heavy.com"
+      },
+      {
         "title": "Jaguars unclear about Bhayshul Tuten’s injury status with Parker Washington already ruled out - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzhSRkxuZ3FQZWNjSDdHbGtQSUtORGdKalZVSHM2akNBNmxwajNFaFRQb0l0UHctaWRjTFk2UTQxWGNVcEFRRXJHdmRQX2JuNVZuR0lXcWZUaUVQU0xZSHg1cHJ3ellMSGZ5bGlKcGFXczg3ZnBMUGxfSVE4SnB6dFh1ZnFoSmdsenFhUUF0Tllabktj?oc=5",
         "published": "2026-11-27T19:48:32+00:00",
         "source": "Yahoo Sports"
+      },
+      {
+        "title": "Jaguars’ Bhayshul Tuten Injury News Leaves Uncertainty Before Week 12 - Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZURqMkdSSXJXVmlmZTZxUTdXclktR3FFMzVKT2FaUnJxOVkyQnQtZHRpdU9GRGtqWC10bFRxVXI0Tm11M3otV1ZuRmZzOWNPWFQyb1kwR0IxMVlPVzFlUDlLTlVua3dFZFZiWnV1aE5MUi1qRG41SDZjNUtjRFRxMF9tM2RYd0pCbUVXaWhnVkNpZTVWR1FnaDRUcXRSRHh6UU84X3ExMHhYRmh3WGJCMHJ3?oc=5",
+        "published": "2026-11-27T17:37:29+00:00",
+        "source": "Heavy.com"
       }
     ],
     "reason": "Week 12 NFL live updates, injury news, schedule: Jaguars' Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns - شبكة تواصل الإخبارية"
@@ -49,9 +55,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -53.0,
+    "hours_to_lock": -61.5,
     "kickoff_utc": "2026-11-27T20:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -65,9 +71,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -79.0,
+    "hours_to_lock": -87.5,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -81,7 +87,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -97,9 +103,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -7.0,
+    "hours_to_lock": -15.5,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -113,32 +119,38 @@
   {
     "player_id": "4177",
     "name": "Mack Hollins",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -3.9,
+    "hours_to_lock": -12.4,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
-    "score": 0,
-    "model_modifier": 0.0,
-    "confidence": 52,
-    "label": "No material negative news found",
+    "score": -1,
+    "model_modifier": -0.25,
+    "confidence": 59,
+    "label": "Some availability risk",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "Mack Hollins exits Patriots vs. Chargers with ankle injury - Pats Pulpit",
+        "title": "Mack Hollins gives positive update after exiting Patriots vs. Chargers - Pats Pulpit",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDV2eEVFcVhFZUVpN2p3OU4wSmFQOTlhaU9kSno4TGVlalRWZ1dfekVhLTQyVUkzMnVxbkZBZ2pxWWhpaHdSSi1SbjFSOVM2a2Y1SzNvSWU2SHluWV92SXJ0aW9vcmtfNVpEVmdEemZPbnpTZHlzbEdDR0NxbFRXRWNUQkplanllT2NnQTB4aGptTVVMSFdqcWMyUi0tbDVYb1EyNmR6M0gwU0hubVQ5N1d2ZmVWOERJczk3cXV4YmFHdlgyTThzcDVGVDIydw?oc=5",
-        "published": "2026-11-29T23:59:05+00:00",
+        "published": "2026-11-30T02:53:00+00:00",
         "source": "Pats Pulpit"
+      },
+      {
+        "title": "Patriots | Mack Hollins questionable to return with ankle injury after getting rolled up - Fantasy Guru",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGl4clVDZFVTTVpUcEw2bHBUT2ZCNFVKVFdqRVdGdHZGT0F6VDhLeG5xLXhhOFRIQ3lwcEE0T2VTUGRfUHdVVHlLaVpXQ0s4eVVNRzBINlVtMnM3Ny1fSzV3eHZpd0FtMVk1ZElYYVFYTG5DQmYybnJDN3plcDFURlNrVnZPbWFQUWNkQmpYSTEwRGtRQk45VVkxWVg2cmVJOUlVbFJjZ05OcXpka1RaT00zYnA?oc=5",
+        "published": "2026-11-30T01:02:37+00:00",
+        "source": "Fantasy Guru"
       }
     ],
-    "reason": "No material roster-specific risk headline found in the last 3 days."
+    "reason": "Patriots | Mack Hollins questionable to return with ankle injury after getting rolled up - Fantasy Guru"
   },
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -3.6,
+    "hours_to_lock": -12.0,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -152,9 +164,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 24.3,
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 15.8,
     "kickoff_utc": "2026-12-01T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -168,9 +180,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -75.5,
+    "hours_to_lock": -84.0,
     "kickoff_utc": "2026-11-26T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -184,9 +196,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -79.0,
+    "hours_to_lock": -87.5,
     "kickoff_utc": "2026-11-26T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -200,9 +212,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -7.0,
+    "hours_to_lock": -15.5,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -216,9 +228,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -7.0,
+    "hours_to_lock": -15.5,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -232,13 +244,13 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -3.9,
+    "hours_to_lock": -12.4,
     "kickoff_utc": "2026-11-29T21:05:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 79,
+    "confidence": 93,
     "label": "Negative availability signal",
     "injury": "IR",
     "practice": null,
@@ -248,6 +260,18 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejJDcGxEWHZEcVBCRHY3LWJVcThNMXE5cVZkc3VOSG9UdmtrUXdBNlYwWkJXX3JWdjFQM2xRU2hHQ3ctcURicVFNWnB3LVV5S2R3Y05iYlUtWXBqUng3YVh2N3hSNl9YcUZQZk5PVzNJZk5hYm43c3JDWFBzZ3RkSVp3SDdPQjdjXzdyd21TZjZFS2pvS0pXT2Jn0gGfAUFVX3lxTE85RmJIaWNWTFdibkdjVzNBNDBva0VLSVZvN3RVSDI5N1lUR2tzUHFOWXFTN0otRkVDckJuYy1YcWxCcW5zeHhfTkVSSXJvSmZIdkVHdkplQjEzaWdVV3Z4Q1lKX1dlaW9jMldibGN6Z3FXemJMd2FKcERIVXR5N2FOS3daa0JtczRNWEtkMEVmcWNKVTNCclJCS0dza3NpYw?oc=5",
         "published": "2026-11-26T23:33:00+00:00",
         "source": "FantasyPros"
+      },
+      {
+        "title": "Romeo Doubs Injury: Estimated as limited Thursday - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakpMVXk5aTBHVTA3djZfRTVDMHlBRDRockdlcEd6QkhDS2FsLXhkdmJ2N2V3TExZQjdRLXVweEhIZGlESi1xV1IwWkdBQnM2UUQ3dWllejhVNGJYenRfWk5MLTk1WWYza0pRMk95eUZ6S0ptbFE1M0ZabGY4dG5lQVk5NHZ1R2NuSnBuSWpBWkxySXRrUXZsVTdaeldWMlpZ?oc=5",
+        "published": "2026-11-26T22:41:24+00:00",
+        "source": "RotoWire"
+      },
+      {
+        "title": "Patriots' Romeo Doubs: Estimated as limited Thursday - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdExNbVhSMVFtbDV4d0hzbzVnbUxlRjIxSU4tbmdrd0VHLXhQdEk3QjEtNjgzQkJ6NmVQWFk2OUJ3cWNXaTlHQmR4RGhfVF9CLURQVjdHNnJqRmp2Y1BWRXFBTXZRam55aWFTdDAyMmVtV3pjWlFRYTM5TzZMUVQ5WmxxdjdRTV8tSlJrZWk5b1VBWFdISnRZOFdJcGlYV0NW?oc=5",
+        "published": "2026-11-26T22:41:24+00:00",
+        "source": "CBS Sports"
       },
       {
         "title": "Romeo Doubs a limited participant Thursday - Yahoo Sports",
@@ -261,9 +285,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -7.0,
+    "hours_to_lock": -15.5,
     "kickoff_utc": "2026-11-29T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -277,17 +301,30 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-11-30T00:58:05.231157+00:00",
+    "generated_at": "2026-11-30T09:27:30.330802+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -3.6,
+    "hours_to_lock": -12.0,
     "kickoff_utc": "2026-11-29T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 59,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "San Francisco 49ers’ DeForest Buckner Suffers Injury Against Seahawks - Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDZCM00tMk02MDhCYnJWNFJHakxULVNLYW50OEl2QVMtVjZ2UWg0T0IzVlRrUTFZZWdJT1lZV1NVWDMxTWc0bm1UM19YVEJPZFcySjFrTWh5YmhkRUVwd1ZKVkIyRV9KeFVZaER5aFJUdW1yT2ZGWUEzYmhUOGhha0lwdVhfc2x2dTJBR3liQXBCa0k?oc=5",
+        "published": "2026-11-29T23:07:31+00:00",
+        "source": "Heavy.com"
+      },
+      {
+        "title": "Brock Purdy OUT, Mac Jones to Start vs. Seahawks | Practice Report #SEAvsSF - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX25WRFdkZngzVG1FUmlPWVBVZE5rbVh4X2ZsQ3pyRGJrOWd3WUg5b3lKX0FYQTJQMDlKdHBKaHZlaHh0U0RYVGxLUWJsWmJvdlVpaTZST3g4cUNDRkdFYVQzNUxQRXJ3OUtxYTJFUTFYWlFmQnJEM3dIdEFoYXN5U1ExXzNxQmMzM01NSTJwVEJzenJRY0ZmQWlQWUFIdw?oc=5",
+        "published": "2026-11-27T23:54:27+00:00",
+        "source": "San Francisco 49ers"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   }
 ]
