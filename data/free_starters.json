@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:53:35.912986+00:00",
+  "generated_at": "2026-11-30T00:58:07.081212+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 12395,
-      "drops_24h": 13095,
+      "adds_24h": 15590,
+      "drops_24h": 14480,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
@@ -54,19 +54,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11420,
-      "drops_24h": 18380,
+      "adds_24h": 18605,
+      "drops_24h": 21200,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
         "time": "16:25",
         "home": "ARI",
         "away": "WAS",
-        "spread": -6.5,
-        "total": 42.5,
+        "spread": -6.0,
+        "total": 41.5,
         "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 24.5
+        "implied_team_points": 23.8
       }
     },
     {
@@ -153,19 +153,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 15810,
-      "drops_24h": 27558,
+      "adds_24h": 33132,
+      "drops_24h": 37644,
       "next_game": {
         "week": 12,
         "date": "2026-11-29",
         "time": "20:20",
         "home": "CLE",
         "away": "LV",
-        "spread": 6.0,
+        "spread": 6.5,
         "total": 37.5,
         "opponent": "CLE",
         "home_game": false,
-        "implied_team_points": 21.8
+        "implied_team_points": 22.0
       }
     },
     {
@@ -194,11 +194,11 @@
         "time": "16:25",
         "home": "ARI",
         "away": "WAS",
-        "spread": -6.5,
-        "total": 42.5,
+        "spread": -6.0,
+        "total": 41.5,
         "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 24.5
+        "implied_team_points": 23.8
       }
     },
     {
