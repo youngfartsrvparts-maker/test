@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T09:27:29.151897+00:00",
+  "generated_at": "2026-11-30T22:48:48.333344+00:00",
   "season": "2025",
-  "missing_count": 732,
+  "missing_count": 737,
   "players": [
     {
       "player_id": "11533",
@@ -100,6 +100,15 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11439",
+      "name": "Jaleel McLaughlin",
+      "pos": "RB",
+      "team": "LAC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -2524,6 +2533,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "10217",
+      "name": "Clayton Tune",
+      "pos": "QB",
+      "team": "BUF",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "12888",
       "name": "Dalen Cambre",
       "pos": "WR",
@@ -3151,6 +3169,15 @@
       "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "7039",
+      "name": "Cody White",
+      "pos": "WR",
+      "team": "MIN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -3898,6 +3925,15 @@
       "team": "CAR",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "8129",
+      "name": "Dameon Pierce",
+      "pos": "RB",
+      "team": "CHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2022",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -5278,6 +5314,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "7050",
+      "name": "Josiah Deguara",
+      "pos": "TE",
+      "team": "SF",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "13346",
       "name": "Denzel Boston",
       "pos": "WR",
@@ -6594,16 +6639,16 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1618
+      "gsis": 1624
     },
     "2024": {
-      "gsis": 1585
+      "gsis": 1595
     },
     "2025": {
-      "gsis": 1477
+      "gsis": 1490
     },
     "2026": {
-      "gsis": 925
+      "gsis": 936
     }
   }
 }
