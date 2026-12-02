@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T11:21:42.631762+00:00",
+  "generated_at": "2026-12-02T09:14:21.030606+00:00",
   "league_id": "1388315713940262912",
-  "count": 7,
+  "count": 6,
   "players": [
     {
-      "player_id": "8408",
-      "name": "Jordan Mason",
+      "player_id": "5892",
+      "name": "David Montgomery",
       "pos": "RB",
-      "team": "MIN",
+      "team": "HOU",
       "depth": 1,
       "injury": null,
       "status": "Active",
@@ -16,90 +16,24 @@
       "why_flagged": [
         "Sleeper depth order 1"
       ],
-      "ppg_2025": 8.26,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 25740,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 13,
-        "date": "2026-12-06",
-        "time": "16:25",
-        "home": "MIN",
-        "away": "CAR",
-        "spread": 6.5,
-        "total": 43.5,
-        "opponent": "CAR",
-        "home_game": true,
-        "implied_team_points": 18.5
-      }
-    },
-    {
-      "player_id": "8132",
-      "name": "Tyler Allgeier",
-      "pos": "RB",
-      "team": "ARI",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 6.77,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 61645,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 13,
-        "date": "2026-12-06",
-        "time": "16:05",
-        "home": "ARI",
-        "away": "PHI",
-        "spread": -4.5,
-        "total": 38.5,
-        "opponent": "PHI",
-        "home_game": true,
-        "implied_team_points": 21.5
-      }
-    },
-    {
-      "player_id": "12504",
-      "name": "Kaleb Johnson",
-      "pos": "RB",
-      "team": "GB",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": null,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
+      "ppg_2025": 9.82,
+      "floor_2025": 6.0,
+      "ceiling_2025": 15.87,
+      "targets_pg": 1.71,
+      "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 0,
+      "drops_24h": 35604,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
-        "time": "13:00",
-        "home": "NO",
-        "away": "GB",
-        "spread": -7.0,
-        "total": 44.5,
-        "opponent": "NO",
+        "time": "20:20",
+        "home": "PIT",
+        "away": "HOU",
+        "spread": -2.5,
+        "total": 39.5,
+        "opponent": "PIT",
         "home_game": false,
-        "implied_team_points": 18.8
+        "implied_team_points": 18.5
       }
     },
     {
@@ -154,18 +88,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 51312,
+      "drops_24h": 155736,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "16:05",
         "home": "LV",
         "away": "LAC",
-        "spread": null,
-        "total": null,
+        "spread": 3.0,
+        "total": 42.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": null
+        "implied_team_points": 19.8
       }
     },
     {
@@ -186,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11544,
+      "adds_24h": 131048,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -199,6 +133,39 @@
         "opponent": "PHI",
         "home_game": true,
         "implied_team_points": 21.5
+      }
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "team": "MIA",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": null,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 40640,
+      "drops_24h": 124104,
+      "next_game": {
+        "week": 13,
+        "date": "2026-12-06",
+        "time": "16:05",
+        "home": "DEN",
+        "away": "MIA",
+        "spread": 16.5,
+        "total": 36.5,
+        "opponent": "DEN",
+        "home_game": false,
+        "implied_team_points": 26.5
       }
     },
     {
@@ -227,11 +194,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": null,
-        "total": null,
+        "spread": 3.5,
+        "total": 42.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": null
+        "implied_team_points": 23.0
       }
     }
   ],

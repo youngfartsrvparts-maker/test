@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T11:21:39.639259+00:00",
+  "generated_at": "2026-12-02T09:14:17.828261+00:00",
   "season": "2025",
-  "missing_count": 737,
+  "missing_count": 739,
   "players": [
     {
       "player_id": "11533",
@@ -148,6 +148,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "12699",
+      "name": "LaJohntay Wester",
+      "pos": "WR",
+      "team": "NYG",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "7553",
       "name": "Kyle Pitts Sr.",
       "pos": "TE",
@@ -187,7 +196,7 @@
       "player_id": "12971",
       "name": "Ke'Shawn Williams",
       "pos": "WR",
-      "team": "CIN",
+      "team": "ARI",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
@@ -361,15 +370,6 @@
       "team": "NE",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "7049",
-      "name": "Jauan Jennings",
-      "pos": "WR",
-      "team": "MIN",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -2011,6 +2011,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "11644",
+      "name": "Cody Schrader",
+      "pos": "RB",
+      "team": "DEN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "6465",
       "name": "Thomas Ives",
       "pos": "WR",
@@ -2785,6 +2794,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "6920",
+      "name": "Isaiah Hodgins",
+      "pos": "WR",
+      "team": "PIT",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "12527",
       "name": "Ashton Jeanty",
       "pos": "RB",
@@ -2944,6 +2962,15 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "6957",
+      "name": "James Proche II",
+      "pos": "WR",
+      "team": "TEN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6262,7 +6289,7 @@
       "player_id": "13621",
       "name": "Dillon Bell",
       "pos": "WR",
-      "team": "MIN",
+      "team": "CLE",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -6502,15 +6529,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "6828",
-      "name": "AJ Dillon",
-      "pos": "RB",
-      "team": "CAR",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "11820",
       "name": "Devin Culp",
       "pos": "TE",
@@ -6639,13 +6657,13 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1624
+      "gsis": 1623
     },
     "2024": {
-      "gsis": 1595
+      "gsis": 1590
     },
     "2025": {
-      "gsis": 1490
+      "gsis": 1486
     },
     "2026": {
       "gsis": 940
