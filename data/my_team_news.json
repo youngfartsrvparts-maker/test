@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -47,9 +47,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 107.8,
+    "hours_to_lock": 81.5,
     "kickoff_utc": "2026-12-06T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -63,9 +63,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -79,9 +79,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -95,7 +95,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -111,9 +111,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -127,27 +127,39 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 1,
     "model_modifier": 0.25,
-    "confidence": 59,
+    "confidence": 73,
     "label": "Positive/clear signal",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "49ers to ‘be smart’ with George Kittle, Nick Bosa vs. Rams; Christian McCaffrey ‘ready to go’ - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRU1rMXYtV3JXc3h5ZFJYbWZPZE1jdTVBalFMV1l6Tk9RZ2FsQkF1U3ZSVFoxcFFIX3JMcVNoRnhtMDh6SDZwQWNtUkV3NG12S0ExS2hHc2dYZTJQS2hPdFVYQkVwNHBGWGpzS3lrY2YxSDFGRDUtcmJaV3N6T3VEQ1VLZEhjT0JjSmtIOTcwYw?oc=5",
-        "published": "2026-12-01T22:28:15+00:00",
+        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
+        "published": "2026-12-03T10:03:28+00:00",
         "source": "49ers Webzone"
       },
       {
-        "title": "49ers share encouraging George Kittle update ahead of Week 1 vs. Rams - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG5rZ3ZVRkV0NzJSUDFVcHU3UG16aDFqclV6R0ctRndFVkFUZ0ZMT2NqV2pYdmtKM0JzT1JvM0NJVzh3bWNDaXp1Z0pqRGxNNVZwZzFVY3hSUUJkeXNRdVAwRDRpWWVwaDA1OFlhSko4czNobjJOT2lwS3M0aTVfcTZ1MzJjTF90TG50OQ?oc=5",
-        "published": "2026-12-01T16:26:36+00:00",
+        "title": "49ers’ George Kittle sees opportunity for tight ends with Kyle Juszczyk sidelined - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWdPc0xQRWVYSU4zc29Qd2RoUVo0TkJsZ2lKZ0dFUjFUSlpYMWJmRjhOSzdla3JnM3BhX1FWcERhWmFBMkNfYTJuQUpZOWtVbnI1VTJnQWxHbXpRN0hNOWsyandFRXo3bEdUYzBlbHlWVjRETDdGVExoaFdXdUNfNFM5dG5KTmJKaDBNdXltTTZxVTZK?oc=5",
+        "published": "2026-12-03T05:15:51+00:00",
+        "source": "49ers Webzone"
+      },
+      {
+        "title": "49ers to ‘be smart’ with George Kittle, Nick Bosa vs. Rams; Christian McCaffrey ‘ready to go’ - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRU1rMXYtV3JXc3h5ZFJYbWZPZE1jdTVBalFMV1l6Tk9RZ2FsQkF1U3ZSVFoxcFFIX3JMcVNoRnhtMDh6SDZwQWNtUkV3NG12S0ExS2hHc2dYZTJQS2hPdFVYQkVwNHBGWGpzS3lrY2YxSDFGRDUtcmJaV3N6T3VEQ1VLZEhjT0JjSmtIOTcwYw?oc=5",
+        "published": "2026-12-02T21:03:35+00:00",
+        "source": "49ers Webzone"
+      },
+      {
+        "title": "49ers update: NFL insider shares blunt assessment of George Kittle’s Week 1 status - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkpYcV9sWXo0SEVVYWxQWndHbVhwd3pBdUlOUEJNOWQ3T0dEaWJLQ1ZsS3BWeWhlMzFFMGlSV2l3U3JxblZ0S3BHOGpUa0w2Yy00SUgtdngxWFBXY1RnY0NBUnN3VjVnbXUtSUtRZFN5OXJ4X1poSWhIYllIZkkwUl8ydnZiV3FhbHJB?oc=5",
+        "published": "2026-12-02T19:44:36+00:00",
         "source": "49ers Webzone"
       }
     ],
@@ -156,9 +168,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,9 +184,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 136.0,
+    "hours_to_lock": 109.6,
     "kickoff_utc": "2026-12-08T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -188,9 +200,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -204,9 +216,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -220,9 +232,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -236,25 +248,62 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 108.2,
+    "hours_to_lock": 81.8,
     "kickoff_utc": "2026-12-06T21:25:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 65,
+    "confidence": 95,
     "label": "Negative availability signal",
     "injury": "IR",
     "practice": null,
-    "headlines": [],
-    "reason": "Sleeper injury/practice status is the main signal."
+    "headlines": [
+      {
+        "title": "Romeo Doubs listed as limited Wednesday - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUGtaWDM0c3dKNEhQeW1tRUxDYl9TTTJYNzY5Z2tHampZcGZ5NUpjQUYwbXRjeV8wYXZ0NkxNeGxWcGowTGlueTBjOV9uR05TU2tMZk40Y3ROVzhBbU5rbktBRUhLd0I1ZjZYRmxhdzJNdHBDZ1FfNHFnS1o1M3Y3MTVRZ3JpWTJZZWRnSw?oc=5",
+        "published": "2026-12-03T00:59:17+00:00",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Romeo Doubs Limited at Practice on Wednesday - NFL News | Fantasy Football - RotoBaller",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWlIdllrd09tRi1Fc2lJUWQ3cTVMTURiNGhJcDRpMkVJNENWcTloZm9JOTVqbkxvMF84M2tHclZjZWpjOUJ1NEx2QklZZnE4SV9sVzJCRm40RjEzTXRTLV9Mc2s4cW1EdmpfYkFCNkpnaXdzNU1Uc05KUHJNekhnTE14VGctaVd3bW82cWM5MTF0U1YzZmpZSm1heGFyZw?oc=5",
+        "published": "2026-12-02T23:51:00+00:00",
+        "source": "RotoBaller"
+      },
+      {
+        "title": "Romeo Doubs (shoulder) limited at practice Wednesday - FantasyPros",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUwtVWdGTmRxVTMyQmR3NjROOHJDOGJpbUgzWjIxOWtrVDdCS2ZTQ240YVNHYTc1N0hyNFZIdGxlMUlPQ2tWVVBTT0J3QkhXS01NMWVzZlp2ejJjV1pRU3pJcUk5QTRKR2NlOFc1RVFXVzRJenhiNUtLQjRoQ1B1aEJqVTFxcjhFY0RYNy16MTVrTmpJRGo3MjBrY9IBoAFBVV95cUxPMVpUR2RheGUycGNiT19qREk1Ym5mYS1IVVREZWswUVU0MFlKdU1lWnNPTFFXamxqNkxNTjRIOVh2aDVkTlRDeEVmWENtcWt3OTJXWEt6enJTWFJWSmd6bkJTcHBIbi14LWtYcm1CQTJqcUdYSW1WUmIzMFBUX0lQdkM3THdnRVdPLXlLYmUxQWJNdWpEQ3lodXJ3blBwdlFV?oc=5",
+        "published": "2026-12-02T23:13:27+00:00",
+        "source": "FantasyPros"
+      },
+      {
+        "title": "The Patriots would welcome the return of receiver Romeo Doubs to active duty against the Bills - The Boston Globe",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWl9zLVRvX2VIb3gyR0k1WGJ6UDJDVVFHRjUzUjZiWWd2MmlkOFdWWVBydFZBZVNKMExHUFFuNXJPM1NXNzcyQjZQeEdJY0VkUU1hdVl6ejRSa0pOVDVVdk9CY2ZtYW9LRFBPN3pRZHVRQWtGSHFNaVdwcDRpTlF0MmIxYWEtZlRXSXJzS1g2Ymt6NzE5ZlN4Sg?oc=5",
+        "published": "2026-12-02T23:04:21+00:00",
+        "source": "The Boston Globe"
+      },
+      {
+        "title": "Romeo Doubs Remains limited in practice - Fantasy Footballers Podcast",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2ZibUVtcnQ0ak5SR3BDZk9SSUdDV1ZEYVBiYWtaZTBjNHk0T08zMmlwaGZuMzE1bkJzTXdZcHlwdnB0Y2lWcE5jWTdRd2syNWxZMVk4ZG9nZXBKc3JBTENqcm11cXp0NUdUU3VJYVBYOW15WS1rajd5RUZNMWZMUFdCNXlhVzk0RWZNQ2poa0xiSGN6?oc=5",
+        "published": "2026-12-02T22:55:01+00:00",
+        "source": "Fantasy Footballers Podcast"
+      },
+      {
+        "title": "Patriots' Romeo Doubs: Remains limited in practice - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEl0UF9ReElVMGFNZE9FdjFSS3doclBDbjJhYjNEVWV0UjRLbXlkYmpaa3Q2UGpjTlZJUU9ObEVUVVRrZXkxN0JKNHlJXy1WUkZHZERjNkVrRnhpcFdKVnUzTFB5RkpVcjh2Z1JIVGNXTklaZ1VkZGVHQldTOFpxeHFVU1RhMXZFcXBOMHR0V0NEdGhuWGxneHhOcnpOUQ?oc=5",
+        "published": "2026-12-02T22:37:01+00:00",
+        "source": "CBS Sports"
+      }
+    ],
+    "reason": "The Patriots would welcome the return of receiver Romeo Doubs to active duty against the Bills - The Boston Globe"
   },
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 112.1,
+    "hours_to_lock": 85.7,
     "kickoff_utc": "2026-12-07T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -268,28 +317,34 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-02T09:14:19.004152+00:00",
+    "generated_at": "2026-12-03T11:37:11.664062+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 104.8,
+    "hours_to_lock": 78.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 59,
+    "confidence": 66,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
       {
+        "title": "Warner, Bosa, and McCaffrey Discuss Preparing for the Giants, the D-Line's Growth, and the Team Stepping Up - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUURCRTdJUHc1RVNFTDFCZy1qdG9rS3V6WXd4M0xhU04wTklRVC01cmd3QUxBN1FtdFdXdEliQlFVM3FFZ0dxdy14S0NpV0NNckZnM2V5MG1DdHFGS3dwZnZXVXp0YTctMnNGU2VoSTZCczBoZDFhVEZSamIxUHZrSUQxZEpiRFJqdC1lVlp1Wm9MUEZ6Q25tTVpVR2JrNC1zSFBYdlVDWDJMX1VzLXRlb0hyU0dlMjg?oc=5",
+        "published": "2026-12-03T06:11:34+00:00",
+        "source": "San Francisco 49ers"
+      },
+      {
+        "title": "Adam Schefter reveals San Francisco 49ers’ Mac Jones concern amid Brock Purdy’s absence - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWRicGRQaVc3bE5sTzhQR3pxTE5aNFprVGFnT1Q5LVZ3VWlBa0dsejdTcHdUWUdWMFVoZi05cGpVRm5hMDZYNDY0UDVYZk9nYXUzek1DSWFaLWhsZ3MySlFFMHRWdTlTLWE0VGtXRlQyRDZnRUI1UW54b21xOW9lV1NtZHNuUTEyLWxJ?oc=5",
+        "published": "2026-12-03T05:43:00+00:00",
+        "source": "Yahoo"
+      },
+      {
         "title": "San Francisco 49ers Depth Chart 2026 (Week 13) - A to Z Sports",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
         "published": "2026-12-02T06:08:46+00:00",
         "source": "A to Z Sports"
-      },
-      {
-        "title": "San Francisco 49ers’ DeForest Buckner Suffers Injury Against Seahawks - Heavy.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDZCM00tMk02MDhCYnJWNFJHakxULVNLYW50OEl2QVMtVjZ2UWg0T0IzVlRrUTFZZWdJT1lZV1NVWDMxTWc0bm1UM19YVEJPZFcySjFrTWh5YmhkRUVwd1ZKVkIyRV9KeFVZaER5aFJUdW1yT2ZGWUEzYmhUOGhha0lwdVhfc2x2dTJBR3liQXBCa0k?oc=5",
-        "published": "2026-11-29T23:07:31+00:00",
-        "source": "Heavy.com"
       }
     ],
     "reason": "No material roster-specific risk headline found in the last 3 days."

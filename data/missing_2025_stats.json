@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:14:17.828261+00:00",
+  "generated_at": "2026-12-03T11:37:10.591153+00:00",
   "season": "2025",
   "missing_count": 739,
   "players": [
@@ -755,15 +755,6 @@
       "name": "Zach Wilson",
       "pos": "QB",
       "team": "NO",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "7561",
-      "name": "Elijah Mitchell",
-      "pos": "RB",
-      "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
@@ -1534,6 +1525,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "7599",
+      "name": "Jermar Jefferson",
+      "pos": "RB",
+      "team": "ARI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2021",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "12897",
       "name": "Nate Carter",
       "pos": "RB",
@@ -2236,6 +2236,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "11964",
+      "name": "Dayton Wade",
+      "pos": "WR",
+      "team": "MIN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "8861",
       "name": "Irvin Charles",
       "pos": "WR",
@@ -2323,15 +2332,6 @@
       "team": "SEA",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "6847",
-      "name": "Devin Duvernay",
-      "pos": "WR",
-      "team": "ARI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -3190,15 +3190,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "12457",
-      "name": "Jaydon Blue",
-      "pos": "RB",
-      "team": "PHI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "7039",
       "name": "Cody White",
       "pos": "WR",
@@ -3793,15 +3784,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "11257",
-      "name": "Shedrick Jackson",
-      "pos": "WR",
-      "team": "ARI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "7103",
       "name": "Tavien Feaster",
       "pos": "RB",
@@ -4042,15 +4024,6 @@
       "team": "IND",
       "sleeper_gsis_id": null,
       "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "7597",
-      "name": "Kenny Yeboah",
-      "pos": "TE",
-      "team": "ARI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -4864,6 +4837,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "9489",
+      "name": "Justin Shorter",
+      "pos": "WR",
+      "team": "PHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "11573",
       "name": "Frank Gore Jr.",
       "pos": "RB",
@@ -5428,6 +5410,15 @@
       "team": "IND",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11851",
+      "name": "Carter Bradley",
+      "pos": "QB",
+      "team": "JAX",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6529,6 +6520,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "6828",
+      "name": "AJ Dillon",
+      "pos": "RB",
+      "team": "PHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "11820",
       "name": "Devin Culp",
       "pos": "TE",
@@ -6657,16 +6657,16 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1623
+      "gsis": 1660
     },
     "2024": {
-      "gsis": 1590
+      "gsis": 1627
     },
     "2025": {
-      "gsis": 1486
+      "gsis": 1514
     },
     "2026": {
-      "gsis": 940
+      "gsis": 947
     }
   }
 }

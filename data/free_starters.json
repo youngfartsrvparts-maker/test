@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:14:21.030606+00:00",
+  "generated_at": "2026-12-03T11:37:13.831213+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -9,7 +9,7 @@
       "pos": "RB",
       "team": "HOU",
       "depth": 1,
-      "injury": null,
+      "injury": "Questionable",
       "status": "Active",
       "role": null,
       "role_confidence": null,
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 35604,
+      "drops_24h": 32268,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -30,10 +30,10 @@
         "home": "PIT",
         "away": "HOU",
         "spread": -2.5,
-        "total": 39.5,
+        "total": 38.5,
         "opponent": "PIT",
         "home_game": false,
-        "implied_team_points": 18.5
+        "implied_team_points": 18.0
       }
     },
     {
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 155736,
+      "drops_24h": 113970,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 131048,
+      "adds_24h": 116488,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 40640,
-      "drops_24h": 124104,
+      "adds_24h": 32784,
+      "drops_24h": 88824,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
