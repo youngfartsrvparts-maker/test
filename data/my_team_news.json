@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -34,9 +34,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 61.7,
+    "hours_to_lock": 52.9,
     "kickoff_utc": "2026-12-06T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,25 +50,32 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Titans' injury reinforcements bring encouraging news for Cam Ward - Titan Sized",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmVNVTBiRVRGTi1NTzFGaG9MRWFSenRuMEE3cXQwNnZyXzRmN29VNGVsaEJVOEppQ2VyZVZNMTZ2dzg0QlVZZjVtcVdtdjhQZDRBMGVXTkxxdlBBLVVya1ZVMVl6YXBmNEhJNnRKaHZHZDFfUWNwVER6d2cyLVdJRndHZjZCWWFSa2l2VXZyZWk?oc=5",
+        "published": "2026-12-04T12:00:00+00:00",
+        "source": "Titan Sized"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -82,7 +89,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -98,9 +105,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -114,25 +121,32 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
+        "published": "2026-12-04T10:14:13+00:00",
+        "source": "49ers Webzone"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -146,9 +160,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 89.9,
+    "hours_to_lock": 81.1,
     "kickoff_utc": "2026-12-08T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -162,9 +176,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -178,9 +192,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -194,9 +208,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -210,9 +224,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.0,
+    "hours_to_lock": 53.2,
     "kickoff_utc": "2026-12-06T21:25:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -263,9 +277,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 65.9,
+    "hours_to_lock": 57.2,
     "kickoff_utc": "2026-12-07T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -279,28 +293,22 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-04T07:23:38.302814+00:00",
+    "generated_at": "2026-12-04T16:10:49.301912+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 58.6,
+    "hours_to_lock": 49.8,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 73,
+    "confidence": 66,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "‘Story book ending’ – NFL fans call for Aaron Rodgers to sign with San Francisco 49ers after Mac Jones injury - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSjRFMFl6TWNha3drT0doMG9HWHVQeXpibFRYZld5akVFdnhjSkVlakpTeFk3OVN1TzZ5WnVvdk1uMS16ZGFNR21PSVUzZmRSNjFEZkxPVTNlMEpXRnd6SHphVENLQUlRdlZqSHJ1YUxuNnJmTVVRNjVEYXFsTk0?oc=5",
-        "published": "2026-12-03T14:50:00+00:00",
-        "source": "Yahoo"
-      },
-      {
-        "title": "Warner, Bosa, and McCaffrey Discuss Preparing for the Giants, the D-Line's Growth, and the Team Stepping Up - San Francisco 49ers",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUURCRTdJUHc1RVNFTDFCZy1qdG9rS3V6WXd4M0xhU04wTklRVC01cmd3QUxBN1FtdFdXdEliQlFVM3FFZ0dxdy14S0NpV0NNckZnM2V5MG1DdHFGS3dwZnZXVXp0YTctMnNGU2VoSTZCczBoZDFhVEZSamIxUHZrSUQxZEpiRFJqdC1lVlp1Wm9MUEZ6Q25tTVpVR2JrNC1zSFBYdlVDWDJMX1VzLXRlb0hyU0dlMjg?oc=5",
-        "published": "2026-12-03T06:11:34+00:00",
-        "source": "San Francisco 49ers"
+        "title": "San Francisco 49ers Sports News & Analysis - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fRjVrMW1CNVJ4elpBQS04UWdzdi1ob1FoN090djY2cy1WOUkxUWxEcHFXSW9DM3pBZmRPRU9OOWsxeVc1YlJ6VW9GVXRvS2JCZlk4eURod1YtWXRsMXQ4NGdLYnJzZw?oc=5",
+        "published": "2026-12-04T11:25:37+00:00",
+        "source": "USA Today"
       },
       {
         "title": "Adam Schefter reveals San Francisco 49ers’ Mac Jones concern amid Brock Purdy’s absence - Yahoo Sports",
@@ -309,10 +317,10 @@
         "source": "Yahoo Sports"
       },
       {
-        "title": "Shanahan Talks QB Health, Previews Giants Ahead of Week 13 - San Francisco 49ers",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3psMUZudUdYUFh6eXRjQVRhTGFjSk1UZ21Da0IwZnktN0VnQmxFNzRTNTVfX1dBUjR5ZWlaNm80VUJJdjktV2JQcC1OUXVHLTljclROb0xVSXJIRzdodklwVjJuaGZscUpLWkJoT1d6R0N3T3liRlB5UkF2dXBZOW12VjlOUHBqNmNfTFFR?oc=5",
-        "published": "2026-12-02T21:16:35+00:00",
-        "source": "San Francisco 49ers"
+        "title": "San Francisco 49ers Depth Chart 2026 (Week 13) - A to Z Sports",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
+        "published": "2026-12-02T06:08:46+00:00",
+        "source": "A to Z Sports"
       }
     ],
     "reason": "No material roster-specific risk headline found in the last 3 days."

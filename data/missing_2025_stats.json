@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T07:23:37.100332+00:00",
+  "generated_at": "2026-12-04T16:10:48.165782+00:00",
   "season": "2025",
-  "missing_count": 739,
+  "missing_count": 738,
   "players": [
     {
       "player_id": "11533",
@@ -3109,15 +3109,6 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
-      "player_id": "13923",
-      "name": "Joshua Pitsenberger",
-      "pos": "RB",
-      "team": "HOU",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
       "player_id": "9509",
       "name": "Bijan Robinson",
       "pos": "RB",
@@ -3185,6 +3176,15 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "team": "JAX",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "12457",
+      "name": "Jaydon Blue",
+      "pos": "RB",
+      "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
@@ -6493,15 +6493,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "6806",
-      "name": "J.K. Dobbins",
-      "pos": "RB",
-      "team": "DEN",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "6813",
       "name": "Jonathan Taylor",
       "pos": "RB",
@@ -6521,7 +6512,7 @@
     },
     {
       "player_id": "6828",
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "pos": "RB",
       "team": "PHI",
       "sleeper_gsis_id": null,

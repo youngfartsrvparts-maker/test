@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:23:40.632298+00:00",
+  "generated_at": "2026-12-04T16:10:51.469311+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 23094,
+      "drops_24h": 20772,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 74604,
+      "drops_24h": 66318,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 81568,
+      "adds_24h": 71584,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 23416,
-      "drops_24h": 53648,
+      "adds_24h": 21120,
+      "drops_24h": 47840,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
