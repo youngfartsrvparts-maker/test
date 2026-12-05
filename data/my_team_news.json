@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,25 +18,44 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
-    "confidence": 65,
+    "confidence": 86,
     "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Bhayshul Tuten Injury Update: Is Jaguars RB Playing This Week vs. Bears? - PrizePicks",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEhjX0FjUWhWTHF3Mmd1STdPVkc5VHZvMy1kYzF1MDdaMTVVOG1rZ2lYbjV3NFdVLVRPZUlBUTFZc3B5azJMbUNyYVI3cmt5a01UR1FYanJOb01LXy1wa1FOS2otUXREUGJaX01zdzcwTmNIT2NISFFXTXRhLXUtSVVpWkNwZW4weXhSS0xMcXozUlQyTy1VakxNeVQ4SUItSlZETjZqOTNXZXhwQ3lHZFBvaw?oc=5",
+        "published": "2026-12-05T01:02:56+00:00",
+        "source": "PrizePicks"
+      },
+      {
+        "title": "Will Jaguars RB Bhayshul Tuten play vs. Bears? Latest injury update - Jaguars Wire",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSXRNSFNhRXZvZW9ENlNxa1BxZ25NM094TDd6dmthNmpQUklSWHEyTWhDOEZiMm9CLXUxb2JsS2hxeHhtZ0VGcDRWZUFISlhJWnlURFAyNFVhM1lFOGQxbm5sbEN0R2wwWEEzYUFRelgtdlpJS1RtWDJFeUNhVEIzb2xHZ29BMjczV1ZoSDBtMVp5ZGc1aGdtRWFLVkdIWEw0QkxJVkVodENPQ2dNSGRFY2NFd1UzOXVzM0l5c0JXc21WdV9DOU5lWVN4VFVUWFBmWXZfRnRoNlM?oc=5",
+        "published": "2026-12-04T22:42:00+00:00",
+        "source": "Jaguars Wire"
+      },
+      {
+        "title": "Bhayshul Tuten misses another practice - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1CNnlpeWtKbUxocHhGb0F3OEJ1UndKZlU2b29qckpWT3Ayd0cxR2xfSHE1aFBySUFRemVUS3kzajJLbHBYNnpWS01SWGZNUXlGNk1BX1FxTU05RkZTc213cEk5QjVhVG12Q0lpdUNwRGVuLTJtTmM0THVJWGxuM29MSXAzN0sweHI2QkM4TQ?oc=5",
+        "published": "2026-12-04T01:21:00+00:00",
+        "source": "Yahoo"
+      }
+    ],
     "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 52.9,
+    "hours_to_lock": 40.7,
     "kickoff_utc": "2026-12-06T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,9 +69,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -73,9 +92,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -89,7 +108,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -105,9 +124,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -121,32 +140,25 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
-        "published": "2026-12-04T10:14:13+00:00",
-        "source": "49ers Webzone"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -160,9 +172,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 81.1,
+    "hours_to_lock": 68.9,
     "kickoff_utc": "2026-12-08T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -176,9 +188,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -192,9 +204,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -208,9 +220,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -224,62 +236,62 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 53.2,
+    "hours_to_lock": 41.1,
     "kickoff_utc": "2026-12-06T21:25:00+00:00",
-    "score": -5,
-    "model_modifier": -1.25,
+    "score": -6,
+    "model_modifier": -1.5,
     "confidence": 95,
     "label": "Negative availability signal",
     "injury": "IR",
     "practice": null,
     "headlines": [
       {
-        "title": "Romeo Doubs posts another limited practice - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWZLaTBuQnliZ3I4eVpaaW44RVJaWFFIVmxMb2VIQ2o4MnlyREtaRkhld2VvWndGRjhkTVRMQUtMY29NdTlVT3hkODQwcU9JeEdQa0NBN0JtenY2elExdmRtSUlSYWVjQ25FVlBDODNzd2IwZXpxOHJRaU9LdVkzZ2k0ZWgzMk5xOGc0MFl1RQ?oc=5",
-        "published": "2026-12-03T23:13:10+00:00",
-        "source": "Yahoo Sports"
+        "title": "Patriots injury report: Christian Barmore won’t play Week 13; will Romeo Doubs return from IR? - Boston.com",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3FMTWVaRFAyZ1pWTU9Ud194TGtTcUxwWXgtMy1icEhXbVNvYXFaWmZncWFDSFRyVFNMZTAwZlU3V2pRSENkT01tb3F6bUN5WnVvdkRwbmt0Nlc4MHZVU2c1aHZockFuN3ZPdEExdGx4V2dSd2lkQndZM3JBTEVlY3dPbDVSXzdFM3pfTnhSYkVzcVdVRVFoNzI5VFNjVHhX?oc=5",
+        "published": "2026-12-04T23:27:00+00:00",
+        "source": "Boston.com"
       },
       {
-        "title": "Romeo Doubs listed as limited Wednesday - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOExUUFNmX3cwMUhzYTF1UzlwNDZvTERWaHQ3eEUzV1FLdmg0eUJaV3ZVYU5PQ1M1SkhrbVRCWGR6QXR6eVdRODl0eWJzdHBnSUJJOXl1clpIM3dnbVBSZjdSTGxDYnZSSEtVVFVwLTNGSlhCejhFV3U3MnRxZlhCSnJKQlBaVktURGp2dFZ2Q1lPTTg?oc=5",
-        "published": "2026-12-03T00:59:17+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Romeo Doubs (shoulder) limited at practice Wednesday - FantasyPros",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUwtVWdGTmRxVTMyQmR3NjROOHJDOGJpbUgzWjIxOWtrVDdCS2ZTQ240YVNHYTc1N0hyNFZIdGxlMUlPQ2tWVVBTT0J3QkhXS01NMWVzZlp2ejJjV1pRU3pJcUk5QTRKR2NlOFc1RVFXVzRJenhiNUtLQjRoQ1B1aEJqVTFxcjhFY0RYNy16MTVrTmpJRGo3MjBrY9IBoAFBVV95cUxPMVpUR2RheGUycGNiT19qREk1Ym5mYS1IVVREZWswUVU0MFlKdU1lWnNPTFFXamxqNkxNTjRIOVh2aDVkTlRDeEVmWENtcWt3OTJXWEt6enJTWFJWSmd6bkJTcHBIbi14LWtYcm1CQTJqcUdYSW1WUmIzMFBUX0lQdkM3THdnRVdPLXlLYmUxQWJNdWpEQ3lodXJ3blBwdlFV?oc=5",
-        "published": "2026-12-02T23:13:27+00:00",
-        "source": "FantasyPros"
-      },
-      {
-        "title": "Romeo Doubs Remains limited in practice - Fantasy Footballers Podcast",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2ZibUVtcnQ0ak5SR3BDZk9SSUdDV1ZEYVBiYWtaZTBjNHk0T08zMmlwaGZuMzE1bkJzTXdZcHlwdnB0Y2lWcE5jWTdRd2syNWxZMVk4ZG9nZXBKc3JBTENqcm11cXp0NUdUU3VJYVBYOW15WS1rajd5RUZNMWZMUFdCNXlhVzk0RWZNQ2poa0xiSGN6?oc=5",
-        "published": "2026-12-02T22:55:01+00:00",
+        "title": "Romeo Doubs Questionable following full practice Friday - Fantasy Footballers Podcast",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzVlMlZHVVNjamxQWVVmdWNKUEpwTlZpdnowSldBMkpJWlZUNkFwWG9kOUxjb0pWY05fUEpNV3BKYkRvOEFlbTdQZW1hSTlFUFhJMEs4YXl2R3dMWnc0NFZIUF82Z0FjYzE5aHVidUJYLVAzcHBURDd5NWN1QmxCdUo2Um16bV9pYXRmWTZ5SHJPVVZGUGxhX2M0UlNNbnNmdUZFT25JWVdmQQ?oc=5",
+        "published": "2026-12-04T22:21:35+00:00",
         "source": "Fantasy Footballers Podcast"
       },
       {
-        "title": "Patriots' Romeo Doubs: Remains limited in practice - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEl0UF9ReElVMGFNZE9FdjFSS3doclBDbjJhYjNEVWV0UjRLbXlkYmpaa3Q2UGpjTlZJUU9ObEVUVVRrZXkxN0JKNHlJXy1WUkZHZERjNkVrRnhpcFdKVnUzTFB5RkpVcjh2Z1JIVGNXTklaZ1VkZGVHQldTOFpxeHFVU1RhMXZFcXBOMHR0V0NEdGhuWGxneHhOcnpOUQ?oc=5",
-        "published": "2026-12-02T22:37:01+00:00",
-        "source": "CBS Sports"
+        "title": "Romeo Doubs Injury: Questionable following full practice Friday - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaElOME5SUU9keEdHWTY0RDkwZjFZdG83RVF4WU5COGpOUDNaQjRLdG85MDVGOUhEb3Myai0zdDVfakY1THktak00OURUdWZmNFlKSE9FV2VsZFNNTEhmOEVkN0VUSS1wMm5rQVcwZXBIaktGUTBmTW0zdm5Nb1lxTDBfbG5Tb2RMT1dpQWY2dE51Wkd0SGFycGVVeXc3NlVjb0VMMjVWOTRaWjBxR19qQndQWQ?oc=5",
+        "published": "2026-12-04T22:12:50+00:00",
+        "source": "RotoWire"
       },
       {
-        "title": "Romeo Doubs Injury: Remains limited in practice - RotoWire",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjg3ZXAxUUZkdEo3UnhzQ3JEWXlqQlNKdUF2cll5b2lhaExUc09wOVY3NDlpYXpHYXZVU2x0dUtYX2NQeWpaa2FVTEk5T0EzaTZ2eGFuczNJUGE5cmRCd3dUQUx0UGNaNzlLOG1Odk5JR25MY0dRTEpTSE03bXN2UVduOTNySXluMVJzMXFoTEZndEd1djd4WnhVTEhNZw?oc=5",
-        "published": "2026-12-02T22:37:01+00:00",
+        "title": "Injury Report Analysis: Patriots rule out three; Christian Elliss, Romeo Doubs among six questionable for Week 13 vs. Bills - New England Patriots",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM0pBTXFaX1d2LS03dGdrX0hkYWo2NG9hVExoRjkwV1o0NjhjdkRrZUNQT2QxX1I3UU5hTzgtT0V1VjhWMkdYTDBfSzlQN0pJY2dyTkxON201ODQ5cEtOVnhRQVdiVnpOcVgwWDExTTg5Qkx6eXNXYXI1cGRPaS04OE9ZX18xUkN1WGJwUV9oX0hpWFpDMTBnX3hlNDhqdTB6V2Zjd0JJbURlM2MtdVNDRWQzM2RKOGVBd1A0WmRPbkxNVjhVUE42SHpMeDFYdGNBUmppZmxueHdQVUtWN1R4ZTJpZw?oc=5",
+        "published": "2026-12-04T20:17:51+00:00",
+        "source": "New England Patriots"
+      },
+      {
+        "title": "Patriots vs. Bills Friday injury report: Romeo Doubs, Christian Elliss questionable after three ruled out - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDdHc0hnM01UX2RjemVjQi1iRk5uTjUyaTRxVmtkazBVdW5PNnVUT3ZvWlc2clJPcVdyYWdtYmx2czZKM2gtWnhXaGVIT3R4eEJKOW5wTTZOLW8tWjN1cWFpbGRYbjZ6NlZBaEJ3WjZUei1jTWRNdDhOeVlzY2lfNlBnMERsaVZRTmhGMg?oc=5",
+        "published": "2026-12-04T20:07:01+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "Romeo Doubs Injury: Questionable for Sunday's game - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHNhZDBJZTY0WHN1c0FVbnRWaGlRMnp3Y0Z5R3pRclJQVHpFZTBFS0MtU0s4dnJVUi1jbXdSSWN3a01kalJEWldYYXBYTDhZNHR0WWtNWXNKWGh2a0lNakxMNWRiSFJGVGdwR3huMUVJOWM1aklMdkl3c2RtR0NRZlZyZG9IeldjLXhYaE5qWkphQnlhRDlSY05fOVNCeGxG?oc=5",
+        "published": "2026-12-04T18:18:37+00:00",
         "source": "RotoWire"
       }
     ],
-    "reason": "Romeo Doubs posts another limited practice - Yahoo Sports"
+    "reason": "Romeo Doubs Questionable following full practice Friday - Fantasy Footballers Podcast"
   },
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 57.2,
+    "hours_to_lock": 45.0,
     "kickoff_utc": "2026-12-07T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -293,36 +305,54 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-04T16:10:49.301912+00:00",
+    "generated_at": "2026-12-05T04:21:17.345500+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.8,
+    "hours_to_lock": 37.6,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
-    "score": 0,
-    "model_modifier": 0.0,
-    "confidence": 66,
-    "label": "No material negative news found",
+    "score": 1,
+    "model_modifier": 0.25,
+    "confidence": 87,
+    "label": "Positive/clear signal",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "San Francisco 49ers Sports News & Analysis - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fRjVrMW1CNVJ4elpBQS04UWdzdi1ob1FoN090djY2cy1WOUkxUWxEcHFXSW9DM3pBZmRPRU9OOWsxeVc1YlJ6VW9GVXRvS2JCZlk4eURod1YtWXRsMXQ4NGdLYnJzZw?oc=5",
-        "published": "2026-12-04T11:25:37+00:00",
-        "source": "USA Today"
+        "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT19ocm1ZRHpaTV9vcVVwcm1QNHpoY0R2eWhMVnlIdXNyN2NvVk5SN28zQkQxbmp6djBELTJ2SjY5ZDU1NEsyN0FVN3JiNjRLdEFhVDBIVjdWdExkQW9ZZEdyWHhkRFZuZVdBb1BIWThpakNEeEd2a2dTeXd1ZlV5eE5qMnZNSDZKSXF0Q1dBRDRiU21LcVA0YlpDUVJSTk5oX24wa2c5aUFkUQ?oc=5",
+        "published": "2026-12-05T01:31:14+00:00",
+        "source": "San Francisco 49ers"
       },
       {
-        "title": "Adam Schefter reveals San Francisco 49ers’ Mac Jones concern amid Brock Purdy’s absence - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkdDdU50eVVieXh3QUN1N3A1b2FUcnFKc1JhTS1XX0hCRlVhblQ4REdzMXhhN2laei14NTZVUkJNeWZ4UVBtY0JpQUFCcXVoQzlMWHAzU3NpZGQ5bkxXYUc4N0ZYX1NBSVEwanFYUGF2RlRfRmo4dUpIUnQ3dWtTb1ZWeGg4Sy1qeW5wWklfMl9OQQ?oc=5",
-        "published": "2026-12-03T05:43:00+00:00",
+        "title": "San Francisco 49ers Make Mike Evans Announcement Before Giants Game - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUVxT1psbDJBY29MODBGcVVNeks1cm5MOWF0SUVkSFRxb0pDd1RSbTRPOGNvMlVzMnc4Nm9lNlZCY19rSTFYc29nYmYzZUhfcUtTVGMtMGNwM2wxRURxTURrWUthcVAtUDhZTHdvUUFMVXJQbHQyQ0tmZlJmRGlvaDlrckFnQk9iV1dr?oc=5",
+        "published": "2026-12-05T00:41:00+00:00",
         "source": "Yahoo Sports"
       },
       {
-        "title": "San Francisco 49ers Depth Chart 2026 (Week 13) - A to Z Sports",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
-        "published": "2026-12-02T06:08:46+00:00",
-        "source": "A to Z Sports"
+        "title": "Preview: San Francisco 49ers at New York Giants, December 6, 2026 - Big Blue Interactive",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRLcnJxTHRHZUlYSkotai1oaWt0V3VJSkhpY0JmZEs4bHFET0h5TmZES0QwZm0yZktYVzBvQ2VwaEs3US13a0J3MlFWQkg3NWhzWEJlYjZ0b3Fub3JfQVZlTWxrWm12N1lwYXhmb0xQaEJfZ1VyTTI3dlpMQmNRM3l1LURkWTNWdS1YUUVqMk9RbWNNZjRuU0hMekQ2emwwcmtUZ2V5RUc?oc=5",
+        "published": "2026-12-04T21:53:23+00:00",
+        "source": "Big Blue Interactive"
+      },
+      {
+        "title": "How to watch New York Giants vs San Francisco 49ers NFL game LIVE: A huge NFC clash at MetLife, online streams, TV channels, and kick-off time - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0JaQlp3R0tjYXJvckV1Vk1NODRJTDlsOHpSbnN5TTJ1bkNrZS12QmlUdEladFlIZlZ3OGdQblhMMGZmQXRiSkswdEc3dlRpdjhmMUhBYXpxLVZTNzV0azl5b3UzNjBNNmlzNDFDYldUcXZFN0M3RnhqZ0E5NUM5S0dEeExncHNIVDFwaHFHSmVvblBfamwyY3RzQnVyY1pnVEphUmotemM4SldhczQ0aF9hZjhyRDBBdTNqQ25zVmd5cWVT?oc=5",
+        "published": "2026-12-04T16:49:11+00:00",
+        "source": "Goal.com"
+      },
+      {
+        "title": "New York Giants vs San Francisco 49ers kick-off time - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XOW5mVFRRNDE3MTZ5WkhxOGpoRGw3cHhzamJrQ3FpZWlNZDFGMHN2Z3pQQ1VVZ25oUC1vNnBiTk4xMmNRbTE1Uk1FWGdpMzRzMmhV?oc=5",
+        "published": "2026-12-04T16:39:09+00:00",
+        "source": "شبكة تواصل الإخبارية"
+      },
+      {
+        "title": "Giants’ Week 13 Opponent: What to Know About the San Francisco 49ers - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTFWTGdtbDU3UVBNaXlKUDJhZlBRMXZreG1GcWktUVpBeldJWmVvUHN3ZDAtaEpwakNVSUVXdkc1X2E3VVJkX1hBZ3ppa292S1dPbnZDb0FaTmxaN1hBT0lHMUhIckx0ZVBmYV9EOHhaa09HRGdyUE8zeW5TZWtRTTJUWXl3azhI?oc=5",
+        "published": "2026-12-04T16:24:00+00:00",
+        "source": "Yahoo Sports"
       }
     ],
-    "reason": "No material roster-specific risk headline found in the last 3 days."
+    "reason": "Preview: San Francisco 49ers at New York Giants, December 6, 2026 - Big Blue Interactive"
   }
 ]
