@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -53,9 +53,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 40.7,
+    "hours_to_lock": 31.5,
     "kickoff_utc": "2026-12-06T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -69,9 +69,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -92,9 +92,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -108,7 +108,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -124,9 +124,9 @@
   {
     "player_id": "4147",
     "name": "Samaje Perine",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,9 +172,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 68.9,
+    "hours_to_lock": 59.7,
     "kickoff_utc": "2026-12-08T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -188,9 +188,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -204,9 +204,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -220,9 +220,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -236,9 +236,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 41.1,
+    "hours_to_lock": 31.8,
     "kickoff_utc": "2026-12-06T21:25:00+00:00",
     "score": -6,
     "model_modifier": -1.5,
@@ -289,9 +289,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.0,
+    "hours_to_lock": 35.8,
     "kickoff_utc": "2026-12-07T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -305,9 +305,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-05T04:21:17.345500+00:00",
+    "generated_at": "2026-12-05T13:34:40.179623+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 37.6,
+    "hours_to_lock": 28.4,
     "kickoff_utc": "2026-12-06T18:00:00+00:00",
     "score": 1,
     "model_modifier": 0.25,
@@ -316,12 +316,6 @@
     "injury": null,
     "practice": null,
     "headlines": [
-      {
-        "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG - San Francisco 49ers",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT19ocm1ZRHpaTV9vcVVwcm1QNHpoY0R2eWhMVnlIdXNyN2NvVk5SN28zQkQxbmp6djBELTJ2SjY5ZDU1NEsyN0FVN3JiNjRLdEFhVDBIVjdWdExkQW9ZZEdyWHhkRFZuZVdBb1BIWThpakNEeEd2a2dTeXd1ZlV5eE5qMnZNSDZKSXF0Q1dBRDRiU21LcVA0YlpDUVJSTk5oX24wa2c5aUFkUQ?oc=5",
-        "published": "2026-12-05T01:31:14+00:00",
-        "source": "San Francisco 49ers"
-      },
       {
         "title": "San Francisco 49ers Make Mike Evans Announcement Before Giants Game - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUVxT1psbDJBY29MODBGcVVNeks1cm5MOWF0SUVkSFRxb0pDd1RSbTRPOGNvMlVzMnc4Nm9lNlZCY19rSTFYc29nYmYzZUhfcUtTVGMtMGNwM2wxRURxTURrWUthcVAtUDhZTHdvUUFMVXJQbHQyQ0tmZlJmRGlvaDlrckFnQk9iV1dr?oc=5",
@@ -336,21 +330,27 @@
       },
       {
         "title": "How to watch New York Giants vs San Francisco 49ers NFL game LIVE: A huge NFC clash at MetLife, online streams, TV channels, and kick-off time - Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0JaQlp3R0tjYXJvckV1Vk1NODRJTDlsOHpSbnN5TTJ1bkNrZS12QmlUdEladFlIZlZ3OGdQblhMMGZmQXRiSkswdEc3dlRpdjhmMUhBYXpxLVZTNzV0azl5b3UzNjBNNmlzNDFDYldUcXZFN0M3RnhqZ0E5NUM5S0dEeExncHNIVDFwaHFHSmVvblBfamwyY3RzQnVyY1pnVEphUmotemM4SldhczQ0aF9hZjhyRDBBdTNqQ25zVmd5cWVT?oc=5",
-        "published": "2026-12-04T16:49:11+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFZ5V1RrTmw2cG9kYTJGbzhQYkpOR2RMMlVtLUxtTmZVOXVJeWFFOVhlNEFZZnFkRGFyTzRXYnZXaDJ4ZUdqYnFxMlV0NTc4aVhyWkhRaDNyblgwSjNGN1htdjRCSGtxVGJQbjlIVmtXUmltMGtWd3VnUG5kLUg4U3dwWVp1RmkyLWJTek93X3dNNno4YjB4dy11MDZLdGdHbkhGVHJHZTVST0hfYjNIRmoyVnlnUkhYR3NaR1RobUk?oc=5",
+        "published": "2026-12-04T18:44:21+00:00",
         "source": "Goal.com"
-      },
-      {
-        "title": "New York Giants vs San Francisco 49ers kick-off time - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XOW5mVFRRNDE3MTZ5WkhxOGpoRGw3cHhzamJrQ3FpZWlNZDFGMHN2Z3pQQ1VVZ25oUC1vNnBiTk4xMmNRbTE1Uk1FWGdpMzRzMmhV?oc=5",
-        "published": "2026-12-04T16:39:09+00:00",
-        "source": "شبكة تواصل الإخبارية"
       },
       {
         "title": "Giants’ Week 13 Opponent: What to Know About the San Francisco 49ers - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTFWTGdtbDU3UVBNaXlKUDJhZlBRMXZreG1GcWktUVpBeldJWmVvUHN3ZDAtaEpwakNVSUVXdkc1X2E3VVJkX1hBZ3ppa292S1dPbnZDb0FaTmxaN1hBT0lHMUhIckx0ZVBmYV9EOHhaa09HRGdyUE8zeW5TZWtRTTJUWXl3azhI?oc=5",
         "published": "2026-12-04T16:24:00+00:00",
         "source": "Yahoo Sports"
+      },
+      {
+        "title": "Adam Schefter reveals San Francisco 49ers’ Mac Jones concern amid Brock Purdy’s absence - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkdDdU50eVVieXh3QUN1N3A1b2FUcnFKc1JhTS1XX0hCRlVhblQ4REdzMXhhN2laei14NTZVUkJNeWZ4UVBtY0JpQUFCcXVoQzlMWHAzU3NpZGQ5bkxXYUc4N0ZYX1NBSVEwanFYUGF2RlRfRmo4dUpIUnQ3dWtTb1ZWeGg4Sy1qeW5wWklfMl9OQQ?oc=5",
+        "published": "2026-12-03T05:43:00+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "Shanahan Talks QB Health, Previews Giants Ahead of Week 13 - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3psMUZudUdYUFh6eXRjQVRhTGFjSk1UZ21Da0IwZnktN0VnQmxFNzRTNTVfX1dBUjR5ZWlaNm80VUJJdjktV2JQcC1OUXVHLTljclROb0xVSXJIRzdodklwVjJuaGZscUpLWkJoT1d6R0N3T3liRlB5UkF2dXBZOW12VjlOUHBqNmNfTFFR?oc=5",
+        "published": "2026-12-02T21:16:35+00:00",
+        "source": "San Francisco 49ers"
       }
     ],
     "reason": "Preview: San Francisco 49ers at New York Giants, December 6, 2026 - Big Blue Interactive"
