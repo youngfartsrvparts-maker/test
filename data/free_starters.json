@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:34:42.593692+00:00",
+  "generated_at": "2026-12-05T21:30:38.433804+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -9,7 +9,7 @@
       "pos": "RB",
       "team": "HOU",
       "depth": 1,
-      "injury": "Questionable",
+      "injury": null,
       "status": "Active",
       "role": null,
       "role_confidence": null,
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 11628,
+      "drops_24h": 11010,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -37,10 +37,10 @@
       }
     },
     {
-      "player_id": "9501",
-      "name": "DeMario Douglas",
-      "pos": "WR",
-      "team": "NE",
+      "player_id": "6130",
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "team": "NYG",
       "depth": 1,
       "injury": null,
       "status": "Active",
@@ -49,24 +49,24 @@
       "why_flagged": [
         "Sleeper depth order 1"
       ],
-      "ppg_2025": 8.78,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 0,
+      "ppg_2025": 6.4,
+      "floor_2025": 1.1,
+      "ceiling_2025": 17.28,
+      "targets_pg": 1.12,
+      "carries_pg": 7.0,
+      "adds_24h": 1560915,
+      "drops_24h": 37395,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
-        "time": "16:25",
-        "home": "NE",
-        "away": "BUF",
-        "spread": -8.5,
-        "total": 44.5,
-        "opponent": "BUF",
+        "time": "13:00",
+        "home": "NYG",
+        "away": "SF",
+        "spread": -7.0,
+        "total": 46.5,
+        "opponent": "SF",
         "home_game": true,
-        "implied_team_points": 26.5
+        "implied_team_points": 26.8
       }
     },
     {
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 32610,
+      "drops_24h": 34698,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -96,10 +96,10 @@
         "home": "LV",
         "away": "LAC",
         "spread": 3.0,
-        "total": 42.5,
+        "total": 43.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": 19.8
+        "implied_team_points": 20.2
       }
     },
     {
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 70448,
+      "adds_24h": 68520,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 16968,
-      "drops_24h": 31496,
+      "adds_24h": 16872,
+      "drops_24h": 33960,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",

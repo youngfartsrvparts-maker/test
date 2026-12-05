@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T13:34:39.004605+00:00",
+  "generated_at": "2026-12-05T21:29:58.799131+00:00",
   "season": "2025",
-  "missing_count": 738,
+  "missing_count": 737,
   "players": [
     {
       "player_id": "11533",
@@ -6094,15 +6094,6 @@
       "team": "CHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11065",
-      "name": "Adrian Martinez",
-      "pos": "QB",
-      "team": "SEA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
