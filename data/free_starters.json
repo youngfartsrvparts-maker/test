@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:36:05.682581+00:00",
+  "generated_at": "2026-12-06T18:58:12.012303+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -29,11 +29,11 @@
         "time": "20:20",
         "home": "PIT",
         "away": "HOU",
-        "spread": -1.5,
+        "spread": -2.5,
         "total": 36.5,
         "opponent": "PIT",
         "home_game": false,
-        "implied_team_points": 17.5
+        "implied_team_points": 17.0
       }
     },
     {
@@ -54,19 +54,19 @@
       "ceiling_2025": 17.28,
       "targets_pg": 1.12,
       "carries_pg": 7.0,
-      "adds_24h": 1032993,
-      "drops_24h": 31401,
+      "adds_24h": 1275021,
+      "drops_24h": 57708,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
         "time": "13:00",
         "home": "NYG",
         "away": "SF",
-        "spread": -7.5,
+        "spread": -7.0,
         "total": 47.5,
         "opponent": "SF",
         "home_game": true,
-        "implied_team_points": 27.5
+        "implied_team_points": 27.2
       }
     },
     {
@@ -88,18 +88,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 27300,
+      "drops_24h": 62880,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "16:05",
         "home": "LV",
         "away": "LAC",
-        "spread": 3.0,
-        "total": 42.5,
+        "spread": null,
+        "total": null,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": 19.8
+        "implied_team_points": null
       }
     },
     {
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 55272,
+      "adds_24h": 95680,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -129,10 +129,10 @@
         "home": "ARI",
         "away": "PHI",
         "spread": -3.5,
-        "total": 37.5,
+        "total": 38.5,
         "opponent": "PHI",
         "home_game": true,
-        "implied_team_points": 20.5
+        "implied_team_points": 21.0
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 14496,
-      "drops_24h": 28448,
+      "adds_24h": 28056,
+      "drops_24h": 55632,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -194,11 +194,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": 3.5,
-        "total": 42.5,
+        "spread": null,
+        "total": null,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": 23.0
+        "implied_team_points": null
       }
     }
   ],
