@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:30:38.433804+00:00",
+  "generated_at": "2026-12-06T02:36:05.682581+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 11010,
+      "drops_24h": 0,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -54,19 +54,19 @@
       "ceiling_2025": 17.28,
       "targets_pg": 1.12,
       "carries_pg": 7.0,
-      "adds_24h": 1560915,
-      "drops_24h": 37395,
+      "adds_24h": 1032993,
+      "drops_24h": 31401,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
         "time": "13:00",
         "home": "NYG",
         "away": "SF",
-        "spread": -7.0,
-        "total": 46.5,
+        "spread": -7.5,
+        "total": 47.5,
         "opponent": "SF",
         "home_game": true,
-        "implied_team_points": 26.8
+        "implied_team_points": 27.5
       }
     },
     {
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 34698,
+      "drops_24h": 27300,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -96,10 +96,10 @@
         "home": "LV",
         "away": "LAC",
         "spread": 3.0,
-        "total": 43.5,
+        "total": 42.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": 20.2
+        "implied_team_points": 19.8
       }
     },
     {
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 68520,
+      "adds_24h": 55272,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 16872,
-      "drops_24h": 33960,
+      "adds_24h": 14496,
+      "drops_24h": 28448,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
