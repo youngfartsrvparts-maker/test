@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:58:12.012303+00:00",
+  "generated_at": "2026-12-07T00:58:32.094500+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -54,8 +54,8 @@
       "ceiling_2025": 17.28,
       "targets_pg": 1.12,
       "carries_pg": 7.0,
-      "adds_24h": 1275021,
-      "drops_24h": 57708,
+      "adds_24h": 867798,
+      "drops_24h": 59688,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -88,18 +88,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 62880,
+      "drops_24h": 66048,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "16:05",
         "home": "LV",
         "away": "LAC",
-        "spread": null,
-        "total": null,
+        "spread": 3.5,
+        "total": 42.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": null
+        "implied_team_points": 19.5
       }
     },
     {
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 95680,
+      "adds_24h": 95496,
       "drops_24h": 0,
       "next_game": {
         "week": 13,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 28056,
-      "drops_24h": 55632,
+      "adds_24h": 29392,
+      "drops_24h": 53376,
       "next_game": {
         "week": 13,
         "date": "2026-12-06",
@@ -162,10 +162,10 @@
         "home": "DEN",
         "away": "MIA",
         "spread": 16.5,
-        "total": 36.5,
+        "total": 37.5,
         "opponent": "DEN",
         "home_game": false,
-        "implied_team_points": 26.5
+        "implied_team_points": 27.0
       }
     },
     {
@@ -194,11 +194,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": null,
-        "total": null,
+        "spread": 4.5,
+        "total": 42.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": null
+        "implied_team_points": 23.5
       }
     }
   ],
