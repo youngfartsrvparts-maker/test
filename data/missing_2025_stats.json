@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T23:09:25.292948+00:00",
+  "generated_at": "2026-12-08T08:09:57.172864+00:00",
   "season": "2025",
-  "missing_count": 737,
+  "missing_count": 740,
   "players": [
     {
       "player_id": "11533",
@@ -614,6 +614,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "11931",
+      "name": "Austin Reed",
+      "pos": "QB",
+      "team": "BAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "13421",
@@ -2332,6 +2341,15 @@
       "team": "SEA",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "6847",
+      "name": "Devin Duvernay",
+      "pos": "WR",
+      "team": "BAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6484,6 +6502,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "6806",
+      "name": "J.K. Dobbins",
+      "pos": "RB",
+      "team": "JAX",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "6813",
       "name": "Jonathan Taylor",
       "pos": "RB",
@@ -6648,7 +6675,7 @@
       "gsis": 1514
     },
     "2026": {
-      "gsis": 1013
+      "gsis": 1017
     }
   }
 }
