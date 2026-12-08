@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 161.1,
+    "hours_to_lock": 148.9,
     "kickoff_utc": "2026-12-15T01:15:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -47,9 +47,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -63,32 +63,25 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "Titans' injury reinforcements bring encouraging news for Cam Ward - Titan Sized",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmVNVTBiRVRGTi1NTzFGaG9MRWFSenRuMEE3cXQwNnZyXzRmN29VNGVsaEJVOEppQ2VyZVZNMTZ2dzg0QlVZZjVtcVdtdjhQZDRBMGVXTkxxdlBBLVVya1ZVMVl6YXBmNEhJNnRKaHZHZDFfUWNwVER6d2cyLVdJRndHZjZCWWFSa2l2VXZyZWk?oc=5",
-        "published": "2026-12-04T12:00:00+00:00",
-        "source": "Titan Sized"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -102,7 +95,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -118,28 +111,22 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 133.3,
+    "hours_to_lock": 121.1,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 59,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "49ers’ George Kittle doesn’t hold back on Brock Purdy expectations for 2026 - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWdNOUlacnN0cU5oR2JCX01uZUo3ZXVVcjZmX3RIcmpnLTlWdlZpaG11ZERsX2FpSnBPWWZCYkFPVFVTSUFfTm54QmxQV1NfT1R0aFFhbVFkOWhIZVBQbFpNMGNkVzdYTVNOMWtoX2NIOXdUNmpaOXE3NjZkTnBibldaYmNJdE5oY0llRVB3?oc=5",
-        "published": "2026-12-07T09:38:09+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers’ George Kittle on Mike Evans injury: ‘Fractured ribs suck’ - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkxaUDVKVkZrLWtHQ2hSTlNsRFllUHUxdGJNYkc2ZjluN0JlZTVRempNWnlJZUhlOW56STZtRHhZcHNkRUliUXN2S3F2YlZOdnFRQVYydm9UcEoyRTk3N0Iwa1hDaG1PVy1QVF9RVmZiSDBaV3UtZ19tZ0JhNUtNbnQ5cVd1TTRsSmc?oc=5",
-        "published": "2026-12-06T21:49:33+00:00",
-        "source": "49ers Webzone"
+        "title": "‘Kick rocks:’ George Kittle is defying all odds after his Achilles injury - Niners Nation",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSV91NGhFZmZBTlJLb1pvTDhDaEVPRlRvdnhtSlZaZWt1YVpRakduSnl2U0k0SjktaWl1amdCUHA5d0RGRHBPRjNQNjRmUHNsZmxkQkdGQ05jOVJPWEE3LTB6ay1NT3o4clo5SnVDd3dPakJ2TDBxbHR2SE9WX0MxcGMwQlBTd1VKSmpUMXljUm9kU1lPNWtqc2Y3S0lla2h1Ql9HNGUwbUNLUFBsQl96eEpEMFNoR3M5VlN4OUZPZWh6N1ZZV29aQzIySDl6amhoR09BRA?oc=5",
+        "published": "2026-12-08T19:30:00+00:00",
+        "source": "Niners Nation"
       }
     ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
@@ -147,9 +134,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -163,9 +150,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 301.3,
+    "hours_to_lock": 289.1,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -179,9 +166,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -195,9 +182,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -211,9 +198,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": -2,
     "model_modifier": -0.5,
@@ -264,9 +251,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 65.1,
+    "hours_to_lock": 52.9,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
@@ -317,9 +304,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 65.1,
+    "hours_to_lock": 52.9,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -335,10 +322,10 @@
         "source": "NBC Sports"
       },
       {
-        "title": "Jordan Addison listed as limited Monday - Yahoo",
+        "title": "Jordan Addison listed as limited Monday - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOExDNHROS1RadWZ6aFJpQVZFek52TGYzblR3cTRPekVqLWFKbXJlR1diNVE0M0RiZUF5VFJHWFh0WXVWYWhxRkQ3UzNEZEwzOXk1QlQ5ZGFPRHVQelJWdFRNWVBndlJwRkFDNm14LXZoci1jWlR6Ti1ZaEJobVZMYzYzYVhEREdDdFZjMg?oc=5",
         "published": "2026-12-07T23:36:40+00:00",
-        "source": "Yahoo"
+        "source": "Yahoo Sports"
       },
       {
         "title": "Jordan Addison Injury: Listed as limited Monday - RotoWire",
@@ -359,10 +346,10 @@
         "source": "Yahoo Sports"
       },
       {
-        "title": "Final Injury Report for Panthers-Vikings: Will Jordan Addison Play? - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWVtVDlNM1RmTjg0Sjg3cTJObDV5VzhRM2pRYzMyaUswYlV6LXluUl9nTWdPSEpwR1RSRkxYTEs1VVhaQmNrMDRKMzZNRENxajlMaXpLWlI2dzNYMWpOaDZqNVpVaVdITjVyZ1U3d3Npb3dhWjVNalJENGlGbk1JMnEtV2V4TDg?oc=5",
+        "title": "Final Injury Report for Panthers-Vikings: Will Jordan Addison Play? - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNUZUSGtEYWg2SWdhSUJMemNsMy1LQlBSSnBFblJSQTlyc0tRV2tCY3FSSWZFdnVTX2tKZEllTHBHNEpURjFvTl9zVmM0ZG9DQVNpY3gzbnZaOUg1cHF0bzRyVmptUm1LTGtZOVlEbVBwamRIYWZ6QWltODAwdDJoazkzeHFEYTZOTGhGc2dCZU5lX2M?oc=5",
         "published": "2026-12-06T17:30:00+00:00",
-        "source": "AOL.com"
+        "source": "Yahoo Sports"
       }
     ],
     "reason": "Vikings WR Jordan Addison, LT Christian Darrisaw are active - Yahoo Sports"
@@ -370,9 +357,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 129.8,
+    "hours_to_lock": 117.7,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -386,9 +373,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-08T08:09:58.449861+00:00",
+    "generated_at": "2026-12-08T20:20:59.193446+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 133.3,
+    "hours_to_lock": 121.1,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": -3,
     "model_modifier": -0.75,

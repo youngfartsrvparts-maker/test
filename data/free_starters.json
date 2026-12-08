@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:10:01.056141+00:00",
+  "generated_at": "2026-12-08T20:21:02.260389+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 12996,
+      "drops_24h": 28074,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -54,19 +54,19 @@
       "ceiling_2025": 17.28,
       "targets_pg": 1.12,
       "carries_pg": 7.0,
-      "adds_24h": 28449,
-      "drops_24h": 94806,
+      "adds_24h": 24498,
+      "drops_24h": 351018,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "16:25",
         "home": "SEA",
         "away": "NYG",
-        "spread": 7.5,
+        "spread": 7.0,
         "total": 40.5,
         "opponent": "SEA",
         "home_game": false,
-        "implied_team_points": 24.0
+        "implied_team_points": 23.8
       }
     },
     {
@@ -87,19 +87,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11004,
-      "drops_24h": 18852,
+      "adds_24h": 53820,
+      "drops_24h": 35310,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "16:05",
         "home": "LV",
         "away": "LAC",
-        "spread": 3.5,
+        "spread": 3.0,
         "total": 43.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": 20.0
+        "implied_team_points": 20.2
       }
     },
     {
@@ -121,7 +121,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 29624,
+      "drops_24h": 72152,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -129,7 +129,7 @@
         "home": "ARI",
         "away": "NYJ",
         "spread": null,
-        "total": null,
+        "total": 45.5,
         "opponent": "NYJ",
         "home_game": true,
         "implied_team_points": null
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 21336,
-      "drops_24h": 8848,
+      "adds_24h": 72472,
+      "drops_24h": 24976,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
