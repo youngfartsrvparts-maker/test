@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:56:01.723788+00:00",
+  "generated_at": "2026-12-09T18:37:02.995852+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -9,8 +9,8 @@
       "pos": "RB",
       "team": "HOU",
       "depth": 1,
-      "injury": null,
-      "status": "Active",
+      "injury": "IR",
+      "status": "Inactive",
       "role": null,
       "role_confidence": null,
       "why_flagged": [
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 38646,
+      "drops_24h": 344256,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -37,10 +37,10 @@
       }
     },
     {
-      "player_id": "6130",
-      "name": "Devin Singletary",
+      "player_id": "8408",
+      "name": "Jordan Mason",
       "pos": "RB",
-      "team": "NYG",
+      "team": "MIN",
       "depth": 1,
       "injury": null,
       "status": "Active",
@@ -49,24 +49,24 @@
       "why_flagged": [
         "Sleeper depth order 1"
       ],
-      "ppg_2025": 6.4,
-      "floor_2025": 1.1,
-      "ceiling_2025": 17.28,
-      "targets_pg": 1.12,
-      "carries_pg": 7.0,
-      "adds_24h": 12483,
-      "drops_24h": 589995,
+      "ppg_2025": 8.26,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 15910,
+      "drops_24h": 0,
       "next_game": {
         "week": 14,
-        "date": "2026-12-13",
-        "time": "16:25",
-        "home": "SEA",
-        "away": "NYG",
-        "spread": 7.0,
-        "total": 40.5,
-        "opponent": "SEA",
+        "date": "2026-12-10",
+        "time": "20:15",
+        "home": "NE",
+        "away": "MIN",
+        "spread": -4.5,
+        "total": 39.5,
+        "opponent": "NE",
         "home_game": false,
-        "implied_team_points": 23.8
+        "implied_team_points": 17.5
       }
     },
     {
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 81738,
-      "drops_24h": 43938,
+      "adds_24h": 96738,
+      "drops_24h": 52320,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -121,7 +121,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 114816,
+      "drops_24h": 125296,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -153,19 +153,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 111120,
-      "drops_24h": 37928,
+      "adds_24h": 124120,
+      "drops_24h": 51928,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "13:00",
         "home": "MIA",
         "away": "CHI",
-        "spread": -16.5,
-        "total": 43.5,
+        "spread": -15.5,
+        "total": 41.5,
         "opponent": "CHI",
         "home_game": true,
-        "implied_team_points": 30.0
+        "implied_team_points": 28.5
       }
     },
     {

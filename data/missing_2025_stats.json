@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T04:55:58.083125+00:00",
+  "generated_at": "2026-12-09T18:36:58.833614+00:00",
   "season": "2025",
-  "missing_count": 740,
+  "missing_count": 743,
   "players": [
     {
       "player_id": "11533",
@@ -913,15 +913,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "7496",
-      "name": "Nick Westbrook-Ikhine",
-      "pos": "WR",
-      "team": "IND",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2020",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "11520",
       "name": "Lucky Jackson",
       "pos": "WR",
@@ -1531,15 +1522,6 @@
       "team": "GB",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "7599",
-      "name": "Jermar Jefferson",
-      "pos": "RB",
-      "team": "ARI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -3199,15 +3181,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "12457",
-      "name": "Jaydon Blue",
-      "pos": "RB",
-      "team": "PHI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "7039",
       "name": "Cody White",
       "pos": "WR",
@@ -3991,6 +3964,15 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
+      "player_id": "14058",
+      "name": "Malick Meiga",
+      "pos": "WR",
+      "team": "MIA",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "12538",
       "name": "Brady Cook",
       "pos": "QB",
@@ -4585,6 +4567,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "SEA",
+      "sleeper_gsis_id": "00-0033897",
+      "rookie_year": "2017",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "13411",
       "name": "Zavion Thomas",
       "pos": "WR",
@@ -4846,21 +4837,21 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "11582",
+      "name": "Carson Steele",
+      "pos": "RB",
+      "team": "PHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "11637",
       "name": "Keon Coleman",
       "pos": "WR",
       "team": "BUF",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "9489",
-      "name": "Justin Shorter",
-      "pos": "WR",
-      "team": "PHI",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -5521,6 +5512,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13208",
+      "name": "Kyrese Rowan",
+      "pos": "WR",
+      "team": "NO",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "6850",
       "name": "Harrison Bryant",
       "pos": "TE",
@@ -5563,6 +5563,15 @@
       "team": "GB",
       "sleeper_gsis_id": "00-0035596",
       "rookie_year": null,
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "7559",
+      "name": "Ihmir Smith-Marsette",
+      "pos": "WR",
+      "team": "BAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -5962,6 +5971,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13630",
+      "name": "Evan Svoboda",
+      "pos": "TE",
+      "team": "NO",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "12510",
       "name": "Jalen Milroe",
       "pos": "QB",
@@ -6124,15 +6142,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "13806",
-      "name": "Matt Lauter",
-      "pos": "TE",
-      "team": "NO",
-      "sleeper_gsis_id": null,
-      "rookie_year": null,
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "13350",
       "name": "Joe Fagnano",
       "pos": "QB",
@@ -6166,6 +6175,15 @@
       "team": "LV",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "12826",
+      "name": "Ulysses Bentley IV",
+      "pos": "RB",
+      "team": "CLE",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6439,6 +6457,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13879",
+      "name": "Jameson Geers",
+      "pos": "TE",
+      "team": "MIA",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "13437",
       "name": "Noah Whittington",
       "pos": "RB",
@@ -6666,13 +6693,13 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1660
+      "gsis": 1677
     },
     "2024": {
-      "gsis": 1627
+      "gsis": 1644
     },
     "2025": {
-      "gsis": 1514
+      "gsis": 1515
     },
     "2026": {
       "gsis": 1017
