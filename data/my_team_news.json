@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,38 +18,25 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 148.9,
+    "hours_to_lock": 140.3,
     "kickoff_utc": "2026-12-15T01:15:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 79,
+    "confidence": 65,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
-    "headlines": [
-      {
-        "title": "Bhayshul Tuten Injury Update: Is Jaguars RB Playing This Week vs. Bears? - PrizePicks",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEhjX0FjUWhWTHF3Mmd1STdPVkc5VHZvMy1kYzF1MDdaMTVVOG1rZ2lYbjV3NFdVLVRPZUlBUTFZc3B5azJMbUNyYVI3cmt5a01UR1FYanJOb01LXy1wa1FOS2otUXREUGJaX01zdzcwTmNIT2NISFFXTXRhLXUtSVVpWkNwZW4weXhSS0xMcXozUlQyTy1VakxNeVQ4SUItSlZETjZqOTNXZXhwQ3lHZFBvaw?oc=5",
-        "published": "2026-12-05T01:02:56+00:00",
-        "source": "PrizePicks"
-      },
-      {
-        "title": "Will Jaguars RB Bhayshul Tuten play vs. Bears? Latest injury update - Jaguars Wire",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSXRNSFNhRXZvZW9ENlNxa1BxZ25NM094TDd6dmthNmpQUklSWHEyTWhDOEZiMm9CLXUxb2JsS2hxeHhtZ0VGcDRWZUFISlhJWnlURFAyNFVhM1lFOGQxbm5sbEN0R2wwWEEzYUFRelgtdlpJS1RtWDJFeUNhVEIzb2xHZ29BMjczV1ZoSDBtMVp5ZGc1aGdtRWFLVkdIWEw0QkxJVkVodENPQ2dNSGRFY2NFd1UzOXVzM0l5c0JXc21WdV9DOU5lWVN4VFVUWFBmWXZfRnRoNlM?oc=5",
-        "published": "2026-12-04T22:42:00+00:00",
-        "source": "Jaguars Wire"
-      }
-    ],
+    "headlines": [],
     "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -63,9 +50,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -79,9 +66,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -95,7 +82,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -111,9 +98,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 121.1,
+    "hours_to_lock": 112.5,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -134,9 +121,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -150,9 +137,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 289.1,
+    "hours_to_lock": 280.5,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -166,9 +153,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -182,9 +169,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -198,9 +185,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": -2,
     "model_modifier": -0.5,
@@ -251,23 +238,17 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 52.9,
+    "hours_to_lock": 44.3,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
-    "confidence": 87,
+    "confidence": 80,
     "label": "Negative availability signal",
     "injury": null,
     "practice": null,
     "headlines": [
-      {
-        "title": "Locals in the Pros, Week 13: Romeo Doubs returns from injury as Patriots upset Bills again - Nevada Sports Net",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb01xTHU0UUQxUXRIYlpDMTR4RlNfT1ctY09RRHZBU2ZWOG9peDVDeDZVZC14OXYxWmhaM1YyTUhObEs2YWJ5MjNrUHpYbFFVMTVYZi1SN2pvczhGR1ZIXzdtOGN3UUR2bTNJdi1vc0VSZzBFSHFrWm5pazAxUkNKRVNIcEhIQnhYcklka0pmNG9ESmNydndrdzJNb3JzcWZ2S0E5amJyMU1kaFBKZlpUOXVndmNtbDFyMEJBbnJaNnRZMUtMRmF1R2lkcw?oc=5",
-        "published": "2026-12-08T02:51:10+00:00",
-        "source": "Nevada Sports Net"
-      },
       {
         "title": "Inactives Analysis: Patriots LB Christian Elliss, WR Romeo Doubs active for Sunday's Week 13 matchup vs. the Bills - New England Patriots",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYVlfVUp0c1RKanA1MFZNM1VvdWxJYlJNVWMzcDdJeksxaFF2cHYtY01pUWFNVUlINHp6cnR6MzgwNDBnSGtnZkNSYW5UNzk1Wmp3NWg5ZEFZOXhCZmwyQlRBQUJROWR1eTVhbE1XNkloVUpHUEJJU1RHTElpcG9VLTdBUW9jRTVfNkZMY3VVMEZzaWNNbjlwZ3RNZjhJZkc4YlRDLTFkUTh0NVEzejhhS21KeGxDYjNqZk1hSE9ZSEpMQ1ZPTUVUZWFWM1A5Snk2Tng4Nl9LSDg?oc=5",
@@ -304,9 +285,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 52.9,
+    "hours_to_lock": 44.3,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -323,7 +304,7 @@
       },
       {
         "title": "Jordan Addison listed as limited Monday - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOExDNHROS1RadWZ6aFJpQVZFek52TGYzblR3cTRPekVqLWFKbXJlR1diNVE0M0RiZUF5VFJHWFh0WXVWYWhxRkQ3UzNEZEwzOXk1QlQ5ZGFPRHVQelJWdFRNWVBndlJwRkFDNm14LXZoci1jWlR6Ti1ZaEJobVZMYzYzYVhEREdDdFZjMg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1BjbWxXYUgzcHU4SUhNeVY3SnpDNklVbzJtSG91ZGxHcVp5d0p5d1V1dU9HTG0zUkpDOGNYbHNReThuS2FGbGdwRTJTZDZiR3J2ZV9BcWdaLWc3YXZCZzBEWWE3T094ZEM5Y25LMkZZS3F4M0sxQVZEck5YdkVrZkNIVmlnU2RQWWFyVlNZYVo1Znc?oc=5",
         "published": "2026-12-07T23:36:40+00:00",
         "source": "Yahoo Sports"
       },
@@ -357,9 +338,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 117.7,
+    "hours_to_lock": 109.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -373,9 +354,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-08T20:20:59.193446+00:00",
+    "generated_at": "2026-12-09T04:55:59.375793+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 121.1,
+    "hours_to_lock": 112.5,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
@@ -384,6 +365,18 @@
     "injury": null,
     "practice": null,
     "headlines": [
+      {
+        "title": "San Francisco 49ers Sign 26-Year-Old Cornerback Ahead of Rams Game - Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2FSX3V4OVA3SV9SZTdUVE9vbXNSMVlOTDFYd21lempOTk56NXN3Z29SbmpPWHdGcC05b2s1TGpOOHA3UmdzeldRc2FvYXFBRUJjUDhrdlFvZ1NEbVV1Vzl1SG9aMTV2cXVvTlUyMTJWQUoyVHoxbTAxaUNJMDlNbnAxQU9nYzh2Snp3dUNGclNfR1ZvaUtYQ0JwYTlJYXc3ajZpeQ?oc=5",
+        "published": "2026-12-09T02:15:00+00:00",
+        "source": "Heavy.com"
+      },
+      {
+        "title": "49ers Promote DL McKinnley Jackson, Place S Malik Mustapha on the Injured Reserve List, Sign CB Art Green to Practice Squad - San Francisco 49ers",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmg5UnNoak16MmN6Vlg1cnFvek1ueU5KeEptZ1pzVEpTc1Z6TVpNWWh1aFM1cUY5dWxtU2E3NFZKREN3MVFQTlUxdUpQVFdyaTZhdEEwcEwtUHJmXzQ1TV80QktSLURKVkxEVm1aQThSNXE2eFJiNkpYS2paRy0zYkVwQjk4UTR3Si1YY0hxSS1pTWpDemhJUDVMUWMyZzNvOWs3SmluSmdRUkdDMUV1bUNFb25EZFV2Z3R6cHpnWkZyb2xjclJUQzBXMk9KZkl4NExOT3MzelB0ZVFTRk5wdG9R?oc=5",
+        "published": "2026-12-08T21:54:13+00:00",
+        "source": "San Francisco 49ers"
+      },
       {
         "title": "2026 San Francisco 49ers Schedule: Dates, Opponents, Times & Results - Draft Sharks",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQ2ZzOWk1cy1mYlpub2NRakhrNWhCWFVwOVBWVGpWVGRwM2FtYWRZRGgxZ0I0SFV2OHphLUxmQnY1TndIREFpWlVpdUhHVmhkbDhQbGt6WUo0U0Y2OEJObk5WVjJXTjg?oc=5",
@@ -403,24 +396,12 @@
         "source": "Draft Sharks"
       },
       {
-        "title": "Brock Purdy, Mike Evans ACTIVE vs. Giants; Week 13 Inactives #SFvsNYG - San Francisco 49ers",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdy1wYlF6V3hxSjlSSjFOUXJVbWNQRjh2RDJpSDJmXzRpVmpTMXRSRnV1cjlIWGE2MzdJRjlENWlrVEpNazVWS19yZ3EtSUR0Mm4xNUxKT1ZyRFJOM3g3clFEVmRNRkZXdVJpNkJVcE95T0ItelVqWklyMGpyWWtER0c2VVZTdGhLNWoyV3A3UHN4VkZqRnQw?oc=5",
-        "published": "2026-12-06T16:36:58+00:00",
-        "source": "San Francisco 49ers"
-      },
-      {
-        "title": "San Francisco 49ers vs. New York Giants: Key Storylines, Injury Updates, and Matchups to Watch - roundtable.io",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUFWeUhUVHNwTl84cFZoRTNWN25oNmFvMnhvMEtMRTJiUm56SHNIT1AzcS03MFpFalpQb0tCNVlLc0FKNUV6TTRYbXdYRkh0NkVCdGxPeXlYeTZ4aHpNSmU4dUFoUFFLODhRLTVsMGFnR05GUHFnd1pXRHluU1ZET1UweFlwZ3dNaS02MEdmZVljV2g5VU5iZWVka1hSdkEzTGhmZ2htam8xQUJQOXpQTDV5dzJRb3FqQzNzOEg5cnptVWNkUGdJd29OZHRpVHduWkJV?oc=5",
-        "published": "2026-12-06T12:00:48+00:00",
-        "source": "roundtable.io"
-      },
-      {
-        "title": "San Francisco 49ers vs. New York Giants: Key Storylines, Injury Updates, and Matchups to Watch - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDZsUVpRbHNFWmRfN0l1XzkzdDA5VFl5Q3hHeVM5bEFESVdPM1NYbUVqOEdTWkdXZjNGYjVpQkh1eFFzYmRpWWFocGNIN3hfVjZPZUVUSk9JdEd0SzhUa3hwcFB6UkVSbTRDMzA2VHpIM05SRGJFQjlDZ01NbW1YVA?oc=5",
-        "published": "2026-12-06T12:00:04+00:00",
-        "source": "Yahoo"
+        "title": "How to watch New York Giants vs San Francisco 49ers NFL game LIVE: A huge NFC clash at MetLife, online streams, TV channels, and kick-off time - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0JaQlp3R0tjYXJvckV1Vk1NODRJTDlsOHpSbnN5TTJ1bkNrZS12QmlUdEladFlIZlZ3OGdQblhMMGZmQXRiSkswdEc3dlRpdjhmMUhBYXpxLVZTNzV0azl5b3UzNjBNNmlzNDFDYldUcXZFN0M3RnhqZ0E5NUM5S0dEeExncHNIVDFwaHFHSmVvblBfamwyY3RzQnVyY1pnVEphUmotemM4SldhczQ0aF9hZjhyRDBBdTNqQ25zVmd5cWVT?oc=5",
+        "published": "2026-12-06T18:00:00+00:00",
+        "source": "Goal.com"
       }
     ],
-    "reason": "Brock Purdy, Mike Evans ACTIVE vs. Giants; Week 13 Inactives #SFvsNYG - San Francisco 49ers"
+    "reason": "49ers Promote DL McKinnley Jackson, Place S Malik Mustapha on the Injured Reserve List, Sign CB Art Green to Practice Squad - San Francisco 49ers"
   }
 ]

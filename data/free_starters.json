@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:21:02.260389+00:00",
+  "generated_at": "2026-12-09T04:56:01.723788+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": 1.71,
       "carries_pg": 9.29,
       "adds_24h": 0,
-      "drops_24h": 28074,
+      "drops_24h": 38646,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -54,8 +54,8 @@
       "ceiling_2025": 17.28,
       "targets_pg": 1.12,
       "carries_pg": 7.0,
-      "adds_24h": 24498,
-      "drops_24h": 351018,
+      "adds_24h": 12483,
+      "drops_24h": 589995,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 53820,
-      "drops_24h": 35310,
+      "adds_24h": 81738,
+      "drops_24h": 43938,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -121,18 +121,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 72152,
+      "drops_24h": 114816,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
         "time": "16:05",
         "home": "ARI",
         "away": "NYJ",
-        "spread": null,
+        "spread": -3.0,
         "total": 45.5,
         "opponent": "NYJ",
         "home_game": true,
-        "implied_team_points": null
+        "implied_team_points": 24.2
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 72472,
-      "drops_24h": 24976,
+      "adds_24h": 111120,
+      "drops_24h": 37928,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -194,11 +194,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": 3.0,
+        "spread": 2.5,
         "total": 41.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": 22.2
+        "implied_team_points": 22.0
       }
     }
   ],
