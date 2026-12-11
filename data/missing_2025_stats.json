@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T07:54:58.436440+00:00",
+  "generated_at": "2026-12-11T00:52:49.910625+00:00",
   "season": "2025",
-  "missing_count": 743,
+  "missing_count": 746,
   "players": [
     {
       "player_id": "11533",
@@ -352,6 +352,15 @@
       "team": "DAL",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11145",
+      "name": "Tanner Brown",
+      "pos": "K",
+      "team": "NO",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -910,6 +919,15 @@
       "team": "CIN",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "7496",
+      "name": "Nick Westbrook-Ikhine",
+      "pos": "WR",
+      "team": "IND",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6041,6 +6059,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13034",
+      "name": "Tyrone Broden",
+      "pos": "WR",
+      "team": "SEA",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "11256",

@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-10T07:55:02.353743+00:00",
+  "generated_at": "2026-12-11T00:52:53.553127+00:00",
   "league_id": "1388315713940262912",
-  "count": 6,
+  "count": 5,
   "players": [
-    {
-      "player_id": "5892",
-      "name": "David Montgomery",
-      "pos": "RB",
-      "team": "HOU",
-      "depth": 1,
-      "injury": "IR",
-      "status": "Inactive",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 9.82,
-      "floor_2025": 6.0,
-      "ceiling_2025": 15.87,
-      "targets_pg": 1.71,
-      "carries_pg": 9.29,
-      "adds_24h": 0,
-      "drops_24h": 600582,
-      "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
-        "time": "13:00",
-        "home": "WAS",
-        "away": "HOU",
-        "spread": -3.0,
-        "total": 44.5,
-        "opponent": "WAS",
-        "home_game": false,
-        "implied_team_points": 20.8
-      }
-    },
     {
       "player_id": "8408",
       "name": "Jordan Mason",
@@ -54,7 +21,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 16570,
+      "adds_24h": 11215,
       "drops_24h": 0,
       "next_game": {
         "week": 14,
@@ -87,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 92706,
-      "drops_24h": 40782,
+      "adds_24h": 61698,
+      "drops_24h": 23844,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -121,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 64008,
+      "drops_24h": 27856,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -153,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 78648,
-      "drops_24h": 42520,
+      "adds_24h": 26968,
+      "drops_24h": 26784,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -194,11 +161,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": 2.5,
-        "total": 41.5,
+        "spread": 3.0,
+        "total": 42.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": 22.0
+        "implied_team_points": 22.8
       }
     }
   ],

@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,25 +18,62 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 113.3,
+    "hours_to_lock": 96.4,
     "kickoff_utc": "2026-12-15T01:15:00+00:00",
-    "score": -1,
-    "model_modifier": -0.25,
-    "confidence": 65,
-    "label": "Some availability risk",
+    "score": -3,
+    "model_modifier": -0.75,
+    "confidence": 95,
+    "label": "Negative availability signal",
     "injury": "Questionable",
     "practice": null,
-    "headlines": [],
-    "reason": "Sleeper injury/practice status is the main signal."
+    "headlines": [
+      {
+        "title": "Bhayshul Tuten Logs limited practice Thursday - Fantasy Footballers Podcast",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDlna3RrSGtvMV9SZXVHQ3hNbmxjZFVsaVNxRUhCNXhPeHJKTDRWNDcwYmVFd3U1SXI4NHl5VWVfeVFCWFMtR3NCS3NESTRhNDVyZ3RZOHBsbmE4Nl9nVVk0c2ptTVh1M3I4MnZSd0oxNmlSeEZoNlBQRkxxS3U4TFFmd3NoSXJfaEZ5WXV0R1dZU20tbW81eFl4ajQ?oc=5",
+        "published": "2026-12-10T22:52:30+00:00",
+        "source": "Fantasy Footballers Podcast"
+      },
+      {
+        "title": "Bhayshul Tuten Injury: Logs limited practice Thursday - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0Y2cWlhQXk0VDJIZGc3VVdIRDR4UUwzNGp4N0xMWVlIZDE4WlVZWmtqWWR1bWFZNExfYTg4R0hJZlpVWXcyWFNRTkR5WVQ1eU5ya244cGFqT3p2WGZOZjlMblc3Q0c5NlFFbWFMUGhZcGhtV3Y0TDJ3NVVHUHRRNFBDNFM1bWtBajhJNkxGRlIwRUVvU0VWckFwR19hZml6N2F5Tzln?oc=5",
+        "published": "2026-12-10T22:41:38+00:00",
+        "source": "RotoWire"
+      },
+      {
+        "title": "Jaguars list Bhayshul Tuten, Parker Washington as limited practice participants - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQanN1LWI3YzQwNGRheVlGQmhzeWFuY1ZCSTFjTzU2YTVzUzBKczlIWE9qWFBGV1ZSek5ld21lbUdDeXE1ZzNNQ211Ym5TMElhTmJaeHpIRFNMMlhRMkV1S01oX19BcDl0bDVZR2xZa2ZZS1owc09nZ1JWclRiSGN4b292dDZkN2lVVHZpZzFrTks3dVhHZXpiYVlib1U2a05yV3BwLXdBbTl2azRvNlFKejE0ZGFlUU96YVBONUpDZjdWRkFTZXZFeVlkLVhsLVpjYmhhT1dSZw?oc=5",
+        "published": "2026-12-10T22:35:33+00:00",
+        "source": "NBC Sports"
+      },
+      {
+        "title": "Bhayshul Tuten (foot/ankle) not seen at practice - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDVieXc0RFJUNDA4MzJuZ2t0YTEyZEZ1dGFVVllDZHdyb0twTElBN25CZmhYZ1FneUZWNlpvdW5sWS1OeW42bkVBRFNKOXFxUGV4d05KY2hsbDNxRWh0YmEyLS1Ec1ZEbTZtUGZxdEV2ZXBBM25fMnVTd0VQRV9xcDNncXhDZEoyamt3ZXIwbFBIN0d3T2p0ZXk3dDBVRk5sNkhIaVFweVJFN2RxX2dDb0hB?oc=5",
+        "published": "2026-12-10T22:16:36+00:00",
+        "source": "NBC Sports"
+      },
+      {
+        "title": "Jaguars’ Bhayshul Tuten Gets Concerning Injury Outlook From Liam Coen - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaU5zTm8wREMyQjBDbF96cHVaUV9pUHBab21tZTZidFhtbGV4Vll0dWQ0SjFmMDBVTkdMMjJHeWc0OEUySGJ3Z0Q0XzZLYnJiTnA0WmZTc2hHSTNBRnh0M0V5YnlFYjlTTFBOVllvWWY1NnFlVDQ2V3JEWG1WejlhS2xYR2U2SkVkX0FLV0FiV2FpVGgxUWc?oc=5",
+        "published": "2026-12-10T20:36:34+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "Fantasy Football Injury Update: Will Bhayshul Tuten Play, Plus is JK Dobbins a Streaming Option? - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUUyYkxXRVNvWVVhc01ueUtoTm1xeTY5TlJJTURJNHlTVV9YTXdWaEwzTGhrMWRRUVpVa25hczVVY2JOQ0M3UlBuYklpREV1dXVrcmtaLXI0cmk4eVNJbW1LdnpfMnpnYkJaRWJaTU5HX3ZoeDRRSFpxN3ZjcHhoaFBIV0x2Ym95MWpScW8yeTJ2dlFHa09Rcm9EbjhlNDBJbmExVWVNbV8?oc=5",
+        "published": "2026-12-10T20:17:06+00:00",
+        "source": "Sports Illustrated"
+      }
+    ],
+    "reason": "Bhayshul Tuten Logs limited practice Thursday - Fantasy Footballers Podcast"
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -66,9 +103,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -82,7 +119,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -98,9 +135,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 85.5,
+    "hours_to_lock": 68.5,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -110,21 +147,21 @@
     "practice": null,
     "headlines": [
       {
+        "title": "49ers’ George Kittle sees opportunity for tight ends with Kyle Juszczyk sidelined - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWdPc0xQRWVYSU4zc29Qd2RoUVo0TkJsZ2lKZ0dFUjFUSlpYMWJmRjhOSzdla3JnM3BhX1FWcERhWmFBMkNfYTJuQUpZOWtVbnI1VTJnQWxHbXpRN0hNOWsyandFRXo3bEdUYzBlbHlWVjRETDdGVExoaFdXdUNfNFM5dG5KTmJKaDBNdXltTTZxVTZK?oc=5",
+        "published": "2026-12-10T09:54:44+00:00",
+        "source": "49ers Webzone"
+      },
+      {
+        "title": "49ers share encouraging George Kittle update ahead of Week 1 vs. Rams - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG5rZ3ZVRkV0NzJSUDFVcHU3UG16aDFqclV6R0ctRndFVkFUZ0ZMT2NqV2pYdmtKM0JzT1JvM0NJVzh3bWNDaXp1Z0pqRGxNNVZwZzFVY3hSUUJkeXNRdVAwRDRpWWVwaDA1OFlhSko4czNobjJOT2lwS3M0aTVfcTZ1MzJjTF90TG50OQ?oc=5",
+        "published": "2026-12-10T09:29:25+00:00",
+        "source": "49ers Webzone"
+      },
+      {
         "title": "49ers training camp: Osa Odighizuwa shines in practice, George Kittle ramping up - 49ers Webzone",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDNtVEh3T3RkdlNiNWxWZi03YXRTZGpmR2ppZFZfNlBMN3ItcGxlWlI5WXZ6Q2tGTU1jNG5vTURpeUw1TzN6OVhaeF81MFAtWVR6Qk4xSGhVaXBNTElIVE5VM1dlTFBCLUtpM1BqY3BnS1k0ZHE2M1ZrNjFCSFNERFZCYk9aTmtUbGpwczlmRmxaQlU?oc=5",
         "published": "2026-12-09T12:24:20+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers update: NFL insider shares blunt assessment of George Kittle’s Week 1 status - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkpYcV9sWXo0SEVVYWxQWndHbVhwd3pBdUlOUEJNOWQ3T0dEaWJLQ1ZsS3BWeWhlMzFFMGlSV2l3U3JxblZ0S3BHOGpUa0w2Yy00SUgtdngxWFBXY1RnY0NBUnN3VjVnbXUtSUtRZFN5OXJ4X1poSWhIYllIZkkwUl8ydnZiV3FhbHJB?oc=5",
-        "published": "2026-12-09T11:39:26+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers announce update on George Kittle’s game status vs. Seahawks - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3BQd3pmS2c4M1RQUDFXZGg0V0pPZG5NZUJTcExWMGVJdEFGeE5tTzd3ZXVSc3FBQ1lGY29yTXNIVlgtUnRYaGdTSXJpWnFMb1IzeEswOEhXYXRoOV8xN2JLaTlsTnlNelN3LXFMQ0U5NVlJenM5cGdQNGhLSDJRbEo3UmZDUlpnNVJnQjRR?oc=5",
-        "published": "2026-12-09T02:38:20+00:00",
         "source": "49ers Webzone"
       },
       {
@@ -139,9 +176,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -155,9 +192,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 253.5,
+    "hours_to_lock": 236.5,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -178,62 +215,62 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
-    "score": 0,
-    "model_modifier": 0.0,
-    "confidence": 87,
-    "label": "No material negative news found",
-    "injury": null,
+    "score": -1,
+    "model_modifier": -0.25,
+    "confidence": 95,
+    "label": "Some availability risk",
+    "injury": "Questionable",
     "practice": null,
     "headlines": [
       {
-        "title": "D'Andre Swift (knee) limited at practice Wednesday - FantasyPros",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkRKTWFMOExzNTR6M3NXQm9JcE4yemw2Wnc1TkNKNk9TQWM5RUFGVjRobUdpeHpsdzJjUmNyXzNvUzZkUlJieUV3eVdlWXVoX0tQVEZrdGFVM1hNZFZhbUZsU0xDVmZKcFd2V1VqX3A1Z215N2VYRF9zYUxmZVJtSG1PajNRODlmZGdTdHh1TnN4YlBUdGdF0gGcAUFVX3lxTFB0X0R6T0M1M0dFNTVhd1lHNU9mN1ZwRVFiVVRVcC16MmpORHpNRU1tRHhUZVBJdDNOUXlpR0NsbGFxYWR5Q28zSHlpNUdFY05RQ09xRGF4WVZlcXdVV0RhYm1JR0dhb3oxWVZSczVpeTdaTnphUXg3TWRQUkJ6YXQ3X2h6TFNvTmt0VU5sTGM4cjVCdjJ1RDB2d3VGeQ?oc=5",
-        "published": "2026-12-09T23:53:12+00:00",
-        "source": "FantasyPros"
+        "title": "Bears practice report: CB Kyler Gordon 'back,' RB D'Andre Swift limited - Chicago Sun-Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1A1aElsejB0bGlIWU1mUTRGV293bGJYNmwwYl83SUtzVGdEQml0bnNuMUNiRnV1VTcyeGMyUUJXMVVNbUFQdll5VXpINDRQQ3paaTVpZzVtbWFVMnRaa00wQ2lJZElrbi1lQWlsM3duNThBeExDNERfRV8ycTVEU25iTHNIOHZRbHpvN09ya1o4aTZTdTNESjhudHc5QQ?oc=5",
+        "published": "2026-12-10T22:15:00+00:00",
+        "source": "Chicago Sun-Times"
       },
       {
-        "title": "D’Andre Swift (knee) limited at practice on Wed. - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXVjSWxqOTFtb1V6bldUZjIyejNYNk9uV1Q4bnhjLW54U2dGWldzWlFNTDhubjFLc3ZSakJSZ0x3dDVUQkh2aUZLVHBFNjJldy1rR0FqbDE4ckI0bmpjYkdzQVlGeWUtUHA0NTNSalFTZ2dla25qd2JhUV9uYk11XzVMb0dSX2dzWGFPWXFSUzllbE5VOVlIcDdQbFBHZnZOOFpoMTY1aVZoVzVQeXB3?oc=5",
-        "published": "2026-12-09T23:51:23+00:00",
-        "source": "NBC Sports"
-      },
-      {
-        "title": "D’Andre Swift limited in Bears practice Wednesday - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGJHcW1neU5uVzhUVm0wM0FIRkZUeE5VblpDcGNkWE1xWFM2N2EzY1NwYUtYX0xqa1g2Mi1aZU9FY0FTRWhCUF95SHZPamo3YUMweWtWd1F2VDAweUlham0xLTBFcnVLR0NTcV83cU1YaUlaOGRrdEh4c0Z5NTZHNF9tSG9iaHAtWW1mei02d1k5Q3hHak1HQWlZNXlPN3hEVFNxZmR0c2hQd0RpeWpz?oc=5",
-        "published": "2026-12-09T23:38:13+00:00",
-        "source": "NBC Sports"
-      },
-      {
-        "title": "Colston Loveland, D'Andre Swift & More Bears Injury Updates From Wednesday Practice Report - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHl3RUV5bHN0ZnRyc01fNlFTalExMkpieURNUms2YV83ck85UjNGQzJ3enpFNG9CUW9IcVJsY2Yweldhekh4R0JnWWYwbVFXWm45Q3BIX0pjY1VuQWloRlFGeGZLRDBJOUxPMWoyb1FtajB0VXpxRnp4eGstTXgyaU9DQXBSZHA4RW51UTFHMlYyZWZ5c1FJQmphZ1cyR3o0cmlOc1RsWDB6NDBtNEtMSA?oc=5",
-        "published": "2026-12-09T23:12:36+00:00",
-        "source": "Sports Illustrated"
-      },
-      {
-        "title": "Bears first injury report: new D'Andre Swift problem, Kyler Gordon update - Bear Goggles On",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblpPLW1HNk4xZ0ZKeDg5dXpNdkZ5UWxWTUE4OVJhSHUtZmp0MmZFU1pTeWdUQUxRV25nSlBkMmJHaVZ0UTdkeXhCRVZ3TFNBME9oaGRNZnNHOHVRbV9BWGtxZ0d4MVlMNm1SNkVRMGFhYWNGSlJlNWc4aFN5T1N4Q3F5UDY2cVZLbXUwNExFdnVsZXpRSzYtYVVYSHoyUQ?oc=5",
-        "published": "2026-12-09T23:11:02+00:00",
+        "title": "Bears' 2nd injury report: D'Andre Swift update, Kyler Gordon trending upward - Bear Goggles On",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVhsckxwWDJVVV9UMFFPQkx0bWc2RUprazFNR1E4cXhCWXFMMzlRakZhcFRaVVBpdjlNSFBIWTJVSFBfR0JlM3Z2QVNKeFE2YTN3cmo4akhaa2NOTFVkTFZvZnp6MExUQXM4bmdPY21EWTVLbzZkeWRUQXU2dTNMRjRmYVFib25EenpsR0hDNk56ckxXM0NvaXN1cF8zVkFj?oc=5",
+        "published": "2026-12-10T21:55:57+00:00",
         "source": "Bear Goggles On"
       },
       {
-        "title": "D'Andre Swift listed as limited Wednesday - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbkFpZElLVkNaQ0VsNHN5dkpVUXNrQ2dBd1BJMGVHMG9JTUg1VWhNeTFkTHdqMkptcFNXZm40WklGb09sb2NvTU10OWIwUHh3M25wZFlTdEF3UExmRWpsS3lDanVkbGlHSjVIRVktaUVhSEtpTWxLWDBZb3ozeGozUHpjX3RpalRwREtVOXVn?oc=5",
-        "published": "2026-12-09T22:46:09+00:00",
+        "title": "D'Andre Swift, Colston Loveland & Other Injury Updates From Bears Thursday Practice Report - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFdjYTVNX1VXQU12UTU5aEVGNkZ1N2Zydm50MWZuNVFqT2Z0T2NFMm5ZOWFfbnFiSW9jYVJCNzlrTzZUWWdyOUhIVjZURkRFVUtRRU5oYWV2ckdlRVhfSkR6QVFKOC1XcDlnMUVfX2FSZnZ4ZGIzcVdCa21mZW5rNjdPdnRxWm53elk1ZHlWRjl1dW1aOVh5NW1UTGxBdG04SzhGaW1LeWVsM3U4ZFFB?oc=5",
+        "published": "2026-12-10T21:29:52+00:00",
+        "source": "Sports Illustrated"
+      },
+      {
+        "title": "Bears-Dolphins Thursday injury report: Latest on RB D'Andre Swift - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3dCc1AyaG9oRmpTNnp6T1g4NGd5T3Uzb183Y0FkSHFFU2JzSFZ6T1VEX00ySG80UUJzblpGc1Y3M2lZTmlrOU9tWUV4ZVpsRUFxMUxwSktTc2tFWmk5XzRaeGJjMkFUeFJhSjNoLUxpRHNObUM1SEl1ejJnVUlGSTRTSk9EYjdPY3VxWjdn?oc=5",
+        "published": "2026-12-10T21:07:35+00:00",
         "source": "Yahoo"
+      },
+      {
+        "title": "D'Andre Swift listed as limited again - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEstMzJmTlo1dVNfT1J1MzZaOV9wZkluLWVMT2IzQ2o3S01SQXdUcXg1UHBmQXhqNnB5OWxpM1BLamxzMnlJRXdFSVR0MjRUSDNBRkcwd3ZFMlR0U1RiX3phMEdEREJzaVhsYzRmSHJ2X3NUa09CcHI1bXlXZ3FXWkxfTmQyQnp0R0ZOY0FVZw?oc=5",
+        "published": "2026-12-10T21:00:35+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "D'Andre Swift (knee) limited again Thursday - FantasyPros",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjRyWldrd2UtWlpuc1lCTU5DUWJZbFJnNkZaaUtERmctOHpEdVhYZkdUcjBEMXFDTEZIcDNYRTZiLTRNVU5UbnhSTjhIYmNqTkxFREJxSV93NUNGazh6ckt3Z29CYXFUV3UzbWZmYW8yR084ZGx1MWNWN2tIZkZxY0owblVxNlZBUzBRTGNnemR6UdIBlwFBVV95cUxOSUlyN3M2UV82OTJ4b0wyU3Q5cVRTa3c0amJ4eUdHNHBhZnBTOTBtUXB6cnJVbHN1N2luQVJfV0pmdTd5c2hPVnpvNUNvZXBZNGtndDRxY0dScTYxUGthOWRpX3NTNGFWRjFtMkk5dnhQYVpxMFR6VHd2TFJ1ZWZsTEh4NUlkVE1OR0VJeVhOS19EaHJBVVRN?oc=5",
+        "published": "2026-12-10T20:51:21+00:00",
+        "source": "FantasyPros"
       }
     ],
-    "reason": "No material roster-specific risk headline found in the last 3 days."
+    "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -247,105 +284,68 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
-    "confidence": 73,
-    "label": "Some availability risk",
+    "score": 0,
+    "model_modifier": 0.0,
+    "confidence": 45,
+    "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "Falcons | Drake London questionable to return with shoulder injury, heads to locker room - Fantasy Guru",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDE0TnprdVZFVzVleGhHRHM1MWp2ejNjQl9iblI0UHpnQXI1aGJVOWV0cXNNZW9ZVWZEeHRnOXNmS3A5TC1TRl93d2NZT0Y5czV6QzNVTEVMdUVRTWl6Wkt3WTZkTUZkTlBHd3M4N3dJMlFSMVdwc0lNWnBOaTJIVGMyUlRNckVpUlVJY2tyaFI5cGc4THdERkxzUk1SSWZ6QWpOd0hVTmVVTG03YXA0TnVBa2hsZw?oc=5",
-        "published": "2026-12-08T02:58:59+00:00",
-        "source": "Fantasy Guru"
-      },
-      {
-        "title": "Falcons Suffer Injury Scare with Star WR Drake London - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONWNXRXk2NjE1ZHUtS19GRUhkTTVNaXNUOTN1bElfYlBIQ0Q2ZTVKVmVfN09pVjltLVZKZnU4QV9XT2NwekFOVm1lY3JHeGo4cm52OE5qVWVuQndIcFljdkJNZHA3bE5uUW0tWng4N3ZJMnA0ejhIbTZ0Ty1xZXk5TEN1Vl9pOG4yQ3lVc3FnYVhaVlE?oc=5",
-        "published": "2026-12-06T18:59:05+00:00",
-        "source": "Sports Illustrated"
-      },
-      {
-        "title": "Falcons WR Drake London suffers injury vs. Lions - Falcons Wire",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ0h2eHRnSkZxb3pkcTFaQW4xTk5WUjRKUW9OcXhqZWF2ZjZtMkFHX3hRRXlzeW5GSE5tN01UaW5uN3NQQ1NJQWdRcEZMOEVSOU91MzRkUzg4cHJZVEZ0X2hFS3hDUW1wajdjRlJscEZVNHNQNTFDX1AxZG5rSHFGZWNqZnNYbFB5cngtYkx5QjEtaGN5TXRqZUFmVGtST29xZmRKU0JESW9JNUdSX0JrUU9RazA3NVFtcFE?oc=5",
-        "published": "2026-12-06T18:52:00+00:00",
-        "source": "Falcons Wire"
-      },
-      {
-        "title": "Drake London questionable to return with shoulder injury - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGhHVUU0TkFFNTUyaFVRa25pUHhXcGExNV9iQ2UzQ09RY19KVnhudTJYV0pHWmFSVjJfQTcwMWVTNWxBcHRCYUtLNFBhSldmMHkyQXcyd0FPMlR1dThmdDAxX2t2VU43T1JWOEFPSEJfaGRwcFdxRlhSTldHRklJWjQ2RTU3UFdudWFmZnR4MGJ0QVVTYUFmV0FfNGFfVG92Qlp3YjZzc0hma1dmYnk0MmZRTHQ2YWtYSWc?oc=5",
-        "published": "2026-12-06T18:43:08+00:00",
-        "source": "NBC Sports"
-      }
-    ],
-    "reason": "Falcons | Drake London questionable to return with shoulder injury, heads to locker room - Fantasy Guru"
+    "headlines": [],
+    "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 17.3,
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 0.4,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
-    "score": -3,
-    "model_modifier": -0.75,
-    "confidence": 80,
-    "label": "Negative availability signal",
+    "score": 0,
+    "model_modifier": 0.0,
+    "confidence": 59,
+    "label": "No material negative news found",
     "injury": null,
     "practice": null,
     "headlines": [
+      {
+        "title": "Romeo Doubs Week 14 Outlook for Fantasy Football (2026) - RotoBaller",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEJiOW51M3l2WGJGc1RsY3R3eV8wcnQ3SjgyRGJ3Y3E2OFZVNW5IQUVBYjB6RWphVjJLX293RnB3Q0UydmMxM0JsYXNYTTR2N1hMNEdKU1pTTHVzWkFES1hLZ2ZEWW1oa3l0dnNpUktTOWYtbmpDdkhKa0ozRXFNdnpjNUxETzQ1dWNDU3hiT0xuTnFXT21GNlZLYXNhTmxfelY2c0hn?oc=5",
+        "published": "2026-12-10T00:58:17+00:00",
+        "source": "RotoBaller"
+      },
       {
         "title": "Locals in the Pros, Week 13: Romeo Doubs returns from injury as Patriots upset Bills again - Nevada Sports Net",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb01xTHU0UUQxUXRIYlpDMTR4RlNfT1ctY09RRHZBU2ZWOG9peDVDeDZVZC14OXYxWmhaM1YyTUhObEs2YWJ5MjNrUHpYbFFVMTVYZi1SN2pvczhGR1ZIXzdtOGN3UUR2bTNJdi1vc0VSZzBFSHFrWm5pazAxUkNKRVNIcEhIQnhYcklka0pmNG9ESmNydndrdzJNb3JzcWZ2S0E5amJyMU1kaFBKZlpUOXVndmNtbDFyMEJBbnJaNnRZMUtMRmF1R2lkcw?oc=5",
         "published": "2026-12-08T02:51:10+00:00",
         "source": "Nevada Sports Net"
-      },
-      {
-        "title": "Patriots Announce Final Romeo Doubs Decision Hours Before Crucial Bills Game - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUp6STlSMEhsNUdhdnFSVGJNTVhYNHR3cmhGRGcyM3hxN1BSMGwzb050djNHaTRBYW1aNXlxc2xZQm9mR243anZZcXJYLWZWVDFRNUVLRUJFTTVIVTBsR05GdWY3WnhwZDF0bGdBZVFETDN0akxZOHZzcmxrT0tGME9yTVNuckMtNUlBTVNlWlFEdw?oc=5",
-        "published": "2026-12-06T23:18:23+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Inactives Analysis: Patriots LB Christian Elliss, WR Romeo Doubs active for Sunday's Week 13 matchup vs. the Bills - New England Patriots",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYVlfVUp0c1RKanA1MFZNM1VvdWxJYlJNVWMzcDdJeksxaFF2cHYtY01pUWFNVUlINHp6cnR6MzgwNDBnSGtnZkNSYW5UNzk1Wmp3NWg5ZEFZOXhCZmwyQlRBQUJROWR1eTVhbE1XNkloVUpHUEJJU1RHTElpcG9VLTdBUW9jRTVfNkZMY3VVMEZzaWNNbjlwZ3RNZjhJZkc4YlRDLTFkUTh0NVEzejhhS21KeGxDYjNqZk1hSE9ZSEpMQ1ZPTUVUZWFWM1A5Snk2Tng4Nl9LSDg?oc=5",
-        "published": "2026-12-06T20:01:03+00:00",
-        "source": "New England Patriots"
-      },
-      {
-        "title": "Final Week 13 injury update for Patriots’ Will Campbell alongside Romeo Doubs for Bills showdown - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcy1NZnN2a0Z0S2VINUZkcFpub3ppcmI3ZVAwVUFnamo3SDFxUkRxTHpzTkhlZ21KbnVnalJaZzRrWlVMVEpEYUVGNEFZTm5oX0M5UUxGdzBGdnd1a2YxdkI5WWRua3hxSlN1cXN4ZnRVS3NZODBnSDBvbkNoMGxPMFo5QnF3WGJiZXc?oc=5",
-        "published": "2026-12-06T16:00:33+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Is Romeo Doubs playing today? Latest Patriots WR injury update for Week 13 - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHlCRDB6Y3FJY2k2OGloQW9tVXlkZmFhOElyNFRXQ1JYQmVNME43RVhLTE1MUTJZRXktdUhRMVVhN1V4QjZ3MERJNkFtU3MtcWN2WFZVNXpiT1FLQkhZanlFcGo3SmZKTl84Z3BtRWliOHRrZl9lV3p3Z2h0NmFuRFFhOE9rNFNlTU5BdUxB?oc=5",
-        "published": "2026-12-06T08:00:38+00:00",
-        "source": "Yahoo Sports"
       }
     ],
-    "reason": "Inactives Analysis: Patriots LB Christian Elliss, WR Romeo Doubs active for Sunday's Week 13 matchup vs. the Bills - New England Patriots"
+    "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 17.3,
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 0.4,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
-    "score": 2,
-    "model_modifier": 0.5,
-    "confidence": 87,
+    "score": 1,
+    "model_modifier": 0.25,
+    "confidence": 80,
     "label": "Positive/clear signal",
     "injury": null,
     "practice": null,
     "headlines": [
+      {
+        "title": "Vikings injury update: Is Jordan Addison playing in Week 14? - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82NTIzeGVEMzVrYWdpTjJFVUZWUnFKN2JQbXhudzdIMGRoOUJ4eU9oRTF4dWtxNVBKWS0xaDdNdFFUV05OLW01VERMaW1wcXFoa1ZEeUdLRW84UFhrdV9TbA?oc=5",
+        "published": "2026-12-10T20:25:00+00:00",
+        "source": "Sacramento Bee"
+      },
       {
         "title": "WR Jordan Addison, OT Christian Darrisaw listed as full participants Tuesday - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVNOZTBnbDFoa2ZnejJmc1M5RDhVWjRTYndIamFURVoyQ3JQRTljZFhuQ2lBazNHa1BIQlVETVlMZDBVVkFvdGI2Tkc5eTdTSHRaMEZKbl9JNUVsWXRaQXNNeUVMTHhjSXRRRVpCcnFfSW4xSXFyVzZnbUxaTHlSelR2Qm85YkdKbG9z?oc=5",
@@ -369,18 +369,6 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczlXLUNscG4tQXdtUGp3UmhvN0hwNUlraXpVTEtwaEE0QXg3eVQ4aXBoXzVoWDZSMTJ4ekx6MjhrUEtSWHdxWmN6cWdwWG5Ub1VXQk9mNmJvcU9aa3hDQTctZENxbWY5TFFQSlFGM1IyMldUOHpVOENhX2JTUFNudC1NTDhTX2hQSU5qQWRaVUJyaG1qNTVZWjFHYmk3cXNrLVhZTkN5WDFqclN5ZDdTQlRpbHg?oc=5",
         "published": "2026-12-07T23:22:00+00:00",
         "source": "NBC Sports"
-      },
-      {
-        "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUtOTWl3VjQtQndpdFpZNTVDR2FYZklnZkJrN3hSZXh4OU81ZEl5R1hTeHR2aWw4UnJFdHhwWHlPQTZ6c3NsQUU4b0pDa0FhdWdvX2Ffd3o1WEZ2QXpkS1FVdjhnWXJsWEhMVDV1MDJqazBLd2pxSFJZT3hRXzNXS0d1VWVoMEt5?oc=5",
-        "published": "2026-12-06T20:08:35+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Final Injury Report for Panthers-Vikings: Will Jordan Addison Play? - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNUZUSGtEYWg2SWdhSUJMemNsMy1LQlBSSnBFblJSQTlyc0tRV2tCY3FSSWZFdnVTX2tKZEllTHBHNEpURjFvTl9zVmM0ZG9DQVNpY3gzbnZaOUg1cHF0bzRyVmptUm1LTGtZOVlEbVBwamRIYWZ6QWltODAwdDJoazkzeHFEYTZOTGhGc2dCZU5lX2M?oc=5",
-        "published": "2026-12-06T17:30:00+00:00",
-        "source": "Yahoo Sports"
       }
     ],
     "reason": "WR Jordan Addison, OT Christian Darrisaw listed as full participants Tuesday - Yahoo Sports"
@@ -388,9 +376,9 @@
   {
     "player_id": "9758",
     "name": "C.J. Stroud",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.1,
+    "hours_to_lock": 65.1,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -404,9 +392,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-10T07:54:59.564198+00:00",
+    "generated_at": "2026-12-11T00:52:51.035237+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 85.5,
+    "hours_to_lock": 68.5,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": 1,
     "model_modifier": 0.25,
@@ -416,10 +404,22 @@
     "practice": null,
     "headlines": [
       {
-        "title": "San Francisco 49ers Sports News & Analysis - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fRjVrMW1CNVJ4elpBQS04UWdzdi1ob1FoN090djY2cy1WOUkxUWxEcHFXSW9DM3pBZmRPRU9OOWsxeVc1YlJ6VW9GVXRvS2JCZlk4eURod1YtWXRsMXQ4NGdLYnJzZw?oc=5",
-        "published": "2026-12-10T05:47:52+00:00",
-        "source": "USA Today"
+        "title": "San Francisco 49ers Get Weird Injury Update on Mike Evans - Yardbarker",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZVQ3Yi04TmpqUUd6NjBHb0g4NjBCelY0SlVxQlBCdUZQRks2ZzNXYlh4aHRoZ3dsNXpEaTB0SHhZSVE5aGd0SDJzV0tDdVRad25rVWREY1lfb3dySGJ3X2VaaTFQY1VJUlJDaDNZWUJvcmMxYjh0LW5KNmNSMjBKajVUWVY2MFVPRHh6dDhWeGFLMUdaOFIzY3VjWWR1VDZVdEc3VGJnbWowMTZ2Q2NBSVZnOUlMQQ?oc=5",
+        "published": "2026-12-10T22:20:34+00:00",
+        "source": "Yardbarker"
+      },
+      {
+        "title": "San Francisco 49ers’ Mike Evans Injury Situation Takes New Turn - Yardbarker",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGRlVmQycUVJcV9ha0dzVmxoQXBRVEF1Mkg1MFdmc3BGVjVyMTVucFRLeXlkaWt6WUtUN0swY0dzY3l0OXlGMHB5d09jNmJtTHlDSDFBMklLdzBsTGd0bS1kQ2ZNc3YzaTZZejBDTXRqQlFpUTg3ck0tUjM3dU1VS091V2VGX1NlOU5VWVJGdkVRQWpTdnBZSTVDVEIwdmYzbTF2bnhNdnotYzdSQ0xQTTdYRXp1X3RCM0Rqcg?oc=5",
+        "published": "2026-12-10T22:01:30+00:00",
+        "source": "Yardbarker"
+      },
+      {
+        "title": "San Francisco 49ers Depth Chart 2026 (Week 14) - A to Z Sports",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
+        "published": "2026-12-10T09:31:47+00:00",
+        "source": "A to Z Sports"
       },
       {
         "title": "San Francisco 49ers Suddenly Sign 2 New Players Ahead of Rams Game - Heavy.com",
@@ -438,18 +438,6 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTEszUTYyWXJYXzNMbFdXd3lsWEJqMDdMYnV1b0k4NXVQamJEUVRYZ00zUTdqX2FOR0hoX21wSnFFWF9XYV81QW1NSDJYSXdVdXNPSmQ1NHNXbS1qQkw2dFlxeTJFc2tvdHRhb2RVU05USjBqMTlYQ0lMckUwZnAzT2dFTVNqeXJCcnZKVDZqR0dwYUN2azdsMGVlWkN3dw?oc=5",
         "published": "2026-12-09T20:35:42+00:00",
         "source": "San Francisco 49ers"
-      },
-      {
-        "title": "San Francisco 49ers Depth Chart 2026 (Week 14) - A to Z Sports",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaGtvOG51U3VtNldpQlFMc2czVTZxczhSdy0zSW5Ta2pLc1dqOEI5RmVKanRrUFUwRFJ0Tk4ycVdseExpMG1kYldXVVdrWGNsOGhCeGhJRzQwaGZkX1pXZDNtaEs?oc=5",
-        "published": "2026-12-09T09:45:46+00:00",
-        "source": "A to Z Sports"
-      },
-      {
-        "title": "San Francisco 49ers Sign 26-Year-Old Cornerback Ahead of Rams Game - Heavy.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2FSX3V4OVA3SV9SZTdUVE9vbXNSMVlOTDFYd21lempOTk56NXN3Z29SbmpPWHdGcC05b2s1TGpOOHA3UmdzeldRc2FvYXFBRUJjUDhrdlFvZ1NEbVV1Vzl1SG9aMTV2cXVvTlUyMTJWQUoyVHoxbTAxaUNJMDlNbnAxQU9nYzh2Snp3dUNGclNfR1ZvaUtYQ0JwYTlJYXc3ajZpeQ?oc=5",
-        "published": "2026-12-09T02:15:00+00:00",
-        "source": "Heavy.com"
       }
     ],
     "reason": "49ers Promote WR Cooks to Active Roster, Sign LB Eifler, and Other Moves - San Francisco 49ers"
