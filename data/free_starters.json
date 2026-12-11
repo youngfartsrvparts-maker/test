@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T00:52:53.553127+00:00",
+  "generated_at": "2026-12-11T15:57:14.338089+00:00",
   "league_id": "1388315713940262912",
-  "count": 5,
+  "count": 4,
   "players": [
     {
       "player_id": "8408",
@@ -21,7 +21,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11215,
+      "adds_24h": 8530,
       "drops_24h": 0,
       "next_game": {
         "week": 14,
@@ -34,39 +34,6 @@
         "opponent": "NE",
         "home_game": false,
         "implied_team_points": 17.5
-      }
-    },
-    {
-      "player_id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 7.01,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 61698,
-      "drops_24h": 23844,
-      "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
-        "time": "16:05",
-        "home": "LV",
-        "away": "LAC",
-        "spread": 3.0,
-        "total": 43.5,
-        "opponent": "LAC",
-        "home_game": true,
-        "implied_team_points": 20.2
       }
     },
     {
@@ -88,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 27856,
+      "drops_24h": 19632,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -120,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 26968,
-      "drops_24h": 26784,
+      "adds_24h": 19064,
+      "drops_24h": 25704,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
