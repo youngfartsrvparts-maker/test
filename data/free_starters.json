@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-12T07:59:42.952287+00:00",
+  "generated_at": "2026-12-12T23:47:17.458239+00:00",
   "league_id": "1388315713940262912",
-  "count": 5,
+  "count": 4,
   "players": [
-    {
-      "player_id": "12469",
-      "name": "Dylan Sampson",
-      "pos": "RB",
-      "team": "CLE",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": "Fresh negative availability/role signal",
-      "role_confidence": 58,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": null,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 263975,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
-        "time": "13:00",
-        "home": "CLE",
-        "away": "ATL",
-        "spread": 3.0,
-        "total": 35.5,
-        "opponent": "ATL",
-        "home_game": true,
-        "implied_team_points": 16.2
-      }
-    },
     {
       "player_id": "8408",
       "name": "Jordan Mason",
@@ -88,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 9072,
+      "drops_24h": 9528,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -120,19 +87,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7416,
-      "drops_24h": 18496,
+      "adds_24h": 12056,
+      "drops_24h": 12720,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "13:00",
         "home": "MIA",
         "away": "CHI",
-        "spread": -15.5,
+        "spread": -17.5,
         "total": 40.5,
         "opponent": "CHI",
         "home_game": true,
-        "implied_team_points": 28.0
+        "implied_team_points": 29.0
       }
     },
     {
