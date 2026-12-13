@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:47:17.458239+00:00",
+  "generated_at": "2026-12-13T10:50:44.235980+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 9528,
+      "drops_24h": 11232,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -87,19 +87,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 12056,
-      "drops_24h": 12720,
+      "adds_24h": 17032,
+      "drops_24h": 12000,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
         "time": "13:00",
         "home": "MIA",
         "away": "CHI",
-        "spread": -17.5,
-        "total": 40.5,
+        "spread": -16.5,
+        "total": 39.5,
         "opponent": "CHI",
         "home_game": true,
-        "implied_team_points": 29.0
+        "implied_team_points": 28.0
       }
     },
     {
@@ -128,11 +128,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": 3.0,
+        "spread": 2.5,
         "total": 42.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": 22.8
+        "implied_team_points": 22.5
       }
     }
   ],
