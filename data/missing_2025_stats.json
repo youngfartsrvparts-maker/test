@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T02:15:52.836999+00:00",
+  "generated_at": "2026-12-14T17:45:58.005439+00:00",
   "season": "2025",
-  "missing_count": 746,
+  "missing_count": 743,
   "players": [
     {
       "player_id": "11533",
@@ -1739,15 +1739,6 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
       "player_id": "11650",
@@ -4738,15 +4729,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "12860",
-      "name": "Theo Wease Jr.",
-      "pos": "WR",
-      "team": "LAC",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "12688",
       "name": "Cam Miller",
       "pos": "QB",
@@ -5818,15 +5800,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "4683",
-      "name": "Aaron Bailey",
-      "pos": "QB",
-      "team": "BAL",
-      "sleeper_gsis_id": null,
-      "rookie_year": null,
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "10871",
       "name": "Luke Schoonmaker",
       "pos": "TE",
@@ -6729,7 +6702,7 @@
       "gsis": 1515
     },
     "2026": {
-      "gsis": 1081
+      "gsis": 1088
     }
   }
 }

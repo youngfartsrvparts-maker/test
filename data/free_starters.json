@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T02:15:56.347135+00:00",
+  "generated_at": "2026-12-14T17:46:01.690229+00:00",
   "league_id": "1388315713940262912",
-  "count": 4,
+  "count": 5,
   "players": [
     {
       "player_id": "8408",
@@ -37,6 +37,39 @@
       }
     },
     {
+      "player_id": "11643",
+      "name": "Jaylen Wright",
+      "pos": "RB",
+      "team": "MIA",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": 2.05,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 7828,
+      "drops_24h": 0,
+      "next_game": {
+        "week": 14,
+        "date": "2026-12-13",
+        "time": "13:00",
+        "home": "MIA",
+        "away": "CHI",
+        "spread": -16.5,
+        "total": 39.5,
+        "opponent": "CHI",
+        "home_game": true,
+        "implied_team_points": 28.0
+      }
+    },
+    {
       "player_id": "7812",
       "name": "Simi Fehoko",
       "pos": "WR",
@@ -55,18 +88,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 21104,
+      "drops_24h": 0,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
         "time": "16:05",
         "home": "ARI",
         "away": "NYJ",
-        "spread": -3.0,
-        "total": 45.5,
+        "spread": -3.5,
+        "total": 44.5,
         "opponent": "NYJ",
         "home_game": true,
-        "implied_team_points": 24.2
+        "implied_team_points": 24.0
       }
     },
     {
@@ -75,7 +108,7 @@
       "pos": "WR",
       "team": "MIA",
       "depth": 1,
-      "injury": null,
+      "injury": "Questionable",
       "status": "Active",
       "role": null,
       "role_confidence": null,
@@ -87,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 27976,
-      "drops_24h": 36008,
+      "adds_24h": 9144,
+      "drops_24h": 12448,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
