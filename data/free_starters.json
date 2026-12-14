@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:50:44.235980+00:00",
+  "generated_at": "2026-12-14T02:15:56.347135+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 11232,
+      "drops_24h": 21104,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 17032,
-      "drops_24h": 12000,
+      "adds_24h": 27976,
+      "drops_24h": 36008,
       "next_game": {
         "week": 14,
         "date": "2026-12-13",
@@ -128,11 +128,11 @@
         "time": "13:00",
         "home": "PHI",
         "away": "IND",
-        "spread": 2.5,
-        "total": 42.5,
+        "spread": 3.0,
+        "total": 41.5,
         "opponent": "PHI",
         "home_game": false,
-        "implied_team_points": 22.5
+        "implied_team_points": 22.2
       }
     }
   ],

@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,17 +18,41 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 38.4,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 23.0,
     "kickoff_utc": "2026-12-15T01:15:00+00:00",
-    "score": -6,
-    "model_modifier": -1.5,
+    "score": -2,
+    "model_modifier": -0.5,
     "confidence": 95,
-    "label": "Negative availability signal",
+    "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Week 14 fantasy rankings: who is left to play, and are Josh Jacobs, Bhayshul Tuten and Rico Dowdle in? - Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSkhYUnlaY0FLdmZpU3BmVXB4OUFUbWlyRmtfcUdlNGVoWXE0aDJvMXhZOV9oc3JxWUQxLUtKSUVHU1JzVTlpd2ZTei1IdW9LemhTWXItNmxHN2oxZlo3a05lbzhGVnhNdnMxb0pLRlRib2hpLWc0dllrc1RQaU1mUXJZZ19leGlwMlllTnNTaF9yN2g4RzFOdDU1NmtfcHBUeTNPUzJIVmlQY0V2R0thTzhuZHo2VTJDQnpBYWVDX2Q?oc=5",
+        "published": "2026-12-13T22:48:07+00:00",
+        "source": "Nacionale"
+      },
+      {
+        "title": "Jaguars List Bhayshul Tuten as Questionable for Week 14 - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vQU9VNVhEZG1ITHZGaHkzRGVZdXpYckM4TWFZVzVvYjNMbmt4Q2NSUk53dEU2QVE3QS05SWpFZlRPT2w5MTc4UkNzNU9HOFRqMHFtcEJvdUJiZk5vMHJhb0tndEp0MnM?oc=5",
+        "published": "2026-12-13T15:29:48+00:00",
+        "source": "Demokratis.co.id"
+      },
+      {
+        "title": "Jaguars List Bhayshul Tuten as Questionable for Week 14 - Limapagi",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhcWsza05BUEtEbjQ3dlhBRERZcjBpVXZyX1dKYXU2RzJHWENTdklHdnRtd3ZnMFdSMEI3WDloak1oSEVJY3A5bTYydXNHWTh4VWlSUHBoci0zUDRDa2xVYUZvSDVjdw?oc=5",
+        "published": "2026-12-13T15:27:04+00:00",
+        "source": "Limapagi"
+      },
+      {
+        "title": "Is Bhayshul Tuten Playing This Week? Jaguars’ RB Injury Impacts Fantasy Lineups - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXpnU0hkVTludlN1VTJYZFQ5Z3UtdUswenJsUkNjLVBRR2NBU0FKVkFQaVhPRlhPVWxTMW16R05sTlN4S3N3T1dMOXByUS1vcHRpSy1MUUJvOElIZ0NuWUVKdlN1UnR2bGlpdm1LazVNVzJSM2tsZzhaOU9Kazk5NHhubWptZDVUMnNNRy1VZVZvMUhIRnZz?oc=5",
+        "published": "2026-12-13T15:04:13+00:00",
+        "source": "Yahoo Sports"
+      },
       {
         "title": "Bhayshul Tuten Week 14 Outlook - Steelers at Jaguars - FantasyPros",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTktQ3EtQ3ByZVF5Y3NqWkJvSWUtRF9PaDBJUDR3TDhXM0hZV21uY0hsZGlwTkM3M1pzZDRMc3FsNWlYSUJOUXJtRmxyaUxxQzZSWWw3Zno5WERBU3ViVDJDZ3piXzdTNVBwX1l4Vi1BM1VCNkhWcEpmRmZoUV94TUFTbG8tZXpsWk9CT9IBkgFBVV95cUxQVzBKSk85MEdaV1VTeUlEU19lMGlOOVYwZVhobkZKQ09sR2VXcUtqbVFzTE9QRVZERUUxR0J1dWdfRVB5YnJzNzI0UGk5YV9mcG04ZG02bWNWaE9yMHp6LXcxOWJsX0xCaVJrLV9ET2ltVFFPUWZ1Nm04ODA1YzA3SHRuODRLMlVHemktZEctQVN5Zw?oc=5",
@@ -40,40 +64,16 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdllvcTE5SUowajFFQlZ2cVdxMmlUM1Rtbjd4X1BCRU5wRVJsTkszUmpXWGFwRlo3cXpvcjc4R2syTW1mWE9YMGEtc1ZzSU5veXgyUG9RSEt2bHg0T1l2YWVZeEcyeS1odVhrLXczcERXR3M4RUZYUGN1cXFXMjJwbmpXQ0FtRFZTTUNEeGprSDVPOXYxSlE?oc=5",
         "published": "2026-12-13T00:35:41+00:00",
         "source": "Yahoo Sports"
-      },
-      {
-        "title": "Bhayshul Tuten draws ‘Q’ tag for MNF vs. Steelers - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2F2RkRFYXAzTFpNaUN5N0laMVI1ZlphUDVOdzhwdmRWdE02MFFmOTlSOTUzSU8wODV0Z2pYZzhXSWF4eTBfR216cjJMTkJJXzlRaERjd0YwVDZ5NzdiMmJQc2tQLUJ0SG9rRnVScEp5akJTMHJMcGlQZS1GZXdvbVRIaDB4TWdhWWhWeFhNajYyd20zdVRaRmJMRFlaMmJtNmsybGJWMFN5RGRxRFB3NnZB?oc=5",
-        "published": "2026-12-12T22:47:49+00:00",
-        "source": "NBC Sports"
-      },
-      {
-        "title": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder) ruled out, Bhayshul Tuten (ankle/foot) 'close' to returning for MNF - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdXlsTXJXWHdFVFNhWXVkOV9UaEpqVXZJNTRUb1o1Tmk3UXh3TDZWRDZFS1Z2S0stT0RHTzF6LThkeVJLbExqNzVtSFA1X08tS05DUFBBTm9HejlrejlKZWxHS3dNVUJUVzVsU1Fvb25TSjB4VkZscHJEOGxjS1hNSlhCQzhXOTd6Tld1ZGpDeWFmMjRtRFdSbVlUWDNGbjRNQjFzc1d1UmotUXZzNnZ4RWUydmR2RnN3NXhrTlNrRldKVWxFNlNDZ2c3QjBJaFhJTDd0azh1eUd5aFVtUF9ncTJtbHdXMTVxM0xZQzRNRGpJY2JBYWFJd3U5bEZNUTdxSk85WHVHa2Jzc1FBV2ZzRmZiSlJra0E4MnlxeWVRd0d1OTdXaUx0cGh5emxuZXhjVl9ySG5sc0gwNGhfZVdhazJBVGpRNnktcHBJUjNZclliUFp6SDdWMkxZOA?oc=5",
-        "published": "2026-12-12T21:09:07+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Jaguars rule out Parker Washington, Bhayshul Tuten questionable vs. Steelers - Black and Teal",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFlNdVpiMlhtdFFPeDZEUTVfY3VhalU1UGVXTS02LWE5Q2tLTGVRamlFbmdGSXNuOU1ZX0ZRQVd6VlZnTnQ3VmZFQ2VFMVBISWtPaGJnZGZDcVZJdUd4b0RneUEyU29vNXpOU0dEbm8wVndQQ3hoZEMtOUkyVHVXZElLM0dLXzZLME9xV19mekV0Nm5XLWJCdnBRb2JwZ1FPOWhKRjhZaWs2UU1OOUhOQXBUb3hDM0pYbm5EbmJ3?oc=5",
-        "published": "2026-12-12T21:04:04+00:00",
-        "source": "Black and Teal"
-      },
-      {
-        "title": "Jaguars' Parker Washington ruled OUT, Bhayshul Tuten QUESTIONABLE on MNF - The Florida Times-Union",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObWdXbEVNSzRTNTA2enhHVFpwNDM0RnhlMmVOd0ZYQkt3SWdqdXhpUUtBSWV2UGNmNlpucE9ZLUpINnlybEhlekprV0pPOE9ZTnlxVy0yLXFVeWhVV0d4bm9qN3FJNFN5RDUwcXVlRUNkY3l2azR2d2xsOHhKejhGM0JLckMzaUlab2s4ajZheWhTNkdTMjdsbEVLX2JEV2V6S25iR3luUU9UcGxlTnNlSWJJTlYzRS1nZlViQTRaTGxqTTd3T09xTTVHeDdCU0JfdFBUMUN3ajkxTHZCS2FTQlgyUzRhOHZlWjVkV2ttN1VvcmRZN0tBNw?oc=5",
-        "published": "2026-12-12T21:02:38+00:00",
-        "source": "The Florida Times-Union"
       }
     ],
-    "reason": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder) ruled out, Bhayshul Tuten (ankle/foot) 'close' to returning for MNF - Yahoo Sports"
+    "reason": "Jaguars List Bhayshul Tuten as Questionable for Week 14 - Demokratis.co.id"
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -87,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -103,9 +103,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -119,7 +119,7 @@
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -135,9 +135,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.6,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -4.8,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -151,9 +151,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -167,13 +167,13 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 178.6,
+    "hours_to_lock": 163.2,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
-    "confidence": 79,
+    "confidence": 72,
     "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
@@ -183,75 +183,69 @@
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1dBdXE1TGNUbzlKTDBfdDkzTmFXN2NYa0VvbUpGdldyU1pfX3NoVWRJQ0xUdXNyTEJaNXdpQ3R0XzZhMS1XeUdBWkc2dVVGOWNfZnVnLVdGZ2ItMm9DV3p3RkJyN3ZjVlhRTGF2OHk0TDNza3U0VWF6dlZKb0hlV2YyNkROQXNQOHFlNGQzTEprdE9iWjZ2d2NhamcyUl81cWNOQ2pR?oc=5",
         "published": "2026-12-10T14:49:53+00:00",
         "source": "The Big Lead"
-      },
-      {
-        "title": "Fantasy Football Injury Update: CeeDee Lamb Has Ankle Injury, Expected to Play in Fantasy Football Playoffs - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVzJ3bm96LWo4QXh6THh4ajhJMFpMSGRTYXVqcE5zR0RneU13TWhZeWoxaGJ6OXR3VVZaeHJxcENUV0xteFVNNV85ZlljcDBTUDF3OGdDRzBVbGFmaXFJd294ZzBQTXdCSGs3V25HZ2ZzZzgzM1JyVC11NVlQMm9qSXVfNmY5Z2JlZHZFUHhVcDROSi1WMjNmUzVrYWg5bFNSV2FNNnNPSEZKTzltTVpQaDlTT2xhZFM5SGd4Sk1MVE1BdE1DYXVXRU5ZRER5QVJKT3dQamZhakMyTl8wcnpr?oc=5",
-        "published": "2026-12-09T15:26:30+00:00",
-        "source": "Sports Illustrated"
       }
     ],
-    "reason": "Fantasy Football Injury Update: CeeDee Lamb Has Ankle Injury, Expected to Play in Fantasy Football Playoffs - Sports Illustrated"
+    "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
+    "score": -3,
+    "model_modifier": -0.75,
     "confidence": 95,
-    "label": "Some availability risk",
+    "label": "Negative availability signal",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
       {
-        "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14 - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHVWY2xOSmFVTkFhVTdkdXZIQWxYRmxUdHRaVlV5cTJWa1RLSm9iQXZnSFdUV1BuYnctaWJ2T19EbV93RzRWRGp3TFRCVkFFYkxhZWZETUlDbnVRa0hERFhUcnVGOUxWZlNNOU1CZjR5SnJIOWRoOGUxZEstbXBXUlpVTWFPQUoxVmxQeGpYT1BuUTdfLUx5UG9XaWNnNjd5V3U2RUVnWjA4OEJUQjhDc1hpWUk5WDh5OGxhQ3FDZndZNXJUbks5Y2poMWN0QktwNy03ZXYzSEN0Rmph?oc=5",
-        "published": "2026-12-13T07:53:42+00:00",
-        "source": "NBC Sports"
-      },
-      {
-        "title": "D’Andre Swift Fantasy Football Injury Update: Will He Play Sunday vs. Dolphins? - Complex",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGtHTWdCbE9ScGl3UmY1NUFXTEYwak82UXRHR0lGV0wyc3owNS1ibHBmUnZZQlc5MHB2d0ZISVd2RFA1S094SU9lTGZkUW1CN01IM3Ric1FlOF9mX2UzLWtzNjdxMnQ3QWhrS0JFVFhDR19RRHN0Q0ZESGhtSy1PeHFJcnhKZVNvSkZaUlVtOTNKMkdDX0FpM1lB?oc=5",
-        "published": "2026-12-12T21:38:49+00:00",
-        "source": "Complex"
-      },
-      {
-        "title": "Bears' injury report: D'Andre Swift questionable for Dolphins game - NBC 5 Chicago",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXUwRlpLckJ5WUN5SHd3YVFjQ21tQWRxZmM4YmIzVEZaTEtGSXdGeFBIUmxoNWRlQ1paNUlaeDZacHRPd3RMallLWDd4T3QtUHFoa1lZRXl2bkFhNm9YbkRmSS1VdXhoSmZBeVl5eG5VZm5OVTVvaGMySUJuNzhGcE9hckxlVjVlUHktRXFJbmF3cnMtWlJSTVBqT1FtNFhTNDdJekI2dWNJRUw4WVMw0gG3AUFVX3lxTE5YQ21EYm8tczQ4OUxLMkR2WDZQLWVFVTFMLS1nSUVoQ3BfRGZlellCaENHTkJ5SXlMZm1HVVdDbUZycUstQU1CNkFVdm5SaGl0R2pnWndsZE9oZkEyUFJXa2tTZDVYUzA2NnNPRVdZQW5rNU8ycUNudjZsMXJYUzhVUEd3LU5xdFYwVlRZWE1lcG1VOFh1R1BQMk9sZmdWVjNFR2dmNGJnUXhxNkxOa214eDlLLWlnUQ?oc=5",
-        "published": "2026-12-12T20:37:01+00:00",
-        "source": "NBC 5 Chicago"
-      },
-      {
-        "title": "Jahmyr Gibbs, D’Andre Swift, Bhayshul Tuten & more RB injury updates for Week 14 - The Big Lead",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0VheWFvX0ZNS1JkX2xmWVJGRE9zX1V1UGFfS1k3Q3NPTEFSbGJ5QTdYMWkzZmc5cTN2YkRMUEhpR1c5T2tJQWlPcE03aGVkdmowVG1QdnVxc3hxVkR2a0N6V3cxTmdpWllUTFBlVldSRkdULU9HbmlOTkZUeEtSLWlfSHdlQVFJTFVRcU1PTHloWGdzdm5PVjZB?oc=5",
-        "published": "2026-12-12T20:28:57+00:00",
-        "source": "The Big Lead"
-      },
-      {
-        "title": "Bears Week 14 injury report vs. Dolphins: D’Andre Swift, Kyler Gordon both on injury report - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdThzRFNyVW5tYUE0OHhqc2VwUm9GeVlpR3pPRWVwOWZRMElmQ1BydWhVZDNES18yRG9DeHVGRzYtdkRzbTBOZEhITGFpNDAweGdlS2tsTFlLOGR3ekFLaFdTY2tNSzdaWXhMU3BHSGlDQmRMZ1BqLVdJU0UzN0xvZnVpWEo0ems?oc=5",
-        "published": "2026-12-12T16:13:58+00:00",
+        "title": "Is D’Andre Swift Playing? Bears RB’s For Week 14 vs Dolphins - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGtWejhraVI0R0hvYUotbjBWR3VXd2JlM3ZmcDB5MTBFUHVYUnhCX2N3bndNNkxCOXJlRDJ4NUVSVjV2RkdpNjVwbEVBVDlzcXFoN2JIdWhyajBOLS1hZ3BMU3VXWG9jSEQ0cE9QWkRjVVl5MkxyWkpqVEtFNkw0QS1oUVhMdUgzXzRENQ?oc=5",
+        "published": "2026-12-13T17:41:17+00:00",
         "source": "Yahoo Sports"
       },
       {
-        "title": "Week 14 Fantasy Football Injury Report: The Latest Updates On Jahmyr Gibbs, Brock Bowers, D'Andre Swift, And More - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkd6S21ZREdfSFRjRzlfQTh6YndldExHV3BEOElDalZnTUN0ZzB1RHl6Z3A4anp5M2NYekp0NUpQYXZRWDEtazZCeThGUXlYYThndGR0QUkyWVFEUWtkMHZQYXZWM01BempOMDAxejRCc05MZjVFWkZ4WmJUTmRkMm9QcHhUcGVOd3ZNN2NTbEJ5SEx6Nk5UdGlOS3lsN3dvTGNxWENUOUJpM3dOUVo0eVpESVVOdDRxS24zbldaTjIyQkI0cGc3R0RXSGJ2YlU5OGtfUWlwd3pVVmRWWm5TSDRmeXQ?oc=5",
-        "published": "2026-12-12T12:00:03+00:00",
-        "source": "Sports Illustrated"
+        "title": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14 - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUh0VlRRcTdqTFFZWkRiZUdDdmc5OVVWcFR6TmJNcXc1TUxzcDR6YXpqSGY5am9BYW1YQno3QjRxQXY1dWo3WWxQVllIendMdUV5bGs0UXBkODM3MTAyTXEyNjlBTTRhMkxWbVpIRGJJMW5MNFNyUkpOaEVGOXlnc3FDbjZuVWk1YXphUDg0SHlNdG0xTy1rNGhxUXRTQzlSWlV2enV2Z1FyS21ScFNaM1JMcw?oc=5",
+        "published": "2026-12-13T17:13:00+00:00",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "D'Andre Swift injury update as Bears RB out Week 14 - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZ6ZzVRZExvV0ZUZGk1cFoybGJZTG9oNkMxRGF5SG9sbDZSZHBoWlVudVBNbkJMR29EUFY1ZWFJRURjYWdNOVZEdjJSY3pWaVQyRG05VTNVcWtWWGtpYWdLVjJJb3k2Z2NUOXdSdThHVHZ5X0VSek81Ul9SZ1ZZS2M2N3phVlI4UzhWMnFobHNmRWJlMXNYTi1yQmgyQWFEQXdJTFhuYjM0b3FTa2xOeFJpUQ?oc=5",
+        "published": "2026-12-13T16:19:00+00:00",
+        "source": "USA Today"
+      },
+      {
+        "title": "Is D’Andre Swift playing today? Where Bears and fantasy managers could turn - FanSided",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX09pZTdnNWVHNzM4OEFhRVdaVmFTMVdGeEhSS01mel9JaFA1ZDRjcTBvcHV2eDg5bHBxZVd5OTRTYzRIOXd1emZZd1hBc0RQS1JWRXV1YU1scUF2c2JLTVNmVExITFNPU3JLdFlpQS1wQkUtYzlhMjVrWlluMzJWYkxzNDN6MVFOX0VLWm5Ia25tMmNIczItREdaQVBCT0wyWkwwMHU5STlMZzZkS0tZZlFB?oc=5",
+        "published": "2026-12-13T15:57:57+00:00",
+        "source": "FanSided"
+      },
+      {
+        "title": "D'Andre Swift reportedly unlikely to play in Week 14 vs. Dolphins due to knee injury - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV2podFhGZEFnY0hoWVJLN0pjMDluMXFHSzl0MnI1NWhpcmhKSGxWNDcyYWxabjFaUkN0REV2enBMRWNpQlNNa1ppcFdsbE43eFNhdlR2V3FWR2R3X0V2VnVMQXllY1VUQnlmVDdYQjlaSmdYZ3BhU0JrQXo4OWUxMEo2UVlScFBObUNHNW85V1ZjbzFON2ZTMnk4TkxKQ2ctZkZPZnNiNzRMTlY1bkdGcnhkWmZHLXFEbFhTbmpBekF3UW41bC1ua3lYWGVvUzRDLVF5RTcteDljb2NBVmUtS2R3?oc=5",
+        "published": "2026-12-13T15:43:35+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "D'Andre Swift unlikely to play - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVU0zRnkyX0pxMzg0SFVvSWhGT3AzZUxSX21JaDhyYjJlSDNiYXpYd192Uks5MVFGaEkwczRKVGNZM0VCMDVrM1RGOUhGaDk0bXA1VUJGYlpROHIwZ2wyN2YxbG5GTGQ3MGt5aGJWTWFvV0p1RU9TYVlXclVsZTlFS0FndGZXQQ?oc=5",
+        "published": "2026-12-13T15:30:47+00:00",
+        "source": "Yahoo Sports"
       }
     ],
-    "reason": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14 - NBC Sports"
+    "reason": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14 - CBS Sports"
   },
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -265,9 +259,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -8.3,
     "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -281,56 +275,26 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -57.6,
+    "hours_to_lock": -73.0,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "Romeo Doubs Week 14 Outlook for Fantasy Football (2026) - RotoBaller",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEJiOW51M3l2WGJGc1RsY3R3eV8wcnQ3SjgyRGJ3Y3E2OFZVNW5IQUVBYjB6RWphVjJLX293RnB3Q0UydmMxM0JsYXNYTTR2N1hMNEdKU1pTTHVzWkFES1hLZ2ZEWW1oa3l0dnNpUktTOWYtbmpDdkhKa0ozRXFNdnpjNUxETzQ1dWNDU3hiT0xuTnFXT21GNlZLYXNhTmxfelY2c0hn?oc=5",
-        "published": "2026-12-10T00:58:17+00:00",
-        "source": "RotoBaller"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -57.6,
+    "hours_to_lock": -73.0,
     "kickoff_utc": "2026-12-11T01:15:00+00:00",
-    "score": 1,
-    "model_modifier": 0.25,
-    "confidence": 52,
-    "label": "Positive/clear signal",
-    "injury": null,
-    "practice": null,
-    "headlines": [
-      {
-        "title": "Jordan Addison Has No Injury Designation for Thursday - NFL News | Fantasy Football - RotoBaller",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQckhwRlE1NXQwcTAwMXdGcWZPVVZVc1dnTFFBQzk4eURPQ0l3QzRCU0oza29GX1VTTGcyT1NyZUtfNnltRmxrbEoyLVdJT0VhXzZoclhsMGdJNlJRRno1MlFfeDdhQ0l6ZllDa1dvNGJVWGQwamFFNERzU19rRGV0Y0V4b09DZ01NdnhPWnllQllla3M?oc=5",
-        "published": "2026-12-09T21:06:00+00:00",
-        "source": "RotoBaller"
-      }
-    ],
-    "reason": "Jordan Addison Has No Injury Designation for Thursday - NFL News | Fantasy Football - RotoBaller"
-  },
-  {
-    "player_id": "9758",
-    "name": "C.J. Stroud",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 7.2,
-    "kickoff_utc": "2026-12-13T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
     "confidence": 45,
@@ -343,46 +307,22 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-13T10:50:41.657507+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 10.6,
+    "generated_at": "2026-12-14T02:15:54.198374+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -4.8,
     "kickoff_utc": "2026-12-13T21:25:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
-    "confidence": 87,
-    "label": "Some availability risk",
+    "score": -3,
+    "model_modifier": -0.75,
+    "confidence": 59,
+    "label": "Negative availability signal",
     "injury": null,
     "practice": null,
     "headlines": [
-      {
-        "title": "49ers Make a Series of Moves Ahead of #LARvsSF - San Francisco 49ers",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51U25iOTM0NzJOTy1sSmJiSDZmeXU3X000RDU4QllBZl9DTFM4cjE2Q0pRTkJtTDB3SnJJWnNlOUNaNHhEVlV2MkxjWnRQZERadnlMMUFfNW9NRy1fMnlhVmhPeXlHTXhUQUNRVEhUMVdQR3NuVDdlMzdqLVY?oc=5",
-        "published": "2026-12-12T21:21:37+00:00",
-        "source": "San Francisco 49ers"
-      },
-      {
-        "title": "San Francisco 49ers vs Los Angeles Rams kick-off time - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X1p5eGMyMHQ5OTZhMVJXalA2bFVlYWM3UU1KTmJvUzlvRndmVHlDaGhMT213OExjRHdhOXBBY2Njb3FGODB1UGhJaXFJWWttaldz?oc=5",
-        "published": "2026-12-12T16:17:50+00:00",
-        "source": "شبكة تواصل الإخبارية"
-      },
-      {
-        "title": "San Francisco 49ers promote veteran wide receiver to active roster - Next Impulse Sports -",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXVRMy1odExscEtZM0p0dVZLeHBzLWwxaGFNcDMxRUFRcTlEUUpYNDY4UXlieWI0OUF3aEVXZHFmX29EQW5PX1FDMC1PQjQxZTZSVFZuZGFfWWtJQ3Y4VjJBR2QxSXZkb0NZQy0tWExuaWtXTjBhNUdSSWRXeWRDUThDUzFwcnBTSGNFM3hheGpvbE16UnVqUUh3cXBLS0JqaWNXVzcyQkU0ZnN6X3BnRk5FcC15UQ?oc=5",
-        "published": "2026-12-12T09:08:29+00:00",
-        "source": "Next Impulse Sports -"
-      },
       {
         "title": "No 49ers Ruled Out, Four Questionable vs. Rams | Practice Report #LARvsSF - San Francisco 49ers",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3NCbnlFVHRuQzJxcERPZjZ2cGxWdnVUQ2NWc1JEbS1IbFNGQTQ1S3VMZU9Mc1FZdkJobENYVWhLc20xSzAwWEZhX0ZwRHZIcXlGb0JLQk1kTUIyc0NHYjNUU2pEN185aHpvbmJlQ3ZjM1NyZWhuSGdwZEVLT1E5Tl9ad2dLY09Ud1EydFotdF9FY3V2ekFsVm41OA?oc=5",
         "published": "2026-12-11T23:08:11+00:00",
         "source": "San Francisco 49ers"
-      },
-      {
-        "title": "San Francisco 49ers Learn Whether Rams Star Myles Garrett Will Play on Sunday - Heavy.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdmVnN0RVSHF4SmxxS2V4YUpEV3hRRC12ZDhfVHNfa3VrUTBBWkVxQUJxQmZqemtNNlRRTlFyOVI2YXVXWTlaSm8wMkh0Y1Jya3o1bElTNnVMT2Y0TFBUSEl4a21rN2lmRjJSUkpQeENmZzJoVXJDU0pmbUFIcGZFQktlekYtRENZY0dBN25uOEtSd3cyUlVpMUpiRUJmb0xENk1BbUJ0bzdzeWFtR3Z0a0k1Yw?oc=5",
-        "published": "2026-12-11T21:49:42+00:00",
-        "source": "Heavy.com"
       },
       {
         "title": "San Francisco 49ers Depth Chart 2026 (Week 14) - A to Z Sports",
@@ -391,6 +331,6 @@
         "source": "A to Z Sports"
       }
     ],
-    "reason": "San Francisco 49ers promote veteran wide receiver to active roster - Next Impulse Sports -"
+    "reason": "No 49ers Ruled Out, Four Questionable vs. Rams | Practice Report #LARvsSF - San Francisco 49ers"
   }
 ]
