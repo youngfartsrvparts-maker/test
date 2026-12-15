@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:46:01.690229+00:00",
+  "generated_at": "2026-12-15T13:34:34.249306+00:00",
   "league_id": "1388315713940262912",
   "count": 5,
   "players": [
@@ -24,16 +24,16 @@
       "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
-        "week": 14,
-        "date": "2026-12-10",
-        "time": "20:15",
-        "home": "NE",
-        "away": "MIN",
-        "spread": -4.5,
-        "total": 39.5,
-        "opponent": "NE",
-        "home_game": false,
-        "implied_team_points": 17.5
+        "week": 15,
+        "date": "2026-12-20",
+        "time": "20:20",
+        "home": "MIN",
+        "away": "DET",
+        "spread": 3.5,
+        "total": 45.5,
+        "opponent": "DET",
+        "home_game": true,
+        "implied_team_points": 21.0
       }
     },
     {
@@ -54,19 +54,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7828,
+      "adds_24h": 5154,
       "drops_24h": 0,
       "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
+        "week": 15,
+        "date": "2026-12-20",
         "time": "13:00",
-        "home": "MIA",
-        "away": "CHI",
-        "spread": -16.5,
-        "total": 39.5,
-        "opponent": "CHI",
-        "home_game": true,
-        "implied_team_points": 28.0
+        "home": "GB",
+        "away": "MIA",
+        "spread": 13.5,
+        "total": 43.5,
+        "opponent": "GB",
+        "home_game": false,
+        "implied_team_points": 28.5
       }
     },
     {
@@ -96,10 +96,10 @@
         "home": "ARI",
         "away": "NYJ",
         "spread": -3.5,
-        "total": 44.5,
+        "total": 43.5,
         "opponent": "NYJ",
         "home_game": true,
-        "implied_team_points": 24.0
+        "implied_team_points": 23.5
       }
     },
     {
@@ -120,19 +120,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 9144,
-      "drops_24h": 12448,
+      "adds_24h": 13592,
+      "drops_24h": 11840,
       "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
+        "week": 15,
+        "date": "2026-12-20",
         "time": "13:00",
-        "home": "MIA",
-        "away": "CHI",
-        "spread": -16.5,
-        "total": 39.5,
-        "opponent": "CHI",
-        "home_game": true,
-        "implied_team_points": 28.0
+        "home": "GB",
+        "away": "MIA",
+        "spread": 13.5,
+        "total": 43.5,
+        "opponent": "GB",
+        "home_game": false,
+        "implied_team_points": 28.5
       }
     },
     {
@@ -153,19 +153,19 @@
       "ceiling_2025": 0.0,
       "targets_pg": 0.0,
       "carries_pg": 0.0,
-      "adds_24h": 0,
+      "adds_24h": 5990,
       "drops_24h": 0,
       "next_game": {
-        "week": 14,
-        "date": "2026-12-13",
+        "week": 15,
+        "date": "2026-12-20",
         "time": "13:00",
-        "home": "PHI",
+        "home": "TEN",
         "away": "IND",
-        "spread": 3.0,
-        "total": 41.5,
-        "opponent": "PHI",
+        "spread": -1.5,
+        "total": 48.5,
+        "opponent": "TEN",
         "home_game": false,
-        "implied_team_points": 22.2
+        "implied_team_points": 23.5
       }
     }
   ],
