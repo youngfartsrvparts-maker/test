@@ -2,9 +2,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,21 +18,27 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
-    "score": -1,
-    "model_modifier": -0.25,
-    "confidence": 95,
-    "label": "Some availability risk",
-    "injury": "Questionable",
+    "score": 4,
+    "model_modifier": 1.0,
+    "confidence": 87,
+    "label": "Positive/clear signal",
+    "injury": null,
     "practice": null,
     "headlines": [
       {
-        "title": "Workhorse role for Bhayshul Tuten in return - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWIyUk1ONW82UE03eDBCTkdfSWR5ZU5BSW9PNmZNVFNfQ3lURHcwajE0eHF6NG5sWmFZRVZTVzdyM21sUlo3OTFQY3ZCSE1aSWFlMlp1N2pJeTgwSkJSdmVYaUhkLWNQTVFRVFJEQnlCVTJBcWRGMXVralF4ZVpzenRsa3Zod3pZbFp6dndOMUdKczJ4T1hXaXh4TmFjVUNLMmZ6aUxCNGswYjNXelE?oc=5",
-        "published": "2026-12-15T07:10:46+00:00",
+        "title": "Bhayshul Tuten aggravates ankle injury - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWTVkV0hTUF80REF2WGNYdjRyZ1h3dmxRSFRKOEJHMl9MeV9ENTVCRWtUaXBKbjdsNVpYeHlMT0Jzb2NQRDVpX25YSS1NZ0M5WUhxcXZjalNOdi12b3NPYUZJbzR6ZlBYLVlkLWQ4Ny1qS19EV1c5b1JoVld6Qkp4bXhndXI2dUlVa2E0cw?oc=5",
+        "published": "2026-12-16T02:18:42+00:00",
+        "source": "AOL.co.uk"
+      },
+      {
+        "title": "Bhayshul Tuten officially active for MNF in Week 14 - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOejBpSURiSmR4U1pqZkl2OTNwREZ4ckZlNU9HYS1ZMVFHOFJ2TV9QRS0td1lLb0lFTFFBVHJWTmM4TVU1Z2VCbVdyQjhEa3JJX1FuM1huMHZZYUpDNEdQRnFEVWplV0NXbk9aa0hpelJwR2hCaHd6ZHlYUTlUdUhtMV9QX1pacTJYMlFQSHctVVpUQnoxZmdBZmF5cVZVbXZtLTZCR29adFdrVTFkay1qUEJFaTI3ZkU?oc=5",
+        "published": "2026-12-15T19:30:00+00:00",
         "source": "NBC Sports"
       },
       {
@@ -58,22 +64,16 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWU5SnJldVpaZHlVQ2RhVGVoM2R2bUtxWFVQSEVzSU0yTDdDY2NXT3ZIcllsX0hxVHpaejZRdzVxZ194QVlia29FVE5UV0tkXzZvOXl6UW1zWnhqb2dZSnBwM2ZfanQ1dTc1STFYWDEtM04xSzBjajhneWVXbkhVdThkRXJ2dmxJU3pfYXNR?oc=5",
         "published": "2026-12-14T23:58:17+00:00",
         "source": "Yahoo Sports"
-      },
-      {
-        "title": "Is Bhayshul Tuten Playing Tonight against the Steelers? - bet365",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVUdaQV9KMUdKejNSaTRyaXRDeFR1NkxMSS04dFlBeV9UTFZZT0JCejNWdlVoWFo3dVJad21IQ01KZWdnZENrNVFDY3U0Mmt5RldxWDZUQm0xUlgyLUk4RUdyUDJ1Tm5Mb3BnblR6ckVMQ09hZ0ZtQ2t0NkZaWTVrRkJFNGhybFdWMUV6NWlnV3ptMzZ3MTYxUE5xNnpPZHBsa3dmMC1fNEtMcHpfLVloaFd3?oc=5",
-        "published": "2026-12-14T20:24:31+00:00",
-        "source": "bet365"
       }
     ],
-    "reason": "Jaguars | Bhayshul Tuten active for Monday night vs. Steelers - Fantasy Guru"
+    "reason": "Bhayshul Tuten officially active for MNF in Week 14 - NBC Sports"
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 127.8,
+    "hours_to_lock": 110.6,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -87,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -103,23 +103,30 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 107.8,
+    "hours_to_lock": 90.5,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Bears Have a Kyle Monangai-Sized Reason Not to Rush D’Andre Swift Back - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3NEUWZiU3kwRUhNcUtIei1LbHc0ZDlzaGdaQ1k4LXd4NjQyS09jNXNjNlVzbzZXTGVDT2NCSEpqcUk5RFZVdUlmMGNOQ1R4T2lBYkdUYmRQVGdXZWViZUZrb1pXcVdERjI5cUZmeVlEOVlZOURvUEE1cmRDUTQ0RUhYeWxHMTVoeFlhRVdn?oc=5",
+        "published": "2026-12-14T21:28:28+00:00",
+        "source": "Yahoo Sports"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "12718",
     "name": "Konata Mumpfield",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
     "hours_to_lock": null,
     "kickoff_utc": null,
@@ -135,9 +142,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.7,
+    "hours_to_lock": 42.5,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -151,9 +158,9 @@
   {
     "player_id": "6650",
     "name": "Chase McLaughlin",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -167,9 +174,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 127.8,
+    "hours_to_lock": 110.6,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -183,17 +190,29 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 107.8,
+    "hours_to_lock": 90.5,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
-    "score": -6,
-    "model_modifier": -1.5,
+    "score": -5,
+    "model_modifier": -1.25,
     "confidence": 95,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
     "headlines": [
+      {
+        "title": "D'Andre Swift, Colston Loveland & More Bears Injury Updates From Tuesday Practice Report - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3VzLUZ3YVRVMHVndGFSQkdKdXFRQzJzOUFZSUdJVktCZ1pKTjRxVkFNVzh5aDY4YnFLbDdiSm1rUUYzcjVsdnkzWmpKOENKZFFDclNDcl95N0g2Tk01cWhPSkduOE5jek0tb1RUVnhDUlUwM0NQa3VvRUhVaURpTTBEUmdCcUpVb190cWZJNjRQUkxpckhZV0FaS3lMSVZPcENkaEZOTFBVcjlIQkE?oc=5",
+        "published": "2026-12-16T00:32:52+00:00",
+        "source": "Sports Illustrated"
+      },
+      {
+        "title": "Bears Have a Kyle Monangai-Sized Reason Not to Rush D’Andre Swift Back - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3NEUWZiU3kwRUhNcUtIei1LbHc0ZDlzaGdaQ1k4LXd4NjQyS09jNXNjNlVzbzZXTGVDT2NCSEpqcUk5RFZVdUlmMGNOQ1R4T2lBYkdUYmRQVGdXZWViZUZrb1pXcVdERjI5cUZmeVlEOVlZOURvUEE1cmRDUTQ0RUhYeWxHMTVoeFlhRVdn?oc=5",
+        "published": "2026-12-14T21:28:28+00:00",
+        "source": "Yahoo Sports"
+      },
       {
         "title": "Will D'Andre Swift Return in Week 15? Latest Injury Update on Chicago Bears RB - Sports Illustrated",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTVmbjNISlRVUXV5RkRTWHF1eXpqLWsyS0FkZUxCWG9ualBSbE9xT3V5dnBhcWJZcHIzVFE1Um1oQXdQbHh6NldXTDMwRlltTDQyaUF5ZF9ZcjdDX19Eay1GdU4zNG03RHRfODl4dXBpX19qQlhsanhaWlcxejJJeEVJTm4yYW1ZUkE?oc=5",
@@ -201,10 +220,10 @@
         "source": "Sports Illustrated"
       },
       {
-        "title": "Bears Lose D'Andre Swift as Dolphins Face Injury Setbacks - Limapagi",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLZ0U2M0M2cHlHWFVhZXRZbDBHemZCbXhtckRHWlFBN0tkRW9QNlNpZmJ4TXY3OERoakVOQnpOcXRfa2xndHI4TDlsS2kzanBYc0tWY3VCdFVhMExVWkhOaFNWcGw?oc=5",
-        "published": "2026-12-13T21:00:00+00:00",
-        "source": "Limapagi"
+        "title": "When Are Colston Loveland, D'Andre Swift Coming Back? Latest Injury Updates on Bears Stars - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxpQWVIMF8xWkhNZWU2UWg2NjN5TmZSZzVmMm5CZlNERm1WMG9rYVZNbWtpa1BXOTFXRnVaTmdZcVdPaXN6VjJXRGZURnBsdmp0aVhvRXNpTmU5VTg5cTgxQ0RaZzQ3YUIzVXB3VGdtbGg3MWZXbE5PN1hrc2VvN1hVWTU1ZWVTVDRqZjBEdjc2VEl2bm5sYWl2MnoyaUJFbVBvSFRNNmd4NElB?oc=5",
+        "published": "2026-12-13T18:17:16+00:00",
+        "source": "Sports Illustrated"
       },
       {
         "title": "Is D’Andre Swift Playing? Bears RB’s For Week 14 vs Dolphins - Yahoo Sports",
@@ -217,18 +236,6 @@
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVEdoY1ZEVTJqZzRPMHJlVW9MNE4ya01vVHhNbnVjYzRyQjdlZTJmQVU1R3FucmxRYUxDcGIxRmFDbEJEbFpMV2QxcjVtdUVxVXhj?oc=5",
         "published": "2026-12-13T17:22:02+00:00",
         "source": "شبكة تواصل الإخبارية"
-      },
-      {
-        "title": "D'Andre Swift Injury Update, Latest on Bears RB's Recovery and Fantasy Advice - Bleacher Report",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUFYcldHWl94RkpYazZnOWh2dC0xN2tJLXVoWVZUSXhteGhVUDdGMmU5QmR6TWIwUHdmV2N6bmJnNi1JU1Y0OERBeDN1M25kNmRzR2NiVzlNcHV2TXhKbkVZeDM0QUkxek1RRVZ1eFhlbjNfRHltakxjTkxQMmFVR3F3LTVMaVZ3N1pJdi0tamhaRzdxZWUtMEpZU3c4Rlk4RHFIWWRRTlN5eUM1YUI5dFdCMWZvY0E?oc=5",
-        "published": "2026-12-13T16:42:51+00:00",
-        "source": "Bleacher Report"
-      },
-      {
-        "title": "D'Andre Swift inactive in Week 14 vs. Dolphins due to knee injury - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1JUTWd2cWNOTEVza2RhaFVUdzVxNXJTcHZDTlZOV1UwNU5EU3pvS2R0VnV6TUJlWjJBaktBYjA2QW0tdXhoVnJ4S3BjektxVFQ2cm1wN3FhZXBMS3hvVHFwSUZjUXRRRlRNY1BfVXliNXlKbnY3ZWN2eEJ3T1BYTEE0bHdoSmtKUTFtbUdjWGZ5dUx1ak4xRS0xY3NEQnk1bElwby11SjcxclBXdl84YnZ1OFZNbEYwS0VhS2lxMC11WGJiRDhKMg?oc=5",
-        "published": "2026-12-13T16:37:56+00:00",
-        "source": "Yahoo Sports"
       }
     ],
     "reason": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14 - شبكة تواصل الإخبارية"
@@ -236,9 +243,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -252,9 +259,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 124.4,
+    "hours_to_lock": 107.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -268,9 +275,9 @@
   {
     "player_id": "8121",
     "name": "Romeo Doubs",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 155.7,
+    "hours_to_lock": 138.5,
     "kickoff_utc": "2026-12-22T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -284,9 +291,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 131.8,
+    "hours_to_lock": 114.5,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -300,9 +307,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-15T13:34:32.053089+00:00",
+    "generated_at": "2026-12-16T06:47:03.614697+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.7,
+    "hours_to_lock": 42.5,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,

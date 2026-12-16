@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T13:34:30.973248+00:00",
+  "generated_at": "2026-12-16T06:47:02.527345+00:00",
   "season": "2025",
-  "missing_count": 743,
+  "missing_count": 749,
   "players": [
     {
       "player_id": "11533",
@@ -413,6 +413,15 @@
       "name": "Jayden Reed",
       "pos": "WR",
       "team": "GB",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11311",
+      "name": "Jason Brownlee",
+      "pos": "WR",
+      "team": "LV",
       "sleeper_gsis_id": null,
       "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
@@ -1741,6 +1750,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13603",
+      "name": "Gregory Desrosiers Jr.",
+      "pos": "RB",
+      "team": "LAC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "11650",
       "name": "Luke McCaffrey",
       "pos": "WR",
@@ -2503,6 +2521,15 @@
       "team": "DAL",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "13110",
+      "name": "Zach Horton",
+      "pos": "TE",
+      "team": "LAR",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -4261,6 +4288,15 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
+      "player_id": "12154",
+      "name": "Messiah Swinson",
+      "pos": "TE",
+      "team": "CAR",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2024",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "1642",
       "name": "Levine Toilolo",
       "pos": "TE",
@@ -4729,6 +4765,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "12860",
+      "name": "Theo Wease Jr.",
+      "pos": "WR",
+      "team": "LAC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "12688",
       "name": "Cam Miller",
       "pos": "QB",
@@ -4877,6 +4922,15 @@
       "name": "Jake Briningstool",
       "pos": "TE",
       "team": "KC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "13066",
+      "name": "Ben Sauls",
+      "pos": "K",
+      "team": "NYG",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
@@ -5566,15 +5620,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "7559",
-      "name": "Ihmir Smith-Marsette",
-      "pos": "WR",
-      "team": "BAL",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "11748",
       "name": "Bub Means",
       "pos": "WR",
@@ -6059,6 +6104,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "12851",
+      "name": "Rivaldo Fairweather",
+      "pos": "TE",
+      "team": "CHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "11911",
@@ -6693,13 +6747,13 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1677
+      "gsis": 1688
     },
     "2024": {
-      "gsis": 1644
+      "gsis": 1657
     },
     "2025": {
-      "gsis": 1515
+      "gsis": 1521
     },
     "2026": {
       "gsis": 1093
