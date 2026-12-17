@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T03:31:55.856484+00:00",
+  "generated_at": "2026-12-17T10:31:44.666498+00:00",
   "season": "2025",
-  "missing_count": 749,
+  "missing_count": 750,
   "players": [
     {
       "player_id": "11533",
@@ -217,15 +217,6 @@
       "team": "CAR",
       "sleeper_gsis_id": null,
       "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "8116",
-      "name": "Pierre Strong Jr.",
-      "pos": "RB",
-      "team": "GB",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2022",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -1751,7 +1742,7 @@
     },
     {
       "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "pos": "RB",
       "team": "LAC",
       "sleeper_gsis_id": null,
@@ -3145,6 +3136,15 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
+      "player_id": "13923",
+      "name": "Joshua Pitsenberger",
+      "pos": "RB",
+      "team": "HOU",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "9509",
       "name": "Bijan Robinson",
       "pos": "RB",
@@ -3212,6 +3212,15 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "team": "JAX",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "12457",
+      "name": "Jaydon Blue",
+      "pos": "RB",
+      "team": "NO",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
@@ -4000,15 +4009,6 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
-      "player_id": "14058",
-      "name": "Malick Meiga",
-      "pos": "WR",
-      "team": "MIA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
       "player_id": "12538",
       "name": "Brady Cook",
       "pos": "QB",
@@ -4106,6 +4106,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "11210",
+      "name": "Malik Heath",
+      "pos": "WR",
+      "team": "WAS",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
+      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "13963",
@@ -4499,6 +4508,15 @@
       "name": "Dallen Bentley",
       "pos": "TE",
       "team": "DEN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13357",
+      "name": "Lance Mason",
+      "pos": "TE",
+      "team": "NE",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -5177,15 +5195,6 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
-      "player_id": "7537",
-      "name": "Jaret Patterson",
-      "pos": "RB",
-      "team": "DEN",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
-      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "12471",
@@ -5944,15 +5953,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "11056",
-      "name": "Jared Wayne",
-      "pos": "WR",
-      "team": "MIA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "8214",
       "name": "Cole Turner",
       "pos": "TE",
@@ -6180,7 +6180,7 @@
     {
       "player_id": "12267",
       "name": "Qadir Ismail",
-      "pos": "WR",
+      "pos": "TE",
       "team": "CHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
@@ -6298,7 +6298,7 @@
       "player_id": "13827",
       "name": "Tanner Arkin",
       "pos": "TE",
-      "team": "NE",
+      "team": "GB",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -6610,6 +6610,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13312",
+      "name": "Josh Kattus",
+      "pos": "TE",
+      "team": "MIN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "6828",
       "name": "A.J. Dillon",
       "pos": "RB",
@@ -6747,16 +6756,16 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1688
+      "gsis": 1679
     },
     "2024": {
-      "gsis": 1657
+      "gsis": 1641
     },
     "2025": {
-      "gsis": 1521
+      "gsis": 1507
     },
     "2026": {
-      "gsis": 1093
+      "gsis": 1090
     }
   }
 }

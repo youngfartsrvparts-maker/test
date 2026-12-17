@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:31:59.074278+00:00",
+  "generated_at": "2026-12-17T10:31:47.850844+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -21,7 +21,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 13605,
+      "adds_24h": 10745,
       "drops_24h": 0,
       "next_game": {
         "week": 15,
@@ -54,7 +54,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 13890,
+      "adds_24h": 9292,
       "drops_24h": 0,
       "next_game": {
         "week": 15,
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 74352,
+      "drops_24h": 52064,
       "next_game": {
         "week": 15,
         "date": "2026-12-21",
@@ -128,11 +128,11 @@
         "time": "16:05",
         "home": "ARI",
         "away": "NYJ",
-        "spread": -4.5,
+        "spread": -5.5,
         "total": 43.5,
         "opponent": "NYJ",
         "home_game": true,
-        "implied_team_points": 24.0
+        "implied_team_points": 24.5
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 43432,
-      "drops_24h": 63384,
+      "adds_24h": 31040,
+      "drops_24h": 38792,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -174,7 +174,7 @@
       "pos": "WR",
       "team": "LAR",
       "depth": 1,
-      "injury": null,
+      "injury": "Questionable",
       "status": "Active",
       "role": null,
       "role_confidence": null,
@@ -186,8 +186,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 61119,
-      "drops_24h": 189027,
+      "adds_24h": 61794,
+      "drops_24h": 107199,
       "next_game": null
     },
     {
@@ -208,7 +208,7 @@
       "ceiling_2025": 0.0,
       "targets_pg": 0.0,
       "carries_pg": 0.0,
-      "adds_24h": 16870,
+      "adds_24h": 12795,
       "drops_24h": 0,
       "next_game": {
         "week": 15,
