@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
@@ -55,9 +55,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -124,9 +124,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.9,
+    "hours_to_lock": 76.5,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.8,
+    "hours_to_lock": 56.4,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,41 +172,85 @@
   {
     "player_id": "1945",
     "name": "Chris Boswell",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
-    "confidence": 65,
+    "confidence": 95,
     "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Steelers' Chris Boswell dealing with surprise injury ahead of Week 15 vs. Ravens - Steelers Wire",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXZqR2lNbXk0SFhhTGEwV0puT01VaWl6ZFBVaUZ1WjFfWENzUm9IQWdhVVg0Mi1mRDZzWVZCdU12OTFLX0NwUTk2dVpwUXlteXVzVUhzX0NxbTVmOUNSamNjN1pTUHBTaHZJSjk1aUh3UHhQWGx4aXRkUjdSbC1XSDdDNlVmUEVHUldqSEs4amRiSFN5QzBvR19vVGlWekpELWJlcnVYcjlXVDJva0xTdlZPZkV0bmc5dWI5R0pRMlVWLUNnMmhqdmxlREtXZw?oc=5",
+        "published": "2026-12-17T13:01:00+00:00",
+        "source": "Steelers Wire"
+      },
+      {
+        "title": "Chris Boswell Limited by back injury - Fantasy Footballers Podcast",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDNfOUFlM3VaMm94bjh5ckhvRGZfS1prZnBlTXAtN2NYOEdtM3BSX2xfaDJPZHRiYTh5cDFRZ3RSSE81a3JjY3lFaUh1dUk1cjNRRmcwV0xvRDNlaURnQjRPMVUxUjhYNlhaN1NiZy1zTUktdEpGVHpQalVSWHNUYWZERUVJdmFBUm85RldqRl8?oc=5",
+        "published": "2026-12-16T22:55:35+00:00",
+        "source": "Fantasy Footballers Podcast"
+      },
+      {
+        "title": "Steelers' Chris Boswell: Limited by back injury - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdC10SnNHSno2RFQyRTVYU001OXR0MXkxM3ZTQm1jdUpTbDBKVXRJVDItcDEzTW9raUlYZzM2VVBfdk9vQl9Qd0FHb184ZUR6OFJRWXA4NEl2bjhMT3JfaEVUWXQ0a3FPWDlSUUxSYTRyXzhtQ2VjbmY3NVBCUG9qYXdmRXZCdEVsTzZwdk5fdmNBQksyTkU2bXd3?oc=5",
+        "published": "2026-12-16T22:36:28+00:00",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "Chris Boswell News: Limited by back injury - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRG1sSVplNERZWE14Uk1TTVAtaVdfWTVhX0Fpb3V6Ym1RSWI2ajNTZHJHN2JtSHlmd1JCdjVZRy1SMFdLb0NzVVpDN3NpWEJjaDdFWEVleHc0UWx1OTJzSGRHSlFJVXptbFhoS25XVk9HVnhGN1lVbzB5T2k0V1RGbTVrTndYT3lLZkN2UW5PTzJ3X3FYNHRV?oc=5",
+        "published": "2026-12-16T22:36:28+00:00",
+        "source": "RotoWire"
+      },
+      {
+        "title": "Steelers first injury report: Chris Boswell concern pops up, Jack Sawyer update - Still Curtain",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3NLNW5LdXBIbFhuSmFSMkdPRGlYeTY4LUFzUkNsc0ZTRi1OeWRJSkVNSTFBQnV3N2UzWnBGcjlOUlBmaTFDeURGcnFOTTVjQ1BSSDYzWkFfalg4amJSU0dFMkN5anpKdk1wcHY4MkZVYTVaVk96NGxLeWlWNm41ZUJVRkNGZEZDVVdxVUVIUEQ1OXlVRHZzUFRBVjVzcWxqbHNJZW9ySnBzY3MtaXdR?oc=5",
+        "published": "2026-12-16T22:25:39+00:00",
+        "source": "Still Curtain"
+      },
+      {
+        "title": "Zach Frazier, Chris Boswell limited at Steelers practice, Brandin Echols returns to field - TribLIVE.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQam9wN0E3bzNjSHJ6T0Q1djQ2ZUdhYmdtSUt2bldJbGZPVjN4LU1WbFBodkpkZFJuVWNRYl9TTnBjMHJPVXdWVVVVb1g3VmJ4dlYwZDdfaGlJRWE1ZjNhdzBGNnRBN2NrOXpVZVd1SHQzT1d3TFFpVURacmU1bmxEejBlX0tfX1pwSWxZVmluaE9Jbkk2YmlkTWNTb3pMazAzamlzdlZyYXdjS2hWSWJ4QTN1MWlzbDQ?oc=5",
+        "published": "2026-12-16T21:57:30+00:00",
+        "source": "TribLIVE.com"
+      }
+    ],
     "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 14.7,
+    "hours_to_lock": 8.3,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
+        "published": "2026-12-17T14:35:14+00:00",
+        "source": "49ers Webzone"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 82.9,
+    "hours_to_lock": 76.5,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -220,25 +264,32 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.8,
+    "hours_to_lock": 56.4,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Will D'Andre Swift Return in Week 15? Latest Injury Update on Chicago Bears RB - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTVmbjNISlRVUXV5RkRTWHF1eXpqLWsyS0FkZUxCWG9ualBSbE9xT3V5dnBhcWJZcHIzVFE1Um1oQXdQbHh6NldXTDMwRlltTDQyaUF5ZF9ZcjdDX19Eay1GdU4zNG03RHRfODl4dXBpX19qQlhsanhaWlcxejJJeEVJTm4yYW1ZUkE?oc=5",
+        "published": "2026-12-14T14:45:00+00:00",
+        "source": "Sports Illustrated"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6806",
     "name": "J.K. Dobbins",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -252,9 +303,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -268,9 +319,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 79.5,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -284,9 +335,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 86.8,
+    "hours_to_lock": 80.4,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -300,9 +351,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-17T10:31:45.908332+00:00",
+    "generated_at": "2026-12-17T16:55:53.200931+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 14.7,
+    "hours_to_lock": 8.3,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
