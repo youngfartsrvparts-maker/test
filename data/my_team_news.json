@@ -2,17 +2,23 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
+    "score": -1,
+    "model_modifier": -0.25,
     "confidence": 95,
     "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Xavier Hutchinson a limited participant at practice - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjJfU1ZDcHNLN1RmbmJLeWhhazdCZ09UaTljSWlZZ2tTd09Lb1BJbzlTU2ZSXzVHVGQ3UHByaElIRHplV3lhRjlGNnY4YzVjcUVzUWt5UUJvSEVKRUpPTEdjcGVhMUpQaFVXcy1xQ3NUSUFHT0toQnM5VU5Cbl81R1FLemhuS3MzNk96N0VlMjRacnFZT2pzanZB?oc=5",
+        "published": "2026-12-18T01:20:00+00:00",
+        "source": "Yahoo"
+      },
       {
         "title": "Xavier Hutchinson (hip) limited at practice Thursday - FantasyPros",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmQwaGowd09ORXd3TG15azVUem5rQXhFQXdRc1ZwU3k1U1lEYnFLQkVFMFcwYjJEcmNpX3NZUlRKVDNyX2tENTlrU2tWMkNYTFBpY2VTWnU3VnZIU2M5RXl5TkxwV1ppWHZIdl9jeFZVUU9aVGhSNkk4TTBReXRJSVRWOHJfMGlzVXBNWnVCYmRfNHptZFQ0OEo3SdIBoAFBVV95cUxPZmVtd1dJRWJ3Q3dndFFoTWF3LWpPUEtfWXY2aktfNVZVcTFXZ1hVVUVnVzBRRUwtaWl1alVEQXRqSEYwc2UwMWVrMVhkVGNabWw2dFhsYzNOTHRsTGNseXc3V0F0d0RVQktwLUxqN0lMZnBzdHN5RkY0ZmU3dTBfV21jVGdjcUxzUlBMelota3kzSE8ycGF0TGR0bHFDeVRU?oc=5",
@@ -20,10 +26,16 @@
         "source": "FantasyPros"
       },
       {
-        "title": "Xavier Hutchinson (hip) starts Week 15 limited - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlZsaFdkN3hZc1RZSDBDQmZzVEVfNmNULUdtOHJuRUZ5SlM0azRNS0JSTXVQVXN6c2laYUJTQWdLMGFCeWlYbXBFNWN3a0JFS24wSFM4Q2hkRHF5bHhZN3ZneUxpcXloX25kS25zWUVuVjdIamZLOS16VlhyaWt4cEZBeGk3cFc2RHBwbXAtaXR0WHNlZGJvbC1JYmJTOUhVZk9FUS0xZW82UldYNTJJ?oc=5",
-        "published": "2026-12-17T04:46:34+00:00",
+        "title": "Xavier Hutchinson (hip) remains limited on Thu. - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDdRQUhXU3R0Z0ttNDZXSW5fRndYTnZrS214ZFptamZxeWU5RFFjR2VidDJjNFU3UmRFMDZkQ2ZnQ2dxbUFBUW9xcExaMHcwd3FBNWxFZGtuaU1VTTJWdk10Sy1zc21ZVTZYV2x3bHFZVUtUX2k3UFhmUEU2TlNUalVuMXUwMTdZYk1yTm5MMFhPQ1dfQW94RldyaHFTTmVvN2RvNjh3TnRfT3hISVRR?oc=5",
+        "published": "2026-12-17T22:18:59+00:00",
         "source": "NBC Sports"
+      },
+      {
+        "title": "Xavier Hutchinson Injury: Logs another limited session - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzVOTG14SkZBbHNmcUVDbTB2ZUtVX3Z4eS1IRm5URmhCTkNBUzZTd2VjdGdja0xlTGU5WDFuWW9vM3U4b1lHbGpEazhjX0wtcWRDb3h4N3BRRUZjNzNsNTllcWtQTGtXOEV0eWhYcjFmTklTMU5BdDM4dWM3cXFuVnktc2k4Tmx6UkVRTXZ3Q2ZGU2VGQmNFQTJ3dk0xX3QtNDdtNEUxSQ?oc=5",
+        "published": "2026-12-17T22:07:18+00:00",
+        "source": "RotoWire"
       },
       {
         "title": "Xavier Hutchinson limited Wednesday - Yahoo",
@@ -36,18 +48,6 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGh1eTBHMldsOTNIbnRBLVQzaVB1cnd3eWpqZy1HS1RGa2NzUjhVWUhGNlliZlM1UVV3UHdKNGpuekdlY2dlSVhrSEp0VWF4bjc5UXJfeGJSQUI4NFBSRHJNaEo4QU5GSFRDd0tVZjNWQTdjUVdQaHpVWFRuOFk3N2JKUWJnTmpFeVhMN1FnVncya2FMUG02MkpkMjNUR2ZOa1E?oc=5",
         "published": "2026-12-17T00:08:45+00:00",
         "source": "Fantasy Footballers Podcast"
-      },
-      {
-        "title": "Xavier Hutchinson (hip) listed as limited Wednesday - FantasyPros",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjdYMnBodE5SLXlEeTg0ekg3Zmh1S2RwbjN6cFVKYm84NXZtMEdibW9JS2FHemYwZWltVlNTMG9ucVVJS3VHYVJTNWIxeHVmLVZnMHZjQnRHQjJVMHNGdlZqcl9Mejlud2NRelk3bk04MUk0RDZadHJHcml1c01pS1dacWdrVzlvdGNoekNFaGVwUHdrVV96cThB0gGfAUFVX3lxTE5icUpBRnJwdTNtVS1OdmRxM1RvMTBXZ3BlRVNvQWVzMk9DcFZzXzRiZndoQ21yb2QxMDJETnA1R1FBc1hveW1mcDVHOGlZX2xrYlRidG1BQURmRHJJY2tzZ2pUenUwQ0tyRmhxWHVJdjJHRk9LempkTEhrd0lhM2owalJMNUV0empIcko3ZEVuenY1LUZvZ1FNWHpBaXUyQQ?oc=5",
-        "published": "2026-12-17T00:05:00+00:00",
-        "source": "FantasyPros"
-      },
-      {
-        "title": "Texans' Xavier Hutchinson: Logs limited practice Wednesday - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEZLR0RuVzdhbVhVZXNjc0RKU2NTUnMxZWdvbGtSMzV6TlZfQ2NNWDFNQ1FGTHhrMHppQ01sTzVmb2hLRTh2NkxXZ1hKc0xmaFJSWjhCTEN6NHUzMmtsVktDcDFQd0lvR0VWY21aNFhHcHIyN2I5cTBSeXJhX25JNm50cW94dEFtcVh1UXp2ZjFtb2RfQXJ0RUhBdU05UFlueV9fOG1mQks?oc=5",
-        "published": "2026-12-16T23:33:22+00:00",
-        "source": "CBS Sports"
       }
     ],
     "reason": "Xavier Hutchinson Logs limited practice Wednesday - Fantasy Footballers Podcast"
@@ -55,9 +55,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -83,16 +83,16 @@
     "practice": null,
     "headlines": [
       {
+        "title": "Bhayshul Tuten limited Thursday - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVG1pU2h2ZEFrUGF3elVKQjc3dVJNWlRVNVh2WkdWdnEzaXl0QVUwcktxaUtLcGQ3ZEFBTlMxYjhJUFZIUHZNeHctaHkzWlU3WG9sYWhSZFFVZWwwbnZLWjhxZFJRdEpjWkdKZnVIQTBSeTdKOWR5VnFYRVBlZHdiemdnaTRCUQ?oc=5",
+        "published": "2026-12-18T01:38:00+00:00",
+        "source": "Yahoo"
+      },
+      {
         "title": "Bhayshul Tuten Injury: Another limited session Thursday - RotoWire",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGEzTzl3SWtyek5ZQ3dXcjFOZGFZYkRZNDI1bF9wN1JtMURmdHhlNnJxd1h1MXNuLXltZHVGTF9BTEZyNmRLcUQzeS14b0VHTEwyMS1IM284cjlDQ2o1MThyNHhVSk1qZ3laazJUVGlrelUwWmVlYWhXMXRVdGZOOEs3ajdpVk13Y2EwWlhQUk5WVWtEbUdUcFhTUzF4bW9vZXQ2eWNRcGg?oc=5",
         "published": "2026-12-17T21:52:28+00:00",
         "source": "RotoWire"
-      },
-      {
-        "title": "Bhayshul Tuten (ankle/foot) limited on Wednesday - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNHaW9ncDcxLTVkbnVrLXFjXzQwaWN1eENEMGluNld4N0l6R002VzkxY012LWNPT1ZsMzhhZENidFFTNTJCRU8xWGJWTlRfXzhoLUZIYm1pOWU3TVZreDBzMlFtb0h0QWhtWmZPZkZ4bTlNWGZRa3FYSkdqY215dWFfNEQySWJ4dllWN1htV2JxbHNBMXNtanpsQ25VYmRCaEdZb2pvQkhIVm9SQ1JCZUxB?oc=5",
-        "published": "2026-12-17T17:02:58+00:00",
-        "source": "NBC Sports"
       },
       {
         "title": "Bhayshul Tuten listed as limited Wednesday - Yahoo",
@@ -107,16 +107,16 @@
         "source": "FantasyPros"
       },
       {
+        "title": "Bhayshul Tuten (ankle/foot) limited on Wednesday - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNHaW9ncDcxLTVkbnVrLXFjXzQwaWN1eENEMGluNld4N0l6R002VzkxY012LWNPT1ZsMzhhZENidFFTNTJCRU8xWGJWTlRfXzhoLUZIYm1pOWU3TVZreDBzMlFtb0h0QWhtWmZPZkZ4bTlNWGZRa3FYSkdqY215dWFfNEQySWJ4dllWN1htV2JxbHNBMXNtanpsQ25VYmRCaEdZb2pvQkhIVm9SQ1JCZUxB?oc=5",
+        "published": "2026-12-16T23:32:00+00:00",
+        "source": "NBC Sports"
+      },
+      {
         "title": "Bhayshul Tuten Injury: Limited on Wednesday's report - RotoWire",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUZ6b2ZuYkYzeUZJMk1pWXl3RkktSTBLZi1HcWhpc291YXNHWENBbzZUUlphaXgxanFGSVE2czRoXzcxYWp5aXZHS3dBWjFTLWlMYjd5LTJzcFh3dm5MMXpONnViNVJaZDhUbk9EeUxiUW42RVFLaGkzRkk2Uk10MlVpU0NNQ3NRTWhNbUNqMnB2Wk00YWpGRVl6OTNwMTk1b0xN?oc=5",
         "published": "2026-12-16T23:22:56+00:00",
         "source": "RotoWire"
-      },
-      {
-        "title": "Is Bhayshul Tuten Playing Tonight? Jaguars’ RB Injury Latest News - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGJySjJKSmlMUThzMXpnUU1tckdkVWhJMlpma0Z4MkFlbUtvWG5kU3VIeFQ5RkVmVEN4dmExZzNJa0txWC1JdGVQNjJpYkNDdnVkdllaamNyYWVwanFhU0s3Wi1TdS1sZ01mNEtINGV5bk96b0F6YXE2SDNzZUNweGZ6OFJGN3M2NW9PMWFFeDIwT0h3N0E?oc=5",
-        "published": "2026-12-15T02:48:00+00:00",
-        "source": "Yahoo Sports"
       }
     ],
     "reason": "Sleeper injury/practice status is the main signal."
@@ -124,9 +124,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.4,
+    "hours_to_lock": 64.2,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.3,
+    "hours_to_lock": 44.1,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,9 +172,9 @@
   {
     "player_id": "1945",
     "name": "Chris Boswell",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -184,40 +184,40 @@
     "practice": null,
     "headlines": [
       {
+        "title": "Chris Boswell limited at practice for second straight day - WTAE",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUIzdkFfNEJ4bk1Gc3NTcWFOdHJidmxLWHdDQXM3VDhTMlZtRlUyVWgxdnBkYWNsVGxJOFhkR3dqdTUzc1RQWVJseEZQc0p6S2RMMHBjY3Nodlk2RS1vTXJrcUh1d1RmVHFuMk9aYldKY1pMZkRQZGlyQkg5azVaclFkbjlaUzRpYktWbWs4MlphV05RNjJYZ3ctTQ?oc=5",
+        "published": "2026-12-18T04:21:00+00:00",
+        "source": "WTAE"
+      },
+      {
+        "title": "Steelers Work Out Matthew Wright, 2 Other Kickers With Chris Boswell Limited by Back Injury - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2p5VnlNY1N5cGxjUFphODVzTzFlSGJ2T0ZaQzhhc01kVEF4dFg1QkphZ0E3YzFmMUx2alVrbkp1Z251OHItRHFBUWowNU9BLVNuYkgyRXpzMlVOUkRuTEhmYUNqTmNrLUhZY3dwck1CWXBZZFRHaW1pVjdwRlJHalA4djYyRTFWem1pNg?oc=5",
+        "published": "2026-12-18T02:40:54+00:00",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "Steelers kicker Chris Boswell, center Zach Frazier limited in practice Thursday - TribLIVE.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGVZbWRubWhUZ0xWWnZWNlhxMmhQY0VMM3EyU2E1VkZyQWQ5Yjl5ZVBWVFN3X1BtcDBTWEZ2SDdna0FnanByeXNrdTY2dGt4b0pFTUpMWkQ2YV9DV0lwUVp6Z3ZhR1FWdWVBVTRBUktLc2U3OTVTYVB1c0ZGdGxmeW5iN3ZodnQ0SGpGZS14bnNsOTdUUWY2UDZfZXV5d2hyOW9LNHhIUUVrS1E?oc=5",
+        "published": "2026-12-18T01:08:14+00:00",
+        "source": "TribLIVE.com"
+      },
+      {
+        "title": "Steelers vs. Ravens Injury Report: Zach Frazier and Chris Boswell limited Thursday - Steel Curtain Network",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2pKTmZBeG1DYU4tOXM5djQ2WVo4QkluUG12MFVJLUVta2M3bVdHTUNKTXZXMGFsZXpReFJQWjRTVzJMc1F1R2xEUjJhM2h3YmJoX1J3VGV5Zy04N2lJRVBPRUM4SUZpVHEtZGdRcFRKaW11ZHhNelo2azB4eXdGNmd2VG5yNk0wM2hzSjNsZ3dqWm5tYmU5ZnJyaXZfMXNrbUY3MUh2bFlqNV84RDBvYXpXaw?oc=5",
+        "published": "2026-12-17T22:29:54+00:00",
+        "source": "Steel Curtain Network"
+      },
+      {
         "title": "Steelers host 3 kickers following Chris Boswell injury - Behind the Steel Curtain",
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVVZ2REg1T2U1RHdJMUthaG5NXzlvQmxnNlFxdFFCVEI3V2VXejVtU2x6S1REdlBVbXhBLVozY0xvVVJfOXZYajB6ZktnUm15MU1OMWRQNG9ucU1tbHVsRGFwWDJCMlczdFhFVjd0dUxmWnQ2ODI0TFlLZ0JSZ0Z3MDRzemU3Q0V2aXA3YnZoOXhodGNlYmNYSDZrazFsNFNiOVVadk9ZUDlOUnl1WHBMTTBHdHFWd3YxYUxWaXBmMDc1MWtCRzZnQ0U1M3d1b0Z1VXFlWFhHdkRrZ2VYQk01RWhPd250TTZSRDN0d2VidHM4WHd5cDNOZTRmMWNvZHd5cnhkN1c4aHRfRVp5ZXVEUTd2Ylh6VkV3U2RaMzJfcjVfcVc2YUowTG1hMm0?oc=5",
         "published": "2026-12-17T22:15:51+00:00",
         "source": "Behind the Steel Curtain"
       },
       {
-        "title": "Steelers kicker Chris Boswell, center Zach Frazier limited in practice Thursday - TribLIVE.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGVZbWRubWhUZ0xWWnZWNlhxMmhQY0VMM3EyU2E1VkZyQWQ5Yjl5ZVBWVFN3X1BtcDBTWEZ2SDdna0FnanByeXNrdTY2dGt4b0pFTUpMWkQ2YV9DV0lwUVp6Z3ZhR1FWdWVBVTRBUktLc2U3OTVTYVB1c0ZGdGxmeW5iN3ZodnQ0SGpGZS14bnNsOTdUUWY2UDZfZXV5d2hyOW9LNHhIUUVrS1E?oc=5",
-        "published": "2026-12-17T22:00:28+00:00",
-        "source": "TribLIVE.com"
-      },
-      {
-        "title": "Steelers vs. Ravens Injury Report: Zach Frazier and Chris Boswell limited Thursday - Steel Curtain Network",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2pKTmZBeG1DYU4tOXM5djQ2WVo4QkluUG12MFVJLUVta2M3bVdHTUNKTXZXMGFsZXpReFJQWjRTVzJMc1F1R2xEUjJhM2h3YmJoX1J3VGV5Zy04N2lJRVBPRUM4SUZpVHEtZGdRcFRKaW11ZHhNelo2azB4eXdGNmd2VG5yNk0wM2hzSjNsZ3dqWm5tYmU5ZnJyaXZfMXNrbUY3MUh2bFlqNV84RDBvYXpXaw?oc=5",
-        "published": "2026-12-17T21:14:33+00:00",
-        "source": "Steel Curtain Network"
-      },
-      {
-        "title": "Zach Frazier, Chris Boswell still limited in Steelers’ Thursday practice - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGVmX0VOUzRYb0lJQlh2T0VHaWdpUnA3d3pLcE4tcTYzeElqdlBpR3k2LXNNOWZxejRQRGVocFNJcFJTbFdmYlpWQzJtTHNOdHQzMmFMZ2hZVG1vTEpJOXpNRG5YT0cyWjNMTGtKYVNSU2V5VXFNT0RLRnRCQUVvaWZidE9FRWhIejhQblJR?oc=5",
-        "published": "2026-12-17T21:06:05+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Chris Boswell Remains limited in Thursday's practice - Fantasy Footballers Podcast",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUQwUHYtVE5nejVwYkFhZTBMa0U3NWswekpMOElZZW50bW9yMGtmWXZWOTBzMllXNkxpdWhtNmZPU2VnZzdVbHhEeHRGWGZnLWdPeXZHU1pyZ3JWQ3A2NWlrTEU5VG1YcGhwX2tRSEFMOWpWQzhUd2trTWNmRWpqVG9ldVFQa2JwOEpXREE3UWpZdmNJa1BsNEkwd2UwR3l3aXJpZg?oc=5",
-        "published": "2026-12-17T21:06:04+00:00",
-        "source": "Fantasy Footballers Podcast"
-      },
-      {
-        "title": "Chris Boswell (back) limited participant Thursday - FantasyPros",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3NtellyWHVlZVZxZ0VzUnlvOURhYXBsS3AxVUdVc05ZblB0SEg3V3lHXzVrN2g0SXZHYTQ5ZnBnQ1VWaW90OG9EaUJWNDRSTHRWQlJmbjVZMEwzLUE2eUxQWXJnVi16cU5wYkc0bFg1MTd4S0lrOEFpVWwwSl9uWHVITV9hV3dIaGRVTEVWWU14TWNrOHY5WnRja9IBoAFBVV95cUxPS1lQUnV0MTR0aFdGMDhrb3lyblhiQ0VLV0otVFZ6WHRRUWdSNTItOUpod1pTZkxLRDNLeGx6MzBuNGlUdDF4cGo1OVhPQURPTVFnMUxrcVlNMEFsQ1F3dGJ4a2Z3UmZxcHU0bnFYN3cxZ0NhVDhJenFrdEtrX3N2M0JqaXJ2TENmOWtWRnhoYXJDRXdFZ1RIelA0OXZXcUxv?oc=5",
-        "published": "2026-12-17T21:02:49+00:00",
-        "source": "FantasyPros"
+        "title": "Steelers second injury report: Chris Boswell status remains in question ahead of critical showdown with Ravens - Still Curtain",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJoalk5Q21EcUo5RnJJYTJMLWVhb0pvaWctNE85UVBwY1ZNWGx1RmpaTTFULVBVa0pOdWFXUHotTXlTTzBSc05waWpsTlloNWlRZml3azd0SkZ6OG9IN1lxNUtZeG5hUkhGQjhIb3dmWmFzbjFrQWVCdmF6TVd5Y1F0Ni1NT2laM2I3ODV1UlJfbVc3?oc=5",
+        "published": "2026-12-17T22:00:01+00:00",
+        "source": "Still Curtain"
       }
     ],
     "reason": "Sleeper injury/practice status is the main signal."
@@ -225,32 +225,25 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
-    "urgency": "URGENT",
-    "hours_to_lock": 1.2,
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -3.9,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
-        "published": "2026-12-17T14:35:14+00:00",
-        "source": "49ers Webzone"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.4,
+    "hours_to_lock": 64.2,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -264,9 +257,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.3,
+    "hours_to_lock": 44.1,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -287,9 +280,9 @@
   {
     "player_id": "6806",
     "name": "J.K. Dobbins",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -303,9 +296,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -319,9 +312,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.0,
+    "hours_to_lock": 60.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -335,9 +328,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 73.3,
+    "hours_to_lock": 68.1,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -351,9 +344,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-18T00:02:02.325415+00:00",
-    "urgency": "URGENT",
-    "hours_to_lock": 1.2,
+    "generated_at": "2026-12-18T05:11:30.619024+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -3.9,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
