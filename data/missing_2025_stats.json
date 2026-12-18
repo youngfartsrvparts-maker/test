@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:11:29.487392+00:00",
+  "generated_at": "2026-12-18T11:15:27.180662+00:00",
   "season": "2025",
   "missing_count": 750,
   "players": [
@@ -220,6 +220,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "8116",
+      "name": "Pierre Strong Jr.",
+      "pos": "RB",
+      "team": "PIT",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "7585",
       "name": "Davis Mills",
       "pos": "QB",
@@ -343,15 +352,6 @@
       "team": "DAL",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11145",
-      "name": "Tanner Brown",
-      "pos": "K",
-      "team": "NO",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6765,7 +6765,7 @@
       "gsis": 1507
     },
     "2026": {
-      "gsis": 1090
+      "gsis": 1098
     }
   }
 }
