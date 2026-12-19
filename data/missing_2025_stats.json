@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:14:26.255820+00:00",
+  "generated_at": "2026-12-19T15:28:40.663701+00:00",
   "season": "2025",
   "missing_count": 750,
   "players": [
@@ -100,15 +100,6 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11439",
-      "name": "Jaleel McLaughlin",
-      "pos": "RB",
-      "team": "LAC",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -352,6 +343,15 @@
       "team": "DAL",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11145",
+      "name": "Tanner Brown",
+      "pos": "K",
+      "team": "NO",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6756,13 +6756,13 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1679
+      "gsis": 1683
     },
     "2024": {
       "gsis": 1641
     },
     "2025": {
-      "gsis": 1507
+      "gsis": 1516
     },
     "2026": {
       "gsis": 1098
