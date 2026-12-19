@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:13:51.605136+00:00",
+  "generated_at": "2026-12-19T22:09:10.050447+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 10544,
+      "drops_24h": 10424,
       "next_game": {
         "week": 15,
         "date": "2026-12-21",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 14520,
-      "drops_24h": 7192,
+      "adds_24h": 17528,
+      "drops_24h": 6632,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -96,10 +96,10 @@
         "home": "GB",
         "away": "MIA",
         "spread": 13.5,
-        "total": 42.5,
+        "total": 43.5,
         "opponent": "GB",
         "home_game": false,
-        "implied_team_points": 28.0
+        "implied_team_points": 28.5
       }
     },
     {
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 32868,
-      "drops_24h": 14616,
+      "adds_24h": 28143,
+      "drops_24h": 14661,
       "next_game": null
     },
     {
@@ -175,7 +175,7 @@
       "ceiling_2025": 0.0,
       "targets_pg": 0.0,
       "carries_pg": 0.0,
-      "adds_24h": 5825,
+      "adds_24h": 7050,
       "drops_24h": 0,
       "next_game": {
         "week": 15,
@@ -184,10 +184,10 @@
         "home": "TEN",
         "away": "IND",
         "spread": -1.5,
-        "total": 48.5,
+        "total": 47.5,
         "opponent": "TEN",
         "home_game": false,
-        "implied_team_points": 23.5
+        "implied_team_points": 23.0
       }
     }
   ],

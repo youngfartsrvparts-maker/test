@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -55,9 +55,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -124,9 +124,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 26.2,
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 23.3,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 6.1,
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 3.2,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,22 +172,28 @@
   {
     "player_id": "1945",
     "name": "Chris Boswell",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
+    "score": -3,
+    "model_modifier": -0.75,
     "confidence": 95,
-    "label": "Some availability risk",
+    "label": "Negative availability signal",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
       {
-        "title": "Will Steelers K Chris Boswell play in Week 15 vs. Ravens after back injury? | See link below ⬇️\n\n📸 Charles LeClaire, IMAGN IMAGES via Reuters Connect - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEh5VE1UOUxSWTVwVnhVdFBxNGM1b21ZMUl2N1pJLUJXT3Y3TlhoUVVVemhCZFNqMlc3X01GMzIzTFdXZ2pOSnIza0hqaEJ6NzdWQmIyMU91cEVmOVVFSDdKalJ2Qm5ZWFJoaFpVNDVYdXRaT3REY3NzdVdvRnBHUDAzcThhWVFNaGlwelVxOHN1cW5ZRk9nNVpHWVV2T0NRYTVSNFFQSGxqejNubzU2Tk1oWEFYNnlzMjdKc1pMWmxYdFFUU1V4QzVIeVMyUUR3NWhJb1JEWWh4Q00?oc=5",
-        "published": "2026-12-19T15:00:14+00:00",
-        "source": "Facebook"
+        "title": "Steelers Make Kicker Move Amid Chris Boswell Injury Concern - SportsNet Pittsburgh",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmZFczNKRVJoR1BzNFFtSllfd3RNclRxTnBRRTAyYmxhOFJZSmdMUFJhNG1HQlg4aVF1UFJJbHBob1YwUnBXWEcwV3pQRGJKWG9yU2l2aUN5bm9zUmZnZVI2Ti1Vd0ItZnN5SFNIdDZoQ0I1RmJmRHpVY0dCUmFNNGpFcWZxR18tSzdxWHo0dFl3ckNPTHhpRnFwYWhUWUt6eUVOV0lWLVFzVEhJNXVSYmxQYUtYb05xbFdMV082ZHA4NVdScGdlcGxKQ1N2cTNnOFNPUlFmaEU?oc=5",
+        "published": "2026-12-19T21:38:10+00:00",
+        "source": "SportsNet Pittsburgh"
+      },
+      {
+        "title": "Steelers elevate Michael Badgley with Chris Boswell questionable for Sunday's game vs. Ravens - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM1V1QkhKVW9OT2VWUTJyNzNndlFCSTdkOWl3YUY0MVB3Y1RDN2JwXzRZSmtiNHdJa2FUdFFQd1Z2Z1NYODZDWWtYbHRUQWprX1VPR0thQS1QZzljQ3QtcmFacFF3TkdteERrVlp0RGdkOWtsNmstT1lGLUhuem8teS0tcy1wSjZVUWdPeTRKTk8zZDRtcDMzYmlXNC1jNHp6WDhIaWFTUm5pdkFtSC1ZYVFVZUh6MlJnUzdHR1dhVDdKRHJxSFNtUmZUNW1yYzFCUm9sTHhMRUhMTUxiLU5EOGpveFRueEoyZVd2cUZ3?oc=5",
+        "published": "2026-12-19T20:59:01+00:00",
+        "source": "Yahoo Sports"
       },
       {
         "title": "Steelers sign kicker after Chris Boswell injury - Yahoo Sports",
@@ -212,22 +218,16 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUIzdkFfNEJ4bk1Gc3NTcWFOdHJidmxLWHdDQXM3VDhTMlZtRlUyVWgxdnBkYWNsVGxJOFhkR3dqdTUzc1RQWVJseEZQc0p6S2RMMHBjY3Nodlk2RS1vTXJrcUh1d1RmVHFuMk9aYldKY1pMZkRQZGlyQkg5azVaclFkbjlaUzRpYktWbWs4MlphV05RNjJYZ3ctTQ?oc=5",
         "published": "2026-12-18T21:59:00+00:00",
         "source": "WTAE"
-      },
-      {
-        "title": "Steelers sign kicker as Chris Boswell deals with back injury - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXAxTG5MRlphY2h5WHM2SEZXOWlwSGZtTmV5OXY4QUY3YVBna0h1MkxUdGFDYlA4djYzLXQyR2FVY3JhdnUzX3dlckZEM0xjb0ppTHlzV09ySFdOakNXSTR4M1dNVVpVNkhKU1JPY2h2ZDBpSm5RNUl1TEYxSzRSVDVrdFdfbllGRDdPSHBQaEk?oc=5",
-        "published": "2026-12-18T21:28:20+00:00",
-        "source": "Yahoo Sports"
       }
     ],
-    "reason": "Kicker Chris Boswell listed as questionable to play Sunday, Steelers sign potential replacement - TribLIVE.com"
+    "reason": "Steelers elevate Michael Badgley with Chris Boswell questionable for Sunday's game vs. Ravens - Yahoo Sports"
   },
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -42.0,
+    "hours_to_lock": -44.9,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -241,9 +241,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 26.2,
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 23.3,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -257,9 +257,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 6.1,
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 3.2,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -273,9 +273,9 @@
   {
     "player_id": "6806",
     "name": "J.K. Dobbins",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -289,9 +289,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -305,9 +305,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 22.8,
+    "hours_to_lock": 19.8,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -321,9 +321,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 30.1,
+    "hours_to_lock": 27.2,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -337,13 +337,13 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-19T19:13:49.601324+00:00",
+    "generated_at": "2026-12-19T22:09:08.060007+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -42.0,
+    "hours_to_lock": -44.9,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
-    "confidence": 59,
+    "confidence": 52,
     "label": "Negative availability signal",
     "injury": null,
     "practice": null,
@@ -353,12 +353,6 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmQtZ0E0eHFlcml3UHVVY2w0VFV4azd0ejNvazhOUlVHeDZ0UVBOWUprcXg2YWZuRUNSU0dRQWhnclRSQkZzeUoxSl9PZXFjSVUwY290MGZfdkZaLVJDXzNFNlJ3MDVRZjBSMVBqM3liclhTY3ctZlhHRDh1Tnp0OFU3NmhFSWk2dmxvUmdwSEhZYVdNelgzekhqVWZPUQ?oc=5",
         "published": "2026-12-17T00:51:28+00:00",
         "source": "San Francisco 49ers"
-      },
-      {
-        "title": "2026 San Francisco 49ers Depth Chart: Starters, Backups & Roster - Draft Sharks",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NV9VcUVuQ1ZLMktBNl81N0QtSkpfbDJxZXRpOUFLZzYzbzQ0SVVmYkN0MXp4MzdRSE1WcDFzWUUzQmpQOTJWT3dRVlcxMFlycUFmT2hnZzg1eFRRQlhZS3lDTlJzdTBNWjRN?oc=5",
-        "published": "2026-12-15T20:09:30+00:00",
-        "source": "Draft Sharks"
       }
     ],
     "reason": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC - San Francisco 49ers"
