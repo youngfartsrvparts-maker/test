@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -13,18 +13,6 @@
     "injury": "Questionable",
     "practice": null,
     "headlines": [
-      {
-        "title": "Xavier Hutchinson (hip) remains limited on Thu. - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDdRQUhXU3R0Z0ttNDZXSW5fRndYTnZrS214ZFptamZxeWU5RFFjR2VidDJjNFU3UmRFMDZkQ2ZnQ2dxbUFBUW9xcExaMHcwd3FBNWxFZGtuaU1VTTJWdk10Sy1zc21ZVTZYV2x3bHFZVUtUX2k3UFhmUEU2TlNUalVuMXUwMTdZYk1yTm5MMFhPQ1dfQW94RldyaHFTTmVvN2RvNjh3TnRfT3hISVRR?oc=5",
-        "published": "2026-12-18T06:05:45+00:00",
-        "source": "NBC Sports"
-      },
-      {
-        "title": "Xavier Hutchinson is Limited During Thursday's Practice - NFL News | Fantasy Football - RotoBaller",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1V4SUJyRU5oNjlEWkpLdHhDMkpjbnlneGJkdkVabTJCcHppNm12Rk14ZmdXY0R6b2xwc3NaWGc4OHVqS29sVmRHVm9Qdld1QWhZSGExdVlHRjlUUVJKYWZGUkl3SFQ5VE9OWTNzT3Vfc2JtakxfeGowNEtYbGd0LTNCLVVzSmRxaS02UkxQSUduek93eVpzVi05S3JyQlFKblNZ?oc=5",
-        "published": "2026-12-18T02:42:16+00:00",
-        "source": "RotoBaller"
-      },
       {
         "title": "Xavier Hutchinson a limited participant at practice - Yahoo",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjJfU1ZDcHNLN1RmbmJLeWhhazdCZ09UaTljSWlZZ2tTd09Lb1BJbzlTU2ZSXzVHVGQ3UHByaElIRHplV3lhRjlGNnY4YzVjcUVzUWt5UUJvSEVKRUpPTEdjcGVhMUpQaFVXcy1xQ3NUSUFHT0toQnM5VU5Cbl81R1FLemhuS3MzNk96N0VlMjRacnFZT2pzanZB?oc=5",
@@ -44,6 +32,18 @@
         "source": "RotoWire"
       },
       {
+        "title": "Xavier Hutchinson (hip) remains limited on Thu. - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDdRQUhXU3R0Z0ttNDZXSW5fRndYTnZrS214ZFptamZxeWU5RFFjR2VidDJjNFU3UmRFMDZkQ2ZnQ2dxbUFBUW9xcExaMHcwd3FBNWxFZGtuaU1VTTJWdk10Sy1zc21ZVTZYV2x3bHFZVUtUX2k3UFhmUEU2TlNUalVuMXUwMTdZYk1yTm5MMFhPQ1dfQW94RldyaHFTTmVvN2RvNjh3TnRfT3hISVRR?oc=5",
+        "published": "2026-12-17T21:59:00+00:00",
+        "source": "NBC Sports"
+      },
+      {
+        "title": "Xavier Hutchinson (hip) starts Week 15 limited - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlZsaFdkN3hZc1RZSDBDQmZzVEVfNmNULUdtOHJuRUZ5SlM0azRNS0JSTXVQVXN6c2laYUJTQWdLMGFCeWlYbXBFNWN3a0JFS24wSFM4Q2hkRHF5bHhZN3ZneUxpcXloX25kS25zWUVuVjdIamZLOS16VlhyaWt4cEZBeGk3cFc2RHBwbXAtaXR0WHNlZGJvbC1JYmJTOUhVZk9FUS0xZW82UldYNTJJ?oc=5",
+        "published": "2026-12-17T04:46:34+00:00",
+        "source": "NBC Sports"
+      },
+      {
         "title": "Xavier Hutchinson limited Wednesday - Yahoo",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGVXelFUeWc1al81bXhCYmt0clR1ZFlMWTdLalJWYklPcFkzTWFoSnFTVnNXMy1XelhDMmQxM3FBdWRTQ1dKOXBnNnB6cC1xelg2d25iY1ZIc180RmRrTEtrWlE1S3Rfc2NvcEFYMlRJZm1fSVZXV01JZjBkODFjR2dvOEpRd1M1OFdF?oc=5",
         "published": "2026-12-17T01:16:00+00:00",
@@ -55,9 +55,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -89,16 +89,16 @@
         "source": "AOL.com"
       },
       {
+        "title": "Bhayshul Tuten (ankle/foot) limited again on Thu. - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkpYNFBGcXVXNTBLMVc5ZU40b0lMQ09SRUQ1MWR6N3RsNlRzS0lKVTFuc0JpNjB3MTZ5RUJJSy1CZlhDVkFyMEtjdTVtOFMzcFRPMG16MjdadU93eEQ3dDBJTC03MFpmcmZVWXZBMXVPYlc0cC1VV2EyZTJNNWx2SFhnMW83TzFvTUdvLVZsemtDZjRQaDRabkZUNTdqT3AxY0lyMVhDLXV3elNjNHVYWmVn?oc=5",
+        "published": "2026-12-18T20:03:45+00:00",
+        "source": "NBC Sports"
+      },
+      {
         "title": "Bhayshul Tuten Injury Update: Jaguars RB’s Week 15 Status Revealed - Last Word On Sports",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemZIQWVpQ05xQlFUV01zb3QwTllFTEw2VmJYMGNyV2NiZTM1MjZDSlpQSW00eXJkUGhyUVkyYnVUTE9zQkZGUm1ZZURnMWJPTTZNZW9idDUwbFRGcjA1R09aeEgtSjcwbUJMeXcxNG9jRWYwM3l1SUx0NlpBMUVXVw?oc=5",
         "published": "2026-12-18T03:11:06+00:00",
         "source": "Last Word On Sports"
-      },
-      {
-        "title": "Bhayshul Tuten (ankle/foot) limited again on Thu. - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkpYNFBGcXVXNTBLMVc5ZU40b0lMQ09SRUQ1MWR6N3RsNlRzS0lKVTFuc0JpNjB3MTZ5RUJJSy1CZlhDVkFyMEtjdTVtOFMzcFRPMG16MjdadU93eEQ3dDBJTC03MFpmcmZVWXZBMXVPYlc0cC1VV2EyZTJNNWx2SFhnMW83TzFvTUdvLVZsemtDZjRQaDRabkZUNTdqT3AxY0lyMVhDLXV3elNjNHVYWmVn?oc=5",
-        "published": "2026-12-18T02:55:57+00:00",
-        "source": "NBC Sports"
       },
       {
         "title": "Bhayshul Tuten limited Thursday - Yahoo",
@@ -124,9 +124,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.4,
+    "hours_to_lock": 40.9,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 25.3,
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 20.9,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,17 +172,23 @@
   {
     "player_id": "1945",
     "name": "Chris Boswell",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
-    "score": -4,
-    "model_modifier": -1.0,
+    "score": -3,
+    "model_modifier": -0.75,
     "confidence": 95,
     "label": "Negative availability signal",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Kicker Chris Boswell listed as questionable to play Sunday, Steelers sign potential replacement - TribLIVE.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjJ0cmxnbTdFSkQ0Q0pwZUtpX2pfbmJfOWRGUHg4TVhSMTlsZE9LM29zZ3l0ZHFpcWY2c0FsdC1mYVhMQXotMWQwZlZhZXpTMTZoNm5ESDg5a0VoMlBtMWdtRHpjdklwZXFaZTl2S05yWXcwWHNOenJiNGQzRGZESHlWck9ZRFFXd1pwWnZiSkRNUWQ2NDVxbmd6RUoxNTYtdnc?oc=5",
+        "published": "2026-12-19T00:19:46+00:00",
+        "source": "TribLIVE.com"
+      },
       {
         "title": "Chris Boswell questionable for Steelers-Ravens game | Team signs kicker to practice squad - WTAE",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUIzdkFfNEJ4bk1Gc3NTcWFOdHJidmxLWHdDQXM3VDhTMlZtRlUyVWgxdnBkYWNsVGxJOFhkR3dqdTUzc1RQWVJseEZQc0p6S2RMMHBjY3Nodlk2RS1vTXJrcUh1d1RmVHFuMk9aYldKY1pMZkRQZGlyQkg5azVaclFkbjlaUzRpYktWbWs4MlphV05RNjJYZ3ctTQ?oc=5",
@@ -196,16 +202,10 @@
         "source": "Yahoo Sports"
       },
       {
-        "title": "Steelers kicker Chris Boswell listed as questionable to play against Ravens - TribLIVE.com",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLeThSWHRWZ1hWSHQ2YUFqVzVGLXMyUEJvQ3N4RnRpM0c2OUkxenpEbDJHa0VnXy1uQ0FFUGtJWndvWWJsQ0FzRmhucndBcjRFZkVDQktB?oc=5",
-        "published": "2026-12-18T21:26:20+00:00",
-        "source": "TribLIVE.com"
-      },
-      {
-        "title": "Steelers Sign Kicker after Chris Boswell Injury - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnFiRURIUFFlZUMzNE16OEdnYXBTM0NRNUtpb2FtRkdWTVRvb0JfM3lJVTQwQUVUejE0d0RzQkVVdHJZbFhubG5DQU5LSzcwdVZKNkF5WXdzUzVpT3RxcjNjcUtKQzF2VlRxQ1FidFdqU0FlOWZrRERuQTZWSkZIR09iQVVxQ3VhUGhlb0UtX0o?oc=5",
-        "published": "2026-12-18T21:13:48+00:00",
-        "source": "Yahoo Sports"
+        "title": "Steelers Sign Kicker after Chris Boswell Injury - Steelers Now",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56dXdWYTJkaFFRN0JxNG40Z1ZBZVZRa2RQSG5ETFNLU2tVYkxaSmFlaFRvRTJvY1JYeHprUjBYMFZrMUhBdFBPXzBrdFNfb2xvLXlneFpxeThCa2h2ZlQ4UlVpMWZpYkpUaHR1Z19jS0trLWM0QVlsLTBEcW8?oc=5",
+        "published": "2026-12-18T21:22:11+00:00",
+        "source": "Steelers Now"
       },
       {
         "title": "Steelers vs. Ravens Injury Report: Chris Boswell questionable for Week 15 - Steel Curtain Network",
@@ -214,20 +214,20 @@
         "source": "Steel Curtain Network"
       },
       {
-        "title": "Steelers K Chris Boswell questionable with back injury for Week 15 vs. Ravens - BVM Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGxRQ3pYdGRQMkc3ZWdjZVJqR1FpY0NQMFRRaWR4Z0dqTjZOQ1BnY3BuU3ZLdlhaODFpVkFsMTBud19hWUIwR3ZzWi1KSXdRLTZsRXdJYVRxei1MU253SFc3R2Q1T1Y2dUhQZTcwRGdOd2RYWGc2bERoVXNtZWJTMkR3QUdvQzNzcmVsX1NjNlY5MEtNYTVab3RDTGdONlU2MFh2UkVwczdPMkNwTUhV?oc=5",
-        "published": "2026-12-18T20:48:18+00:00",
-        "source": "BVM Sports"
+        "title": "Steelers final injury report: Leading points scorer Chris Boswell could be sidelined vs. Ravens - Still Curtain",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWQ0LWtJXzVsRHVHWmdTbXA3QUo2S2lfRkJHQVRjcW5HU2c5M1dlcS1Cdmh0cFcwczhRdFFqZ1lxampLb1A4cWlrY2pGQXY2UFBPYTlZNWZLZ3lzRVFZd0RaaFNubU9Tb2F5NE5JS1ZyTEswWGFNS2N2aVVaSUUtblA1VzlhRndoTXlKUU5hS3ZKT3l4UFJJSkE3bUpSVnE5cEJ0TlBfUzlLdzg?oc=5",
+        "published": "2026-12-18T20:58:33+00:00",
+        "source": "Still Curtain"
       }
     ],
-    "reason": "Chris Boswell questionable for Steelers-Ravens game | Team signs kicker to practice squad - WTAE"
+    "reason": "Kicker Chris Boswell listed as questionable to play Sunday, Steelers sign potential replacement - TribLIVE.com"
   },
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -22.8,
+    "hours_to_lock": -27.2,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -248,9 +248,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.4,
+    "hours_to_lock": 40.9,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -264,9 +264,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 25.3,
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 20.9,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -280,9 +280,9 @@
   {
     "player_id": "6806",
     "name": "J.K. Dobbins",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -296,9 +296,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -312,9 +312,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.0,
+    "hours_to_lock": 37.5,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -328,9 +328,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.3,
+    "hours_to_lock": 44.9,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -344,13 +344,13 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-19T00:00:01.167062+00:00",
+    "generated_at": "2026-12-19T04:28:50.857595+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -22.8,
+    "hours_to_lock": -27.2,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
-    "confidence": 52,
+    "confidence": 59,
     "label": "Negative availability signal",
     "injury": null,
     "practice": null,
@@ -360,6 +360,12 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmQtZ0E0eHFlcml3UHVVY2w0VFV4azd0ejNvazhOUlVHeDZ0UVBOWUprcXg2YWZuRUNSU0dRQWhnclRSQkZzeUoxSl9PZXFjSVUwY290MGZfdkZaLVJDXzNFNlJ3MDVRZjBSMVBqM3liclhTY3ctZlhHRDh1Tnp0OFU3NmhFSWk2dmxvUmdwSEhZYVdNelgzekhqVWZPUQ?oc=5",
         "published": "2026-12-17T00:51:28+00:00",
         "source": "San Francisco 49ers"
+      },
+      {
+        "title": "2026 San Francisco 49ers Depth Chart: Starters, Backups & Roster - Draft Sharks",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NV9VcUVuQ1ZLMktBNl81N0QtSkpfbDJxZXRpOUFLZzYzbzQ0SVVmYkN0MXp4MzdRSE1WcDFzWUUzQmpQOTJWT3dRVlcxMFlycUFmT2hnZzg1eFRRQlhZS3lDTlJzdTBNWjRN?oc=5",
+        "published": "2026-12-15T20:09:30+00:00",
+        "source": "Draft Sharks"
       }
     ],
     "reason": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC - San Francisco 49ers"
