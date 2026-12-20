@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:23:44.206690+00:00",
+  "generated_at": "2026-12-20T16:15:42.251620+00:00",
   "season": "2025",
-  "missing_count": 750,
+  "missing_count": 749,
   "players": [
     {
       "player_id": "11533",
@@ -100,6 +100,15 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "11439",
+      "name": "Jaleel McLaughlin",
+      "pos": "RB",
+      "team": "LAC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6403,15 +6412,6 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
-      "player_id": "12889",
-      "name": "Beaux Collins",
-      "pos": "WR",
-      "team": "ATL",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "11068",
       "name": "Mitch Tinsley",
       "pos": "WR",
@@ -6707,15 +6707,6 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
-      "player_id": "7922",
-      "name": "Riley Patterson",
-      "pos": "K",
-      "team": "BAL",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2021",
-      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "12505",
