@@ -2,9 +2,9 @@
   {
     "player_id": "10218",
     "name": "Xavier Hutchinson",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -55,9 +55,9 @@
   {
     "player_id": "11834",
     "name": "Devaughn Vele",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -113,10 +113,10 @@
         "source": "RotoWire"
       },
       {
-        "title": "Bhayshul Tuten listed as limited Wednesday - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHVLZl82VzZ2VUw0VVBSTGE1OWtaci1JTEJFOWJBTExUaDExSnY1Sy02eElGRjd1VHY0c0sxeXVqMlZlV0U2U1B5RExLY3kxS1JIb2tFMkY0Tkx3UEFWOEQ3XzBjSkFWU1Q3M1J1bktXUERnVk1HeUt0MktOZDk5UHl5cmlnUWZWVkdqWUFQanc?oc=5",
+        "title": "Bhayshul Tuten listed as limited Wednesday - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZjA0anZub3p4bVhyWnBLYU15cDZGMDVtMzhIY0w4YVhQSzg0RXNmb2xfakszS3k5cy1Wd0ZWNHZuWDM5Mks4NVpIMGF5UVBoaXVCOThXcjFlR3g0aGlHMHY1d0hJUDNnSnhLeGs2VHZlRjVnNHQ0QkpVb2VtSzdjWHB0R3NhNkxudk5B?oc=5",
         "published": "2026-12-17T01:23:00+00:00",
-        "source": "Yahoo"
+        "source": "AOL.com"
       }
     ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
@@ -124,9 +124,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.5,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -140,9 +140,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -156,9 +156,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
-    "urgency": "URGENT",
-    "hours_to_lock": 0.4,
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -4.5,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -172,28 +172,34 @@
   {
     "player_id": "1945",
     "name": "Chris Boswell",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
-    "score": -3,
-    "model_modifier": -0.75,
+    "score": -1,
+    "model_modifier": -0.25,
     "confidence": 95,
-    "label": "Negative availability signal",
+    "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
       {
         "title": "Steelers elevate kicker amid Chris Boswell injury - ClutchPoints",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGJEZ0NHVGpEdVozR2E2bXc2WEh1UFhWS3BuVjloUU9OLTU5dG8tYVliLUFfNDhDclgwOC1FcllweWR3d2RFOGVvSFlCRk45SGNJd29HYzVSOHk1dzZIZTJvN3FuMTdMak9KQXdiTDlnUTE4RnUydWxaQWZLMEx3OUpUVDZfaFgycVZHb2hIeWZmQnFLVGFrUXA0Wloyd1hmZ0NqTDY2VVVhQ1BHVGRLTTZnZFp1dw?oc=5",
-        "published": "2026-12-19T22:52:30+00:00",
+        "published": "2026-12-20T00:58:05+00:00",
         "source": "ClutchPoints"
       },
       {
-        "title": "Steelers Make Kicker Move Amid Chris Boswell Injury Concern - SportsNet Pittsburgh",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmZFczNKRVJoR1BzNFFtSllfd3RNclRxTnBRRTAyYmxhOFJZSmdMUFJhNG1HQlg4aVF1UFJJbHBob1YwUnBXWEcwV3pQRGJKWG9yU2l2aUN5bm9zUmZnZVI2Ti1Vd0ItZnN5SFNIdDZoQ0I1RmJmRHpVY0dCUmFNNGpFcWZxR18tSzdxWHo0dFl3ckNPTHhpRnFwYWhUWUt6eUVOV0lWLVFzVEhJNXVSYmxQYUtYb05xbFdMV082ZHA4NVdScGdlcGxKQ1N2cTNnOFNPUlFmaEU?oc=5",
+        "title": "In sign Chris Boswell might not be ready, Steelers elevate kicker Michael Badgley to active roster - TribLIVE.com",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FTUlQaDZ0VFZHOUtjV0xjZTZNd1VwUHBiZmZleUM3MFpZQnhMa3NVUUtzSTVWM2VZcDdVTXRJT3Y5TE5zdVNpRTNaTTNiaFh2RC1ReTRR?oc=5",
+        "published": "2026-12-19T21:47:16+00:00",
+        "source": "TribLIVE.com"
+      },
+      {
+        "title": "Steelers Make Kicker Move Amid Chris Boswell Injury Concern - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQjB1dEdUMEliSThrMkwxVmZpY0VNYVJQOHRPcTVXVTU4NzRPQl9vRXNkLURnazZybUMtWHhfNXhsYmtXZXQ4QWFBRVlwRTlDRlA4eVFVNzF0Qm91TUVQWEVlVm9vb1hrbmJzclZZN0ZWMjQzOGZrQ1hhTV96UmEtYzU5YzJndw?oc=5",
         "published": "2026-12-19T21:38:10+00:00",
-        "source": "SportsNet Pittsburgh"
+        "source": "Yahoo"
       },
       {
         "title": "Steelers elevate Michael Badgley with Chris Boswell questionable for Sunday's game vs. Ravens - Yahoo Sports",
@@ -212,22 +218,16 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjJ0cmxnbTdFSkQ0Q0pwZUtpX2pfbmJfOWRGUHg4TVhSMTlsZE9LM29zZ3l0ZHFpcWY2c0FsdC1mYVhMQXotMWQwZlZhZXpTMTZoNm5ESDg5a0VoMlBtMWdtRHpjdklwZXFaZTl2S05yWXcwWHNOenJiNGQzRGZESHlWck9ZRFFXd1pwWnZiSkRNUWQ2NDVxbmd6RUoxNTYtdnc?oc=5",
         "published": "2026-12-19T00:19:46+00:00",
         "source": "TribLIVE.com"
-      },
-      {
-        "title": "Chris Boswell questionable for Steelers-Ravens game | Team signs kicker to practice squad - WTAE",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUIzdkFfNEJ4bk1Gc3NTcWFOdHJidmxLWHdDQXM3VDhTMlZtRlUyVWgxdnBkYWNsVGxJOFhkR3dqdTUzc1RQWVJseEZQc0p6S2RMMHBjY3Nodlk2RS1vTXJrcUh1d1RmVHFuMk9aYldKY1pMZkRQZGlyQkg5azVaclFkbjlaUzRpYktWbWs4MlphV05RNjJYZ3ctTQ?oc=5",
-        "published": "2026-12-18T21:59:00+00:00",
-        "source": "WTAE"
       }
     ],
-    "reason": "Steelers elevate Michael Badgley with Chris Boswell questionable for Sunday's game vs. Ravens - Yahoo Sports"
+    "reason": "In sign Chris Boswell might not be ready, Steelers elevate kicker Michael Badgley to active roster - TribLIVE.com"
   },
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -47.6,
+    "hours_to_lock": -52.6,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -241,9 +241,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 20.5,
+    "hours_to_lock": 15.6,
     "kickoff_utc": "2026-12-20T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -257,9 +257,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
-    "urgency": "URGENT",
-    "hours_to_lock": 0.4,
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -4.5,
     "kickoff_utc": "2026-12-20T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -273,9 +273,9 @@
   {
     "player_id": "6806",
     "name": "J.K. Dobbins",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -289,9 +289,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -305,9 +305,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 17.1,
+    "hours_to_lock": 12.2,
     "kickoff_utc": "2026-12-20T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -321,9 +321,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 24.4,
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 19.5,
     "kickoff_utc": "2026-12-21T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -337,9 +337,9 @@
   {
     "player_id": "SF",
     "name": "San Francisco 49ers",
-    "generated_at": "2026-12-20T00:53:48.350228+00:00",
+    "generated_at": "2026-12-20T05:48:10.204742+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -47.6,
+    "hours_to_lock": -52.6,
     "kickoff_utc": "2026-12-18T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
