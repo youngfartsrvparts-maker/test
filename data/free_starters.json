@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T09:39:15.774114+00:00",
+  "generated_at": "2026-12-21T19:26:04.606604+00:00",
   "league_id": "1388315713940262912",
-  "count": 6,
+  "count": 7,
   "players": [
     {
       "player_id": "8408",
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 11065,
+      "adds_24h": 3220,
+      "drops_24h": 13270,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -34,6 +34,39 @@
         "opponent": "DET",
         "home_game": true,
         "implied_team_points": 22.0
+      }
+    },
+    {
+      "player_id": "11643",
+      "name": "Jaylen Wright",
+      "pos": "RB",
+      "team": "MIA",
+      "depth": 1,
+      "injury": "Questionable",
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": 2.05,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 0,
+      "drops_24h": 6072,
+      "next_game": {
+        "week": 15,
+        "date": "2026-12-20",
+        "time": "13:00",
+        "home": "GB",
+        "away": "MIA",
+        "spread": 13.5,
+        "total": 45.5,
+        "opponent": "GB",
+        "home_game": false,
+        "implied_team_points": 29.5
       }
     },
     {
@@ -54,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 6488,
-      "drops_24h": 16600,
+      "adds_24h": 6736,
+      "drops_24h": 11128,
       "next_game": {
         "week": 15,
         "date": "2026-12-21",
@@ -63,10 +96,10 @@
         "home": "KC",
         "away": "NE",
         "spread": 10.5,
-        "total": 37.5,
+        "total": 36.5,
         "opponent": "KC",
         "home_game": false,
-        "implied_team_points": 24.0
+        "implied_team_points": 23.5
       }
     },
     {
@@ -87,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 21552,
-      "drops_24h": 26104,
+      "adds_24h": 6104,
+      "drops_24h": 33672,
       "next_game": {
         "week": 15,
         "date": "2026-12-20",
@@ -153,8 +186,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 35334,
-      "drops_24h": 18252,
+      "adds_24h": 22977,
+      "drops_24h": 12042,
       "next_game": null
     },
     {
@@ -175,7 +208,7 @@
       "ceiling_2025": 0.0,
       "targets_pg": 0.0,
       "carries_pg": 0.0,
-      "adds_24h": 7005,
+      "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
         "week": 15,

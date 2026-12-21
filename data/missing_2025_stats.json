@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T09:39:12.265775+00:00",
+  "generated_at": "2026-12-21T19:26:01.486402+00:00",
   "season": "2025",
-  "missing_count": 749,
+  "missing_count": 748,
   "players": [
     {
       "player_id": "11533",
@@ -221,7 +221,7 @@
     },
     {
       "player_id": "8116",
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "pos": "RB",
       "team": "PIT",
       "sleeper_gsis_id": null,
@@ -4358,15 +4358,6 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
-      "player_id": "13101",
-      "name": "Gage Larvadain",
-      "pos": "WR",
-      "team": "BAL",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "11631",
