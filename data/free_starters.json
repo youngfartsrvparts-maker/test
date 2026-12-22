@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:57:13.261003+00:00",
+  "generated_at": "2026-12-22T15:30:42.133041+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 19455,
+      "drops_24h": 26475,
       "next_game": {
         "week": 16,
         "date": "2026-12-26",
@@ -30,10 +30,10 @@
         "home": "MIN",
         "away": "WAS",
         "spread": 7.0,
-        "total": 41.5,
+        "total": 42.5,
         "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 17.2
+        "implied_team_points": 17.8
       }
     },
     {
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 6766,
+      "drops_24h": 10568,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 3240,
-      "drops_24h": 14816,
+      "adds_24h": 3424,
+      "drops_24h": 23936,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -120,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5392,
-      "drops_24h": 39456,
+      "adds_24h": 11576,
+      "drops_24h": 49040,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -161,11 +161,11 @@
         "time": "13:00",
         "home": "NO",
         "away": "ARI",
-        "spread": 6.5,
+        "spread": 6.0,
         "total": 44.5,
         "opponent": "NO",
         "home_game": false,
-        "implied_team_points": 25.5
+        "implied_team_points": 25.2
       }
     },
     {
@@ -186,8 +186,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 9585,
-      "drops_24h": 17856,
+      "adds_24h": 8766,
+      "drops_24h": 45153,
       "next_game": null
     },
     {
