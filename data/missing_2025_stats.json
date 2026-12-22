@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:30:39.136174+00:00",
+  "generated_at": "2026-12-22T21:01:05.899002+00:00",
   "season": "2025",
   "missing_count": 748,
   "players": [
@@ -964,15 +964,6 @@
       "team": "TEN",
       "sleeper_gsis_id": null,
       "rookie_year": "2023",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "8500",
-      "name": "John FitzPatrick",
-      "pos": "TE",
-      "team": "KC",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2022",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -4018,6 +4009,15 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
+      "player_id": "13962",
+      "name": "Cameron Dorner",
+      "pos": "WR",
+      "team": "TEN",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "12538",
       "name": "Brady Cook",
       "pos": "QB",
@@ -4060,15 +4060,6 @@
       "team": "HOU",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "10223",
-      "name": "Eric Gray",
-      "pos": "RB",
-      "team": "IND",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6700,6 +6691,15 @@
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
+      "player_id": "7922",
+      "name": "Riley Patterson",
+      "pos": "K",
+      "team": "WAS",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2021",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "12505",
       "name": "Jalen Royals",
       "pos": "WR",
@@ -6738,13 +6738,13 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1683
+      "gsis": 1700
     },
     "2024": {
-      "gsis": 1641
+      "gsis": 1657
     },
     "2025": {
-      "gsis": 1516
+      "gsis": 1530
     },
     "2026": {
       "gsis": 1172

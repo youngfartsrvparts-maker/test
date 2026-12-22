@@ -1,74 +1,8 @@
 {
-  "generated_at": "2026-12-22T15:30:42.133041+00:00",
+  "generated_at": "2026-12-22T21:01:08.708925+00:00",
   "league_id": "1388315713940262912",
-  "count": 7,
+  "count": 5,
   "players": [
-    {
-      "player_id": "8408",
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "team": "MIN",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 8.26,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 26475,
-      "next_game": {
-        "week": 16,
-        "date": "2026-12-26",
-        "time": "20:00",
-        "home": "MIN",
-        "away": "WAS",
-        "spread": 7.0,
-        "total": 42.5,
-        "opponent": "WAS",
-        "home_game": true,
-        "implied_team_points": 17.8
-      }
-    },
-    {
-      "player_id": "11643",
-      "name": "Jaylen Wright",
-      "pos": "RB",
-      "team": "MIA",
-      "depth": 1,
-      "injury": "Questionable",
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 2.05,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 10568,
-      "next_game": {
-        "week": 16,
-        "date": "2026-12-27",
-        "time": "13:00",
-        "home": "MIA",
-        "away": "LAC",
-        "spread": -4.5,
-        "total": 41.5,
-        "opponent": "LAC",
-        "home_game": true,
-        "implied_team_points": 23.0
-      }
-    },
     {
       "player_id": "8121",
       "name": "Romeo Doubs",
@@ -87,19 +21,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 3424,
-      "drops_24h": 23936,
+      "adds_24h": 0,
+      "drops_24h": 33640,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
         "time": "13:00",
         "home": "NYJ",
         "away": "NE",
-        "spread": 1.5,
+        "spread": 2.5,
         "total": 40.5,
         "opponent": "NYJ",
         "home_game": false,
-        "implied_team_points": 21.0
+        "implied_team_points": 21.5
       }
     },
     {
@@ -120,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11576,
-      "drops_24h": 49040,
+      "adds_24h": 19760,
+      "drops_24h": 58144,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -161,11 +95,11 @@
         "time": "13:00",
         "home": "NO",
         "away": "ARI",
-        "spread": 6.0,
+        "spread": 6.5,
         "total": 44.5,
         "opponent": "NO",
         "home_game": false,
-        "implied_team_points": 25.2
+        "implied_team_points": 25.5
       }
     },
     {
@@ -186,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 8766,
-      "drops_24h": 45153,
+      "adds_24h": 6975,
+      "drops_24h": 82368,
       "next_game": null
     },
     {
