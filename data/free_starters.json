@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:41:54.936362+00:00",
+  "generated_at": "2026-12-22T07:57:13.261003+00:00",
   "league_id": "1388315713940262912",
   "count": 7,
   "players": [
@@ -22,18 +22,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 15965,
+      "drops_24h": 19455,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-20",
-        "time": "20:20",
+        "week": 16,
+        "date": "2026-12-26",
+        "time": "20:00",
         "home": "MIN",
-        "away": "DET",
-        "spread": 3.5,
-        "total": 47.5,
-        "opponent": "DET",
+        "away": "WAS",
+        "spread": 7.0,
+        "total": 41.5,
+        "opponent": "WAS",
         "home_game": true,
-        "implied_team_points": 22.0
+        "implied_team_points": 17.2
       }
     },
     {
@@ -55,18 +55,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 5326,
+      "drops_24h": 6766,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-20",
+        "week": 16,
+        "date": "2026-12-27",
         "time": "13:00",
-        "home": "GB",
-        "away": "MIA",
-        "spread": 13.5,
-        "total": 45.5,
-        "opponent": "GB",
-        "home_game": false,
-        "implied_team_points": 29.5
+        "home": "MIA",
+        "away": "LAC",
+        "spread": -4.5,
+        "total": 41.5,
+        "opponent": "LAC",
+        "home_game": true,
+        "implied_team_points": 23.0
       }
     },
     {
@@ -87,19 +87,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 4232,
-      "drops_24h": 9448,
+      "adds_24h": 3240,
+      "drops_24h": 14816,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-21",
-        "time": "20:15",
-        "home": "KC",
+        "week": 16,
+        "date": "2026-12-27",
+        "time": "13:00",
+        "home": "NYJ",
         "away": "NE",
-        "spread": 10.5,
-        "total": 36.5,
-        "opponent": "KC",
+        "spread": 1.5,
+        "total": 40.5,
+        "opponent": "NYJ",
         "home_game": false,
-        "implied_team_points": 23.5
+        "implied_team_points": 21.0
       }
     },
     {
@@ -120,19 +120,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 4064,
-      "drops_24h": 32208,
+      "adds_24h": 5392,
+      "drops_24h": 39456,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-20",
+        "week": 16,
+        "date": "2026-12-27",
         "time": "13:00",
-        "home": "GB",
-        "away": "MIA",
-        "spread": 13.5,
-        "total": 45.5,
-        "opponent": "GB",
-        "home_game": false,
-        "implied_team_points": 29.5
+        "home": "MIA",
+        "away": "LAC",
+        "spread": -4.5,
+        "total": 41.5,
+        "opponent": "LAC",
+        "home_game": true,
+        "implied_team_points": 23.0
       }
     },
     {
@@ -156,16 +156,16 @@
       "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-20",
-        "time": "16:05",
-        "home": "ARI",
-        "away": "NYJ",
-        "spread": -4.5,
-        "total": 43.5,
-        "opponent": "NYJ",
-        "home_game": true,
-        "implied_team_points": 24.0
+        "week": 16,
+        "date": "2026-12-27",
+        "time": "13:00",
+        "home": "NO",
+        "away": "ARI",
+        "spread": 6.5,
+        "total": 44.5,
+        "opponent": "NO",
+        "home_game": false,
+        "implied_team_points": 25.5
       }
     },
     {
@@ -186,8 +186,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11205,
-      "drops_24h": 9495,
+      "adds_24h": 9585,
+      "drops_24h": 17856,
       "next_game": null
     },
     {
@@ -211,16 +211,16 @@
       "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
-        "week": 15,
-        "date": "2026-12-20",
-        "time": "13:00",
-        "home": "TEN",
-        "away": "IND",
-        "spread": 1.5,
-        "total": 47.5,
-        "opponent": "TEN",
-        "home_game": false,
-        "implied_team_points": 24.5
+        "week": 16,
+        "date": "2026-12-26",
+        "time": "16:30",
+        "home": "IND",
+        "away": "CIN",
+        "spread": -7.0,
+        "total": 53.5,
+        "opponent": "CIN",
+        "home_game": true,
+        "implied_team_points": 30.2
       }
     }
   ],
