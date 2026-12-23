@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:05:53.363405+00:00",
+  "generated_at": "2026-12-23T20:38:07.343372+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,19 +21,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 55664,
+      "adds_24h": 7376,
+      "drops_24h": 54416,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
         "time": "13:00",
         "home": "NYJ",
         "away": "NE",
-        "spread": 1.5,
+        "spread": 2.5,
         "total": 40.5,
         "opponent": "NYJ",
         "home_game": false,
-        "implied_team_points": 21.0
+        "implied_team_points": 21.5
       }
     },
     {
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 49640,
-      "drops_24h": 76224,
+      "adds_24h": 60800,
+      "drops_24h": 70560,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 196362,
+      "drops_24h": 208026,
       "next_game": null
     },
     {
