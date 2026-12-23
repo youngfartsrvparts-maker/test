@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T07:30:19.805217+00:00",
+  "generated_at": "2026-12-23T15:05:53.363405+00:00",
   "league_id": "1388315713940262912",
-  "count": 5,
+  "count": 4,
   "players": [
     {
       "player_id": "8121",
@@ -22,7 +22,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 50080,
+      "drops_24h": 55664,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 34760,
-      "drops_24h": 70984,
+      "adds_24h": 49640,
+      "drops_24h": 76224,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -67,39 +67,6 @@
         "opponent": "LAC",
         "home_game": true,
         "implied_team_points": 23.0
-      }
-    },
-    {
-      "player_id": "13670",
-      "name": "Harrison Wallace III",
-      "pos": "WR",
-      "team": "ARI",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": null,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 0,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 16,
-        "date": "2026-12-27",
-        "time": "13:00",
-        "home": "NO",
-        "away": "ARI",
-        "spread": 6.0,
-        "total": 44.5,
-        "opponent": "NO",
-        "home_game": false,
-        "implied_team_points": 25.2
       }
     },
     {
@@ -121,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 156798,
+      "drops_24h": 196362,
       "next_game": null
     },
     {
