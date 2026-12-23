@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:19:06.247735+00:00",
+  "generated_at": "2026-12-23T07:30:19.805217+00:00",
   "league_id": "1388315713940262912",
   "count": 5,
   "players": [
@@ -22,7 +22,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 41232,
+      "drops_24h": 50080,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 27496,
-      "drops_24h": 63576,
+      "adds_24h": 34760,
+      "drops_24h": 70984,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -95,11 +95,11 @@
         "time": "13:00",
         "home": "NO",
         "away": "ARI",
-        "spread": 6.5,
+        "spread": 6.0,
         "total": 44.5,
         "opponent": "NO",
         "home_game": false,
-        "implied_team_points": 25.5
+        "implied_team_points": 25.2
       }
     },
     {
@@ -120,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 6336,
-      "drops_24h": 111069,
+      "adds_24h": 0,
+      "drops_24h": 156798,
       "next_game": null
     },
     {
