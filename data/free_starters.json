@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-24T14:31:28.631729+00:00",
+  "generated_at": "2026-12-24T20:14:18.017598+00:00",
   "league_id": "1388315713940262912",
-  "count": 4,
+  "count": 5,
   "players": [
+    {
+      "player_id": "4866",
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "team": "PHI",
+      "depth": 1,
+      "injury": "IR",
+      "status": "Inactive",
+      "role": "Fresh negative availability/role signal",
+      "role_confidence": 58,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": 14.52,
+      "floor_2025": 9.3,
+      "ceiling_2025": 19.8,
+      "targets_pg": 3.12,
+      "carries_pg": 17.5,
+      "adds_24h": 0,
+      "drops_24h": 0,
+      "next_game": {
+        "week": 16,
+        "date": "2026-12-24",
+        "time": "20:15",
+        "home": "PHI",
+        "away": "HOU",
+        "spread": -6.5,
+        "total": 35.5,
+        "opponent": "HOU",
+        "home_game": true,
+        "implied_team_points": 21.0
+      }
+    },
     {
       "player_id": "8121",
       "name": "Romeo Doubs",
@@ -21,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 8184,
-      "drops_24h": 30872,
+      "adds_24h": 7992,
+      "drops_24h": 23808,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -54,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 60408,
-      "drops_24h": 35376,
+      "adds_24h": 56936,
+      "drops_24h": 27688,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -63,10 +96,10 @@
         "home": "MIA",
         "away": "LAC",
         "spread": -4.5,
-        "total": 41.5,
+        "total": 42.5,
         "opponent": "LAC",
         "home_game": true,
-        "implied_team_points": 23.0
+        "implied_team_points": 23.5
       }
     },
     {
@@ -87,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 15408,
-      "drops_24h": 122418,
+      "adds_24h": 23292,
+      "drops_24h": 75906,
       "next_game": null
     },
     {
