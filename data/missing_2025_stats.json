@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:38:03.763228+00:00",
+  "generated_at": "2026-12-24T00:47:35.340669+00:00",
   "season": "2025",
-  "missing_count": 748,
+  "missing_count": 749,
   "players": [
     {
       "player_id": "11533",
@@ -967,6 +967,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "8500",
+      "name": "John FitzPatrick",
+      "pos": "TE",
+      "team": "KC",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "13516",
       "name": "Max Bredeson",
       "pos": "RB",
@@ -1435,6 +1444,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13430",
+      "name": "RJ Maryland",
+      "pos": "TE",
+      "team": "PIT",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "10983",
       "name": "Sean Clifford",
       "pos": "QB",
@@ -1672,7 +1690,7 @@
       "player_id": "13292",
       "name": "Lake McRee",
       "pos": "TE",
-      "team": "PIT",
+      "team": "ARI",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -2245,15 +2263,6 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
-      "player_id": "11964",
-      "name": "Dayton Wade",
-      "pos": "WR",
-      "team": "MIN",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
       "player_id": "8861",
       "name": "Irvin Charles",
       "pos": "WR",
@@ -2764,15 +2773,6 @@
       "team": "NYG",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "8220",
-      "name": "Sincere McCormick",
-      "pos": "RB",
-      "team": "SF",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2022",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -3458,6 +3458,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "14041",
+      "name": "Anderson Castle",
+      "pos": "RB",
+      "team": "TB",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
       "player_id": "13429",
@@ -4349,6 +4358,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13101",
+      "name": "Gage Larvadain",
+      "pos": "WR",
+      "team": "BAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
     },
     {
       "player_id": "11631",
@@ -6028,7 +6046,7 @@
       "player_id": "12045",
       "name": "Jack Westover",
       "pos": "TE",
-      "team": "WAS",
+      "team": "NE",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
       "reason": "no nflverse 2025 weekly match"
@@ -6220,15 +6238,6 @@
       "team": "LV",
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "12826",
-      "name": "Ulysses Bentley IV",
-      "pos": "RB",
-      "team": "CLE",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2025",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -6738,16 +6747,16 @@
   ],
   "match_modes": {
     "2023": {
-      "gsis": 1700
+      "gsis": 1674
     },
     "2024": {
-      "gsis": 1657
+      "gsis": 1643
     },
     "2025": {
-      "gsis": 1530
+      "gsis": 1521
     },
     "2026": {
-      "gsis": 1172
+      "gsis": 1164
     }
   }
 }
