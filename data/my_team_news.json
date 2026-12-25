@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.7,
+    "hours_to_lock": 53.4,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": -2,
     "model_modifier": -0.5,
@@ -14,16 +14,22 @@
     "practice": null,
     "headlines": [
       {
-        "title": "Limited practice for Bhayshul Tuten Thursday - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVVXaGxEUG1zelR4TkZQVm13U25jd3pxMGtleHZUaDNsV0FZbjVXRFZXU2M2cFZjYWU5anVvYy1wOWVwcksxMnVOX0Y1M1N1TXplTHlxdjB0eDNzNlFFUU5xUERIMzFTVTd2SGxTTXl1bkNWUXFXa2JuQ25tMF9kanNUVUFrbU11VnRVaXJZMVNYZw?oc=5",
-        "published": "2026-12-25T01:32:00+00:00",
-        "source": "Yahoo"
+        "title": "Bhayshul Tuten (ankle/foot) limited on Thursday - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObER4T0wxaGg3Y0xhcFlYUzRzSW54MlpoRU5ncktBRUZPZFE3cFY2Q09NaVRJS2h2dTZnR1poV1dlQW4wVTBuRTFHR19yNzViTmw4Z1JrWlhjNG93UFB0YzkwMVlvWWdqYk5wdHlXMGpqb1daS2ktYkdzYTA5T3Aza2owcU1nMjB3Um1aM1ZQUVhTUmtWa2VDUUZZWHVsbjAyNmRBSVk2V2ZXMFZIMTBTQQ?oc=5",
+        "published": "2026-12-25T02:45:04+00:00",
+        "source": "NBC Sports"
       },
       {
         "title": "Limited practice for Bhayshul Tuten Thursday - AOL.com",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDB2M1JNVWJDcWdHdGUtaEJBWnFZSGU1eVhNdWRiX296NmxPQzd3RWNhaUlmZTcxRkMzRE9rWTEzajNpZ1JBR3FxUzc2VFNuOUV3ejFVUGhTOTlyRDFLS1RwelEtREFTZmkwajF6NE1XQ0xkSU1QUXBiYU85ekF2YkhiUXllLVBJOUhZXw?oc=5",
         "published": "2026-12-25T01:32:00+00:00",
         "source": "AOL.com"
+      },
+      {
+        "title": "Limited practice for Bhayshul Tuten Thursday - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVVXaGxEUG1zelR4TkZQVm13U25jd3pxMGtleHZUaDNsV0FZbjVXRFZXU2M2cFZjYWU5anVvYy1wOWVwcksxMnVOX0Y1M1N1TXplTHlxdjB0eDNzNlFFUU5xUERIMzFTVTd2SGxTTXl1bkNWUXFXa2JuQ25tMF9kanNUVUFrbU11VnRVaXJZMVNYZw?oc=5",
+        "published": "2026-12-25T01:32:00+00:00",
+        "source": "Yahoo"
       },
       {
         "title": "Bhayshul Tuten (ankle/foot) limited in practice Thursday - FantasyPros",
@@ -42,22 +48,16 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHNVTi00eDJNV2dIUWcwTExnVmFQc2dsQ3BZaWhGblhheW9VZEJKeDUzS0dNMkdJVW5xUXJNcElFcXlPdzBFajNyN2YyU0ZYMkM4RTJnZDFhc0d0enV4QUZWRVpkN2Q0SUJqZG4xZ2dqemdnVVdrS3pxdDdkRUo3UGk1N1MwVktMXzdLVnZ1RlF6MlhjVWU5cnI3QWhZcHZObGNLVDFndG1NVVYt?oc=5",
         "published": "2026-12-24T21:37:24+00:00",
         "source": "CBS Sports"
-      },
-      {
-        "title": "Bhayshul Tuten Injury: Remains limited at practice Thursday - RotoWire",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUW9TTklZQ3R5cUdoUWF5eWo4ME5mY2VpWUt3dmRHMVJKcTlVOGhyYWROWEI5dWxfYWM2NmFESlNBSXFDMmF4a2k5b3Y2LVNMWUtxVzk3MndPcDE1MFJRNWgxVEhtUGpURmdxRUhuZm16Vk9DTng0OVpjTmVlOWhRLU5FZ3A5czJiSkxmNEZvSTFmMWx0Z3k5UHJCVVpReHpaODZXNlRxUnBqaXU2blE?oc=5",
-        "published": "2026-12-24T21:37:24+00:00",
-        "source": "RotoWire"
       }
     ],
-    "reason": "Limited practice for Bhayshul Tuten Thursday - Yahoo"
+    "reason": "Limited practice for Bhayshul Tuten Thursday - AOL.com"
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 14.9,
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 1.5,
     "kickoff_utc": "2026-12-25T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.4,
+    "hours_to_lock": 49.1,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -87,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.4,
+    "hours_to_lock": 49.1,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -103,9 +103,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 11.4,
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -2.0,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -119,9 +119,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.4,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -135,9 +135,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 18.6,
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
+    "urgency": "URGENT",
+    "hours_to_lock": 5.3,
     "kickoff_utc": "2026-12-26T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -151,9 +151,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 62.8,
+    "hours_to_lock": 49.4,
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -167,9 +167,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 66.7,
+    "hours_to_lock": 53.4,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -183,25 +183,32 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
-    "urgency": "TODAY",
-    "hours_to_lock": 11.4,
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -2.0,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Bears depth chart: Caleb Williams, D'Andre Swift lead 11-3 Chicago starters as full Week 16 order revealed - www.mcgoo.com.au",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFR3WGNVOEl2NWM4eUR3amhuOEJxRllZbzhmaFBISDFaaTFYWGhwZ204b09ldWJwLUZyQU8weE1mUTJWVDFsVFdzeExOeXQtc0lvQmhZVjhuWnpJZlJ5YV9xRVJleVk5bU1TNmh3Rk8ydWxhV01fTjdlM04zbFlJdGw2Z2JTV2NRVDM5WlVRcUxjZHozeUo5YXh4ODVKVGZHQTdETThHN1RRcUdhTHI3WnA5Ny1MZ2ZaelpvaUc5WXE3ZHI1MndZSw?oc=5",
+        "published": "2026-12-25T18:53:34+00:00",
+        "source": "www.mcgoo.com.au"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.4,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -215,9 +222,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.4,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -226,6 +233,12 @@
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0g5aFZZQVRia0pWT1o2Vng0dkQxRWtMekJNa1ZpbXB2NnhRancxVHZpTy04ZWxwN1g4Z05XSkRVZDlNcV9JY2d0U2lOWTQ0T3ZacU1vTGpiS3hlUEE1cFZKWW5CN05iUnVadERHSlhqNzVVcWswbUF4QnRFVHFqNnNNTHhyYmtDUjNVZGpvS1Y?oc=5",
+        "published": "2026-12-25T13:54:33+00:00",
+        "source": "Yahoo Sports"
+      },
       {
         "title": "Drake London Stays limited at practice - Fantasy Footballers Podcast",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzRPc2g2VlBKMC15bEx3MFBXREgxU0FJNW9fQlkyazhZX29GMU5hRUQ1Q2pUZmVGbUl6czI0OEdZZHFCczF3U09qU0ZRa0N1eHcwcnloR1JWaEpaU282SXRyNG5DdFhZdk1KdndoOVc4bkNzbE9jelFxdWw3Uk9JQWlZZEpvU1Z3Ung2dEE5ZUY2Tlk?oc=5",
@@ -255,12 +268,6 @@
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWZWWE1EUnVIZlhJWE0yZUdnUi1mNGpqMWQzUUlpU1F1SkRwWFdQSFBlRXhNSDBFTkFOWDVqN1FmWGNVT24wOXQ0RDdMeUQ2VklUNjN2SjZRV1VXcjFlbUNUczdJTDlUMzIxdy0zVk5NREx2NE05c0hWbENVeWFmaUZDQ3JWRUtqQi1MbkRRWXJrTXAwdHFRMDRURl8?oc=5",
         "published": "2026-12-24T18:15:56+00:00",
         "source": "RotoWire"
-      },
-      {
-        "title": "Joe Burrow, Drake London & 5 more injury updates Thursday NFL Week 16 - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnUwV0I4ckk2ZndIcXRBeUFqaVVTZVljMERNa3VXUlBrUV83SG1FdEdwMDZUVjhMOEZNMUdZbVRNcE5KaE9RVlhadlFROWwxVlBHNmRiQlR0aEpnRGVVYkRHZVlUWV9sV0p4WHB0UlAxTnh3c3V0NThSQUhPdXpVZktqeGQ?oc=5",
-        "published": "2026-12-24T14:40:00+00:00",
-        "source": "Yahoo Sports"
       }
     ],
     "reason": "Sleeper injury/practice status is the main signal."
@@ -268,9 +275,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.4,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -284,9 +291,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.4,
+    "hours_to_lock": 29.0,
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -300,17 +307,24 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-25T06:38:31.995594+00:00",
+    "generated_at": "2026-12-25T19:58:37.047624+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 59.4,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "New Orleans Saints 2026 NFL Depth Chart - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MHFtdHNRdzR1ZktTcklZYXJPTEROZnRNd2V1RmplNHBEeFVNSHhKSHFsdHEzZHNtaGI2OWxQbnZyU2tpclJyNTBzVDdLdzVJRHhXNzh3NVdRRk83dGVyblN5U0lIMThzS05BSG5DOHprQ1IzMEE?oc=5",
+        "published": "2026-12-25T00:48:14+00:00",
+        "source": "ESPN"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   }
 ]

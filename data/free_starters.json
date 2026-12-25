@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:38:33.913269+00:00",
+  "generated_at": "2026-12-25T19:58:38.933508+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7192,
-      "drops_24h": 19272,
+      "adds_24h": 5968,
+      "drops_24h": 18240,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 50512,
-      "drops_24h": 21688,
+      "adds_24h": 43432,
+      "drops_24h": 20712,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 31959,
-      "drops_24h": 37935,
+      "adds_24h": 27090,
+      "drops_24h": 35055,
       "next_game": null
     },
     {
@@ -117,11 +117,11 @@
         "time": "16:30",
         "home": "IND",
         "away": "CIN",
-        "spread": -7.5,
+        "spread": -8.5,
         "total": 53.5,
         "opponent": "CIN",
         "home_game": true,
-        "implied_team_points": 30.5
+        "implied_team_points": 31.0
       }
     }
   ],
