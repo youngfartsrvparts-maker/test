@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:14:18.017598+00:00",
+  "generated_at": "2026-12-25T00:15:32.355965+00:00",
   "league_id": "1388315713940262912",
   "count": 5,
   "players": [
@@ -29,11 +29,11 @@
         "time": "20:15",
         "home": "PHI",
         "away": "HOU",
-        "spread": -6.5,
+        "spread": -6.0,
         "total": 35.5,
         "opponent": "HOU",
         "home_game": true,
-        "implied_team_points": 21.0
+        "implied_team_points": 20.8
       }
     },
     {
@@ -54,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7992,
-      "drops_24h": 23808,
+      "adds_24h": 7576,
+      "drops_24h": 21152,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 56936,
-      "drops_24h": 27688,
+      "adds_24h": 55320,
+      "drops_24h": 23672,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -120,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 23292,
-      "drops_24h": 75906,
+      "adds_24h": 30510,
+      "drops_24h": 45954,
       "next_game": null
     },
     {

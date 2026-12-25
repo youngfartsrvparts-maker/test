@@ -2,17 +2,41 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 77.1,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
-    "score": -5,
-    "model_modifier": -1.25,
+    "score": -2,
+    "model_modifier": -0.5,
     "confidence": 95,
-    "label": "Negative availability signal",
+    "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Bhayshul Tuten (ankle/foot) limited in practice Thursday - FantasyPros",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckFseW45N2tIWG81UTVQZldSZm5GTU1VOUlrbzBiYm81OVlHQ3BLZUVzUUdhSlViNGpYdEtvUnozd3ZVSEJHN19HU2ZIU29GaWxBenVvNmJJWXYxS0FJTVBGbUxGeklkQ2ZESUk1ZTlIUDBwOE1oV19wb0FVa0NvRDdwZGUwakRTU3RsQi1BUGwyc1pyUXhzOWxrZTdCQU3SAaQBQVVfeXFMUEIxaUE3d1F0UDFMM0RsMUxKRFdtUkFBM1ByT2s0X0JJQldYTUs4aThpYnhQY2tjZmhjVUszRG5WVUZ5cVpXc0lfLVZPMUlMSDF1NThZOGJLc3l4aWprVEhrOUFkZC1FTmZWLUNTeVdJMVhqNEhydFdXb0pkako3ZDJNWlJwellFRWdwcEtvWXcyakt3VGtTcVk0UVVUb3RvTnlRYzc?oc=5",
+        "published": "2026-12-24T22:29:20+00:00",
+        "source": "FantasyPros"
+      },
+      {
+        "title": "Jaguars' Bhayshul Tuten: Remains limited at practice Thursday - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHNVTi00eDJNV2dIUWcwTExnVmFQc2dsQ3BZaWhGblhheW9VZEJKeDUzS0dNMkdJVW5xUXJNcElFcXlPdzBFajNyN2YyU0ZYMkM4RTJnZDFhc0d0enV4QUZWRVpkN2Q0SUJqZG4xZ2dqemdnVVdrS3pxdDdkRUo3UGk1N1MwVktMXzdLVnZ1RlF6MlhjVWU5cnI3QWhZcHZObGNLVDFndG1NVVYt?oc=5",
+        "published": "2026-12-24T21:37:24+00:00",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "Bhayshul Tuten Injury: Remains limited at practice Thursday - RotoWire",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUW9TTklZQ3R5cUdoUWF5eWo4ME5mY2VpWUt3dmRHMVJKcTlVOGhyYWROWEI5dWxfYWM2NmFESlNBSXFDMmF4a2k5b3Y2LVNMWUtxVzk3MndPcDE1MFJRNWgxVEhtUGpURmdxRUhuZm16Vk9DTng0OVpjTmVlOWhRLU5FZ3A5czJiSkxmNEZvSTFmMWx0Z3k5UHJCVVpReHpaODZXNlRxUnBqaXU2blE?oc=5",
+        "published": "2026-12-24T21:37:24+00:00",
+        "source": "RotoWire"
+      },
+      {
+        "title": "Bhayshul Tuten Remains limited at practice Thursday - Fantasy Footballers Podcast",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDNRUUZqR0M3RmtqemZNLUtLWlFCelkwMXJTX3pQekw0TnF2RzZnbVp5bEk3cDlEY3BiWThrS3ZkM25Xc0hGem44aTNvM2x6X0tPWUFxOUZ4TEVRUGE1V3VSSjByT2FEdlF6ZjRNTlhJY1Z0Sm1ybEIybkVSWFZuQWJTWUhKZ2xWeEY2M0Y5N2tfOFM1R2ZhS3loZURpaDhNVVN0bQ?oc=5",
+        "published": "2026-12-24T21:17:18+00:00",
+        "source": "Fantasy Footballers Podcast"
+      },
       {
         "title": "Bhayshul Tuten logs limited practice Wednesday - AOL.com",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0lJUjNKVERXNFFDWV96RjM1VDJ2VVN2TXB4TG1fcXJYVGVkT0pHbUltOE9aUnNkcE9yZ2Fja3ZRMXJGTGt4aF9uT0IxLTVYSHlOd2czMW1hazAzMlRrXzgtbUtDMnpReWltZW50aGFVQVc2aUVmM0FXNHlfbnFlcng3aHBmMHc?oc=5",
@@ -24,30 +48,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXFxVTU4cnZ3UUVleGVFZGEzRnEtUVhSNTdnNFhtU3NsSU1xZldTQmgxMGF1Q2R3b2I2cm11VTAyUWxnd1BPaWVaTkx3TzhsYWt3VlNMaFBKUE9iLU1iMEE3YmQ2TkFZcFJKc1hhWXJLNHBuYWlCRUY5cndVa1NrS0I1UjNnYUFDeWUyNA?oc=5",
         "published": "2026-12-24T01:42:00+00:00",
         "source": "Yahoo"
-      },
-      {
-        "title": "Bhayshul Tuten (ankle/foot) limited in practice Wednesday - FantasyPros",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVlQc3RxaGUzakVybnNxY3JEOTlTaWRPeU1lbGI3SnBRSm5icG5SWTV2VHVZY3RzaEkyU2hwZmJzeHo0VVlYUnpNX1plMksyZG1yeE80SmlVM3BCdzJxRk15TzhZOE4yeGNfMmpwRlFFWk9iOUFFZEl3UHVnT1J2S1ZMUThpakhMTjZGTjVSODk3SHpJOTlvS1pHRlpjaTdK0gGmAUFVX3lxTE13VlE5Q0wxQnpVT3pWR1JfMnozZE1GbU92QWM4T01PcktseHVQLS11MEM0Q0Y2aWI3QnBEU0NTVXR4dUJNNnhZeGdISDdPUXZ3eUFjd3pGT1NjSFJzcXBqdDQ4MzlzMF9nN0NRN2pUc1V2YUxDczdINmZrS1pZaThDbkZ0YVBST0E5ZmZlUFZqd2tzYzhjZzFzS29kVjFNUm5nb0FGY0E?oc=5",
-        "published": "2026-12-23T22:05:50+00:00",
-        "source": "FantasyPros"
-      },
-      {
-        "title": "Bhayshul Tuten Limited practice Wednesday - Fantasy Footballers Podcast",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanh2TjhZbGY3RUt4LUgxOWNySlJNbV9lVE1iMFViMm9HaTlhZWNNaWxwdEF3R3o3OERWLXRlN1lDMU16aW9ZX3NfeUdlZXFROVZWMkxTcVhOQnBHSEJVU3RBLVRGQThYSVVPMW1EVEtWWnlQVGlROU5XQVhOcEpXWHV2cXk3a252RWZnU2pfVDgwRWdBTXEw?oc=5",
-        "published": "2026-12-23T21:46:41+00:00",
-        "source": "Fantasy Footballers Podcast"
-      },
-      {
-        "title": "Jaguars' Bhayshul Tuten: Limited practice Wednesday - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2VXTUt2ZDBSQ25sSGF5SlR0VmxpY2dKV3FoQUNzLTZUbkRYRGZqT1pHenJsWHBFdmRNWC1KNGZzaXNELW5zOVl3dVZ1VVBTYnRsVzlVdjBQeGhKbVBqLTNrMVJjajlpSlZ1dUpuaEhrWVZvT20xeDdROVIxWUJZbGJTSlVqbDVkY1JuaVk4bE1uRkVWRGtYblNOckxyWkE?oc=5",
-        "published": "2026-12-23T21:35:49+00:00",
-        "source": "CBS Sports"
-      },
-      {
-        "title": "Bhayshul Tuten Injury: Limited practice Wednesday - RotoWire",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRm5zWGVUeUNhUEtPbmdsbDhEVEtwT280ajdadlc4Sy1uYU8xYXhRaW5CN2xWRlUwVXdkbS11b0NzVTM2dzlkdGV0b052Wjc3bVFoSnpQU1hzeGE5bkRyRmZlZ0hSRFYweXJvbC1IQlFiYVdPU1FnSmY2ak1nVFNjc2pfY1FOTjJOZWRwVjFxdG5vZVZucEdBX2xma3dfMmhu?oc=5",
-        "published": "2026-12-23T21:35:49+00:00",
-        "source": "RotoWire"
       }
     ],
     "reason": "Bhayshul Tuten logs limited practice Wednesday - AOL.com"
@@ -55,9 +55,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 25.3,
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 21.2,
     "kickoff_utc": "2026-12-25T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 72.8,
+    "hours_to_lock": 68.8,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -87,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 72.8,
+    "hours_to_lock": 68.8,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -103,9 +103,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 21.8,
+    "hours_to_lock": 17.7,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -119,9 +119,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.8,
+    "hours_to_lock": 65.7,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -135,9 +135,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 29.0,
+    "hours_to_lock": 25.0,
     "kickoff_utc": "2026-12-26T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -151,9 +151,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 73.2,
+    "hours_to_lock": 69.2,
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -167,9 +167,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 77.1,
+    "hours_to_lock": 73.1,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -183,9 +183,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 21.8,
+    "hours_to_lock": 17.7,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -199,9 +199,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.8,
+    "hours_to_lock": 65.7,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -215,9 +215,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.8,
+    "hours_to_lock": 65.7,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -226,6 +226,12 @@
     "injury": "Questionable",
     "practice": null,
     "headlines": [
+      {
+        "title": "Drake London limited in practice on Thursday - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWdKZUMwWk1ZRS1qYlZpWGlodDg2SG5ycElSZklqLU9BTDJyTmpKalZIQ2xWR19hQTRDMFEtWXhROFBiRWVvQ3k4S3BISXBkcXZQcWRBZl9mQWtpODBmWkszS0VPMkFjX2dlWUFmWlhUNUhyQTVwa0JIMmZhQ09wYWc2aDdxeDVuQWZaMw?oc=5",
+        "published": "2026-12-24T19:40:45+00:00",
+        "source": "AOL.co.uk"
+      },
       {
         "title": "Drake London Stays limited at practice - Fantasy Footballers Podcast",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzRPc2g2VlBKMC15bEx3MFBXREgxU0FJNW9fQlkyazhZX29GMU5hRUQ1Q2pUZmVGbUl6czI0OEdZZHFCczF3U09qU0ZRa0N1eHcwcnloR1JWaEpaU282SXRyNG5DdFhZdk1KdndoOVc4bkNzbE9jelFxdWw3Uk9JQWlZZEpvU1Z3Ung2dEE5ZUY2Tlk?oc=5",
@@ -255,12 +261,6 @@
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnUwV0I4ckk2ZndIcXRBeUFqaVVTZVljMERNa3VXUlBrUV83SG1FdEdwMDZUVjhMOEZNMUdZbVRNcE5KaE9RVlhadlFROWwxVlBHNmRiQlR0aEpnRGVVYkRHZVlUWV9sV0p4WHB0UlAxTnh3c3V0NThSQUhPdXpVZktqeGQ?oc=5",
         "published": "2026-12-24T14:40:00+00:00",
         "source": "Yahoo Sports"
-      },
-      {
-        "title": "Falcons’ first Week 16 injury report: Drake London is trending up, Bijan Robinson isn't - Blogging Dirty",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeDBaU3M3ZnFoSHNDaGt0WGFkTFQ4X3FXdzJYTkJYVDVjeGtEeGZxTVNqX3A1Sk16aG9ZY0M2RHRQUERCRnFPS0JSbDE4N3N5RVIwSThjVjZkREdzNE1QWXdNZjFheHo3MXJiQjBDa0tINDhkX2IwVTVxZnlPVnJiaWJ1dkxFSERhbEluY1JPUU1hWTVGZGQyeUtrT2lnTGhTZmNrWHNrTElIN3lDUDBrcmlPZWJPVWx2Q09QN3hRY2U?oc=5",
-        "published": "2026-12-24T10:00:00+00:00",
-        "source": "Blogging Dirty"
       }
     ],
     "reason": "Sleeper injury/practice status is the main signal."
@@ -268,9 +268,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.8,
+    "hours_to_lock": 65.7,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -284,9 +284,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 52.8,
+    "hours_to_lock": 48.7,
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -300,9 +300,9 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-24T20:14:15.684201+00:00",
+    "generated_at": "2026-12-25T00:15:30.076791+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 69.8,
+    "hours_to_lock": 65.7,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
