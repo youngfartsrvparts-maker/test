@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T19:58:38.933508+00:00",
+  "generated_at": "2026-12-25T23:42:41.253491+00:00",
   "league_id": "1388315713940262912",
-  "count": 4,
+  "count": 3,
   "players": [
     {
       "player_id": "8121",
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5968,
-      "drops_24h": 18240,
+      "adds_24h": 6656,
+      "drops_24h": 19616,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -34,39 +34,6 @@
         "opponent": "NYJ",
         "home_game": false,
         "implied_team_points": 22.2
-      }
-    },
-    {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
-      "pos": "WR",
-      "team": "MIA",
-      "depth": 1,
-      "injury": null,
-      "status": "Active",
-      "role": null,
-      "role_confidence": null,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": null,
-      "floor_2025": null,
-      "ceiling_2025": null,
-      "targets_pg": null,
-      "carries_pg": null,
-      "adds_24h": 43432,
-      "drops_24h": 20712,
-      "next_game": {
-        "week": 16,
-        "date": "2026-12-27",
-        "time": "13:00",
-        "home": "MIA",
-        "away": "LAC",
-        "spread": -4.5,
-        "total": 42.5,
-        "opponent": "LAC",
-        "home_game": true,
-        "implied_team_points": 23.5
       }
     },
     {
@@ -87,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 27090,
-      "drops_24h": 35055,
+      "adds_24h": 29799,
+      "drops_24h": 38565,
       "next_game": null
     },
     {
