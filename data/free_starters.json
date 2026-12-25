@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-25T00:15:32.355965+00:00",
+  "generated_at": "2026-12-25T06:38:33.913269+00:00",
   "league_id": "1388315713940262912",
-  "count": 5,
+  "count": 4,
   "players": [
-    {
-      "player_id": "4866",
-      "name": "Saquon Barkley",
-      "pos": "RB",
-      "team": "PHI",
-      "depth": 1,
-      "injury": "IR",
-      "status": "Inactive",
-      "role": "Fresh negative availability/role signal",
-      "role_confidence": 58,
-      "why_flagged": [
-        "Sleeper depth order 1"
-      ],
-      "ppg_2025": 14.52,
-      "floor_2025": 9.3,
-      "ceiling_2025": 19.8,
-      "targets_pg": 3.12,
-      "carries_pg": 17.5,
-      "adds_24h": 0,
-      "drops_24h": 0,
-      "next_game": {
-        "week": 16,
-        "date": "2026-12-24",
-        "time": "20:15",
-        "home": "PHI",
-        "away": "HOU",
-        "spread": -6.0,
-        "total": 35.5,
-        "opponent": "HOU",
-        "home_game": true,
-        "implied_team_points": 20.8
-      }
-    },
     {
       "player_id": "8121",
       "name": "Romeo Doubs",
@@ -54,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7576,
-      "drops_24h": 21152,
+      "adds_24h": 7192,
+      "drops_24h": 19272,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -87,8 +54,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 55320,
-      "drops_24h": 23672,
+      "adds_24h": 50512,
+      "drops_24h": 21688,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -120,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 30510,
-      "drops_24h": 45954,
+      "adds_24h": 31959,
+      "drops_24h": 37935,
       "next_game": null
     },
     {
