@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.6,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": -2,
     "model_modifier": -0.5,
@@ -55,9 +55,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -2.2,
+    "hours_to_lock": -5.9,
     "kickoff_utc": "2026-12-25T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -71,9 +71,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.4,
+    "hours_to_lock": 41.7,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -87,9 +87,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.4,
+    "hours_to_lock": 41.7,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -103,9 +103,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -5.7,
+    "hours_to_lock": -9.4,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -119,9 +119,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.3,
+    "hours_to_lock": 38.6,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -135,9 +135,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
-    "urgency": "URGENT",
-    "hours_to_lock": 1.5,
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
+    "urgency": "LOCKED",
+    "hours_to_lock": -2.1,
     "kickoff_utc": "2026-12-26T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -151,9 +151,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 45.7,
+    "hours_to_lock": 42.0,
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -167,9 +167,9 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 49.6,
+    "hours_to_lock": 46.0,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -183,9 +183,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -5.7,
+    "hours_to_lock": -9.4,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -206,9 +206,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.3,
+    "hours_to_lock": 38.6,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -222,9 +222,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.3,
+    "hours_to_lock": 38.6,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": -3,
     "model_modifier": -0.75,
@@ -246,6 +246,12 @@
         "source": "Atlanta Falcons"
       },
       {
+        "title": "Falcons’ Bijan Robinson misses practice with sore knee, Drake London limited - Yardbarker",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcE1uRC1SaThKXzVlWG5YQlloRFlDNGRPTVl0d1lOX2ktQURkb3VkdTFUYS1zTXJObEloWHFuVmozVnRqc3pvSHFGREhXdDBRbzJSeVhjZllhYnQzUWFONHh4aElWOGM1dFBRdDBZeTNxMllMQkgwUDdmQlkyYjhWVm41dnVYcWZhWXdKRldUN19vdmYyVjBRWWFSRVpkakF5cHRJZjZFSlBNSnNMOElhQUtjZnFvWjhDOWJ5T0txaFB0dEV2T0pZRkpUM0s?oc=5",
+        "published": "2026-12-25T16:37:43+00:00",
+        "source": "Yardbarker"
+      },
+      {
         "title": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0g5aFZZQVRia0pWT1o2Vng0dkQxRWtMekJNa1ZpbXB2NnhRancxVHZpTy04ZWxwN1g4Z05XSkRVZDlNcV9JY2d0U2lOWTQ0T3ZacU1vTGpiS3hlUEE1cFZKWW5CN05iUnVadERHSlhqNzVVcWswbUF4QnRFVHFqNnNNTHhyYmtDUjNVZGpvS1Y?oc=5",
         "published": "2026-12-25T13:54:33+00:00",
@@ -262,12 +268,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWdKZUMwWk1ZRS1qYlZpWGlodDg2SG5ycElSZklqLU9BTDJyTmpKalZIQ2xWR19hQTRDMFEtWXhROFBiRWVvQ3k4S3BISXBkcXZQcWRBZl9mQWtpODBmWkszS0VPMkFjX2dlWUFmWlhUNUhyQTVwa0JIMmZhQ09wYWc2aDdxeDVuQWZaMw?oc=5",
         "published": "2026-12-24T19:40:45+00:00",
         "source": "AOL.co.uk"
-      },
-      {
-        "title": "Drake London limited in practice on Thursday - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUFLUnF3MWo1NTJLckRnclM0emYwdHVpQm1LbGdhT0R1UUJMZWdiRmEya2xmSjV6ZldYSUV4dnFJdE1ZX3R0TlpoYUJBbVpkUmpxQUMwZEo5bkdsR1pYZ3NvOEdTbjI5R0gzelpiQVN1LWR3Qms1bEFPRVM5VlQ2YVNzWjk4R3JXdmNFQXFSWQ?oc=5",
-        "published": "2026-12-24T18:32:38+00:00",
-        "source": "Yahoo"
       }
     ],
     "reason": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers - Atlanta Falcons"
@@ -275,9 +275,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.3,
+    "hours_to_lock": 38.6,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -291,9 +291,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
-    "urgency": "MONITOR",
-    "hours_to_lock": 25.3,
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
+    "urgency": "TODAY",
+    "hours_to_lock": 21.6,
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -307,9 +307,9 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-25T23:42:39.271397+00:00",
+    "generated_at": "2026-12-26T03:22:35.866587+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 42.3,
+    "hours_to_lock": 38.6,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
