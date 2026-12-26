@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:25:35.687572+00:00",
+  "generated_at": "2026-12-26T16:32:10.708310+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,19 +21,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5456,
-      "drops_24h": 18296,
+      "adds_24h": 5112,
+      "drops_24h": 17208,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
         "time": "13:00",
         "home": "NYJ",
         "away": "NE",
-        "spread": 3.0,
-        "total": 41.5,
+        "spread": 2.5,
+        "total": 40.5,
         "opponent": "NYJ",
         "home_game": false,
-        "implied_team_points": 22.2
+        "implied_team_points": 21.5
       }
     },
     {
@@ -54,7 +54,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 86643,
+      "adds_24h": 91875,
       "drops_24h": 0,
       "next_game": {
         "week": 16,
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 25146,
-      "drops_24h": 33201,
+      "adds_24h": 22986,
+      "drops_24h": 29565,
       "next_game": null
     },
     {
@@ -117,11 +117,11 @@
         "time": "16:30",
         "home": "IND",
         "away": "CIN",
-        "spread": -8.5,
-        "total": 53.5,
+        "spread": -9.5,
+        "total": 54.5,
         "opponent": "CIN",
         "home_game": true,
-        "implied_team_points": 31.0
+        "implied_team_points": 32.0
       }
     }
   ],
