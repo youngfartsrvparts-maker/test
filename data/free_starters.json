@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:22:37.651572+00:00",
+  "generated_at": "2026-12-26T10:25:35.687572+00:00",
   "league_id": "1388315713940262912",
-  "count": 3,
+  "count": 4,
   "players": [
     {
       "player_id": "8121",
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5864,
-      "drops_24h": 19328,
+      "adds_24h": 5456,
+      "drops_24h": 18296,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -33,6 +33,39 @@
         "total": 41.5,
         "opponent": "NYJ",
         "home_game": false,
+        "implied_team_points": 22.2
+      }
+    },
+    {
+      "player_id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": 4.24,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 86643,
+      "drops_24h": 0,
+      "next_game": {
+        "week": 16,
+        "date": "2026-12-27",
+        "time": "13:00",
+        "home": "ATL",
+        "away": "TB",
+        "spread": -3.0,
+        "total": 41.5,
+        "opponent": "TB",
+        "home_game": true,
         "implied_team_points": 22.2
       }
     },
@@ -54,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 28359,
-      "drops_24h": 37377,
+      "adds_24h": 25146,
+      "drops_24h": 33201,
       "next_game": null
     },
     {
