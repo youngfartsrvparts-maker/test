@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:27:20.897114+00:00",
+  "generated_at": "2026-12-27T03:28:32.414466+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 4648,
-      "drops_24h": 16104,
+      "adds_24h": 0,
+      "drops_24h": 10288,
       "next_game": {
         "week": 16,
         "date": "2026-12-27",
@@ -54,7 +54,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 100527,
+      "adds_24h": 45804,
       "drops_24h": 0,
       "next_game": {
         "week": 16,
@@ -62,11 +62,11 @@
         "time": "13:00",
         "home": "ATL",
         "away": "TB",
-        "spread": -3.0,
-        "total": 41.5,
+        "spread": -3.5,
+        "total": 40.5,
         "opponent": "TB",
         "home_game": true,
-        "implied_team_points": 22.2
+        "implied_team_points": 22.0
       }
     },
     {
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 19512,
-      "drops_24h": 21825,
+      "adds_24h": 4203,
+      "drops_24h": 0,
       "next_game": null
     },
     {
