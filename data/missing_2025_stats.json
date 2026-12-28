@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T08:29:55.457361+00:00",
+  "generated_at": "2026-12-28T19:20:13.479394+00:00",
   "season": "2025",
-  "missing_count": 750,
+  "missing_count": 751,
   "players": [
     {
       "player_id": "11533",
@@ -379,6 +379,15 @@
       "team": "NE",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "7049",
+      "name": "Jauan Jennings",
+      "pos": "WR",
+      "team": "WAS",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2020",
       "reason": "no nflverse 2025 weekly match"
     },
     {
