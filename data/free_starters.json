@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:32:17.944806+00:00",
+  "generated_at": "2026-12-29T09:59:39.433178+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -22,18 +22,18 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 6144,
+      "drops_24h": 8384,
       "next_game": {
-        "week": 16,
-        "date": "2026-12-27",
-        "time": "13:00",
-        "home": "NYJ",
-        "away": "NE",
-        "spread": 2.5,
-        "total": 41.5,
-        "opponent": "NYJ",
-        "home_game": false,
-        "implied_team_points": 22.0
+        "week": 17,
+        "date": "2027-01-03",
+        "time": "20:20",
+        "home": "NE",
+        "away": "DEN",
+        "spread": -3.0,
+        "total": 38.5,
+        "opponent": "DEN",
+        "home_game": true,
+        "implied_team_points": 20.8
       }
     },
     {
@@ -54,19 +54,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 3264,
+      "adds_24h": 4164,
       "drops_24h": 0,
       "next_game": {
-        "week": 16,
-        "date": "2026-12-27",
+        "week": 17,
+        "date": "2027-01-03",
         "time": "13:00",
         "home": "ATL",
-        "away": "TB",
+        "away": "NO",
         "spread": -3.0,
-        "total": 40.5,
-        "opponent": "TB",
+        "total": 44.5,
+        "opponent": "NO",
         "home_game": true,
-        "implied_team_points": 21.8
+        "implied_team_points": 23.8
       }
     },
     {
@@ -87,8 +87,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7236,
-      "drops_24h": 2637,
+      "adds_24h": 34380,
+      "drops_24h": 0,
       "next_game": null
     },
     {
@@ -112,16 +112,16 @@
       "adds_24h": 0,
       "drops_24h": 0,
       "next_game": {
-        "week": 16,
-        "date": "2026-12-26",
-        "time": "16:30",
-        "home": "IND",
-        "away": "CIN",
-        "spread": -9.5,
-        "total": 53.5,
-        "opponent": "CIN",
-        "home_game": true,
-        "implied_team_points": 31.5
+        "week": 17,
+        "date": "2027-01-03",
+        "time": "13:00",
+        "home": "CLE",
+        "away": "IND",
+        "spread": 4.5,
+        "total": 40.5,
+        "opponent": "CLE",
+        "home_game": false,
+        "implied_team_points": 22.5
       }
     }
   ],
