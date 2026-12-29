@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:46:14.260810+00:00",
+  "generated_at": "2026-12-29T22:56:38.148977+00:00",
   "season": "2025",
   "missing_count": 751,
   "players": [
@@ -632,15 +632,6 @@
       "sleeper_gsis_id": "00-0031744",
       "rookie_year": null,
       "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "13400",
-      "name": "Justin Joly",
-      "pos": "TE",
-      "team": "MIA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
       "player_id": "11931",
@@ -3271,6 +3262,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "13850",
+      "name": "Octavian Smith Jr.",
+      "pos": "WR",
+      "team": "BAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
       "player_id": "13825",
       "name": "Malik McClain",
       "pos": "WR",
@@ -3491,15 +3491,6 @@
       "name": "Seydou Traore",
       "pos": "TE",
       "team": "MIA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
-      "player_id": "13904",
-      "name": "Jacob De Jesus",
-      "pos": "WR",
-      "team": "SEA",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -4411,15 +4402,6 @@
       "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "11186",
-      "name": "Carlos Washington Jr.",
-      "pos": "RB",
-      "team": "MIA",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -5980,6 +5962,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "12975",
+      "name": "JJ Galbreath",
+      "pos": "TE",
+      "team": "PIT",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "8214",
       "name": "Cole Turner",
       "pos": "TE",
@@ -6094,6 +6085,15 @@
       "team": "LAC",
       "sleeper_gsis_id": null,
       "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "7943",
+      "name": "Zach Davidson",
+      "pos": "TE",
+      "team": "BUF",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2021",
       "reason": "no nflverse 2025 weekly match"
     },
     {

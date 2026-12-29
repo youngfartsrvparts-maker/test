@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 99.7,
+    "hours_to_lock": 94.6,
     "kickoff_utc": "2027-01-02T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 127.6,
+    "hours_to_lock": 122.4,
     "kickoff_utc": "2027-01-04T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -34,9 +34,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,9 +50,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -66,9 +66,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 123.6,
+    "hours_to_lock": 118.5,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -82,9 +82,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -98,9 +98,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -114,9 +114,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 123.6,
+    "hours_to_lock": 118.5,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -137,13 +137,13 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
-    "confidence": 79,
+    "confidence": 86,
     "label": "Some availability risk",
     "injury": "Questionable",
     "practice": null,
@@ -159,6 +159,12 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkg5eFJJanFxVkJubjZwSzNCTHg2Sl9IQnRDM0ZOUk9VVGZueTJFeEUxakcwMHlHajR0Z0c4QkwxZi1LTGtoQVlpME9NRXJ3ekgwMHZKVjR5UnlhVk14TkRnV2M1b1ZvNGtlckVKS2RKZEhlMXBXMFhLeVB3eGpNekJQbDJlMTdJVWxRX1QzQV9kbVQyWkZ3b3FrU1FHM1hDZWdId1VfUF94Zm5pZzNCWU4yeHlDUQ?oc=5",
         "published": "2026-12-28T05:43:00+00:00",
         "source": "USA Today"
+      },
+      {
+        "title": "CeeDee Lamb Injury Update: Latest News on Cowboys WR's Status in Week 16 Game - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXEzNU1kbjkyVTBvdlFzMXh0cXlEZWpYRWV0VExKY0s2NVdwQ0RMa2EwSWViTjZpUlFvLVZMYV91ODE3WEUxbWJCMkJDbVNndUwzaVh2VTdOZ01jOFNoLVVMQzdEbWFqNWFCQ01seFhEN203UG1jdm1nOHJnZEVlckRCUTRVM0JuNEFKVi1hRFRaNmhRT1FmVnZR?oc=5",
+        "published": "2026-12-28T05:27:10+00:00",
+        "source": "Sports Illustrated"
       }
     ],
     "reason": "Sleeper injury/practice status is the main signal."
@@ -166,32 +172,25 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 123.6,
+    "hours_to_lock": 118.5,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "Bears depth chart: Caleb Williams, D'Andre Swift lead 11-3 Chicago starters as full Week 16 order revealed - www.mcgoo.com.au",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFR3WGNVOEl2NWM4eUR3amhuOEJxRllZbzhmaFBISDFaaTFYWGhwZ204b09ldWJwLUZyQU8weE1mUTJWVDFsVFdzeExOeXQtc0lvQmhZVjhuWnpJZlJ5YV9xRVJleVk5bU1TNmh3Rk8ydWxhV01fTjdlM04zbFlJdGw2Z2JTV2NRVDM5WlVRcUxjZHozeUo5YXh4ODVKVGZHQTdETThHN1RRcUdhTHI3WnA5Ny1MZ2ZaelpvaUc5WXE3ZHI1MndZSw?oc=5",
-        "published": "2026-12-25T18:53:34+00:00",
-        "source": "www.mcgoo.com.au"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -205,38 +204,25 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 79,
+    "confidence": 65,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
-    "headlines": [
-      {
-        "title": "Drake London Injury Update Impacts Falcons’ WR Depth Chart - Heavy.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2c2VG15a19MaWpRc2UyaGx6QnpUR0VPTEkweG85eWRtWHpwRmh3Z01PeGlmZ1huSUhwcm1pSElWOFg2ek1xRndiSjZGQ3V2VXNmSDMyQ0JkV2gtMUkwTTU3Rl90dVVPNnE0NWsycWxMYlU0N1FldHdXdVlJV2Izd0hRYV91eXlwcktJb0hLQkhfV0lzc2JZVkZwSQ?oc=5",
-        "published": "2026-12-25T20:40:55+00:00",
-        "source": "Heavy.com"
-      },
-      {
-        "title": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers - Atlanta Falcons",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkdmc2ROcUlOOEJjZVg3blZONHdhXzluekRxbHNZTElvODZVNkhOVGY4c0Q1OW9kUTZCUHpMMTJadW9lQkoyMzJuYnJ4VjduaVlCcWdJMTlMU1g1UF9JeXJMUUZqc1ZNLXB0M0JUTVFJMWw3V3VtVmxZQzVUYVhsS1N1UDV3NnhRY3R4ckdsUHVlTGNJZ29ZOGl2WWc4dDE2OWc?oc=5",
-        "published": "2026-12-25T20:31:10+00:00",
-        "source": "Atlanta Falcons"
-      }
-    ],
-    "reason": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers - Atlanta Falcons"
+    "headlines": [],
+    "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -250,9 +236,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -266,9 +252,9 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-29T17:46:15.560393+00:00",
+    "generated_at": "2026-12-29T22:56:39.198312+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 120.2,
+    "hours_to_lock": 115.1,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
