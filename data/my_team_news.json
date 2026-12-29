@@ -2,56 +2,25 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -18.0,
+    "hours_to_lock": -25.2,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
-    "score": -2,
-    "model_modifier": -0.5,
-    "confidence": 80,
-    "label": "Some availability risk",
+    "score": 0,
+    "model_modifier": 0.0,
+    "confidence": 45,
+    "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "Limited practice for Bhayshul Tuten Thursday - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHpNS1pXWE9tdUFMdm85T19sczdIQ2RBYmFiX3dKM2RnMVJndU5FcWE5Z21CdDRFVENtWWp0R1NiZkxZcnJ5VEQyVkQ3akxyMDRUWHZvWGVVSVdrbmo1RWxvNXpJMW84LXJqaTNjczh2QUZoTTlDVmpOLUxzaW45Y0dpUzllQVV2QmFNZF84N2FXWm04Y2Q2Mw?oc=5",
-        "published": "2026-12-25T01:32:00+00:00",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Limited practice for Bhayshul Tuten Thursday - AOL.ca",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1VZcDZtM0YwRGtRazd6SVY2eVdMb1QyVmVZYm0zYUh3WVpFN2R3NHB3TG5GUk9zTzluclc2NXIwVlJ5Qnl0QVZUek4zX211UFNNNEJRb25uRXc5Sl90VU1RTURaaHhFOFpscFh3SXVlU1NQaTE4Yi00VktmVDZqT0d6MHBzUGpLUGk0?oc=5",
-        "published": "2026-12-25T01:32:00+00:00",
-        "source": "AOL.ca"
-      },
-      {
-        "title": "Bhayshul Tuten Remains limited at practice Thursday - Fantasy Footballers Podcast",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDNRUUZqR0M3RmtqemZNLUtLWlFCelkwMXJTX3pQekw0TnF2RzZnbVp5bEk3cDlEY3BiWThrS3ZkM25Xc0hGem44aTNvM2x6X0tPWUFxOUZ4TEVRUGE1V3VSSjByT2FEdlF6ZjRNTlhJY1Z0Sm1ybEIybkVSWFZuQWJTWUhKZ2xWeEY2M0Y5N2tfOFM1R2ZhS3loZURpaDhNVVN0bQ?oc=5",
-        "published": "2026-12-24T21:54:42+00:00",
-        "source": "Fantasy Footballers Podcast"
-      },
-      {
-        "title": "Jaguars' Bhayshul Tuten: Remains limited at practice Thursday - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHNVTi00eDJNV2dIUWcwTExnVmFQc2dsQ3BZaWhGblhheW9VZEJKeDUzS0dNMkdJVW5xUXJNcElFcXlPdzBFajNyN2YyU0ZYMkM4RTJnZDFhc0d0enV4QUZWRVpkN2Q0SUJqZG4xZ2dqemdnVVdrS3pxdDdkRUo3UGk1N1MwVktMXzdLVnZ1RlF6MlhjVWU5cnI3QWhZcHZObGNLVDFndG1NVVYt?oc=5",
-        "published": "2026-12-24T21:37:24+00:00",
-        "source": "CBS Sports"
-      },
-      {
-        "title": "Bhayshul Tuten Injury: Remains limited at practice Thursday - RotoWire",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUW9TTklZQ3R5cUdoUWF5eWo4ME5mY2VpWUt3dmRHMVJKcTlVOGhyYWROWEI5dWxfYWM2NmFESlNBSXFDMmF4a2k5b3Y2LVNMWUtxVzk3MndPcDE1MFJRNWgxVEhtUGpURmdxRUhuZm16Vk9DTng0OVpjTmVlOWhRLU5FZ3A5czJiSkxmNEZvSTFmMWx0Z3k5UHJCVVpReHpaODZXNlRxUnBqaXU2blE?oc=5",
-        "published": "2026-12-24T21:37:24+00:00",
-        "source": "RotoWire"
-      }
-    ],
-    "reason": "Limited practice for Bhayshul Tuten Thursday - Yahoo Sports"
+    "headlines": [],
+    "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -69.8,
+    "hours_to_lock": -77.0,
     "kickoff_utc": "2026-12-25T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -65,9 +34,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -22.3,
+    "hours_to_lock": -29.5,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -81,9 +50,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -22.3,
+    "hours_to_lock": -29.5,
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -97,9 +66,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -73.3,
+    "hours_to_lock": -80.5,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -113,9 +82,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -32.5,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -129,9 +98,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -66.1,
+    "hours_to_lock": -73.3,
     "kickoff_utc": "2026-12-26T01:15:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -145,38 +114,25 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -21.9,
+    "hours_to_lock": -29.1,
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 59,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
-        "published": "2026-12-28T00:31:25+00:00",
-        "source": "49ers Webzone"
-      },
-      {
-        "title": "49ers’ George Kittle on Mike Evans injury: ‘Fractured ribs suck’ - 49ers Webzone",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkxaUDVKVkZrLWtHQ2hSTlNsRFllUHUxdGJNYkc2ZjluN0JlZTVRempNWnlJZUhlOW56STZtRHhZcHNkRUliUXN2S3F2YlZOdnFRQVYydm9UcEoyRTk3N0Iwa1hDaG1PVy1QVF9RVmZiSDBaV3UtZ19tZ0JhNUtNbnQ5cVd1TTRsSmc?oc=5",
-        "published": "2026-12-26T23:17:24+00:00",
-        "source": "49ers Webzone"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -18.0,
+    "hours_to_lock": -25.2,
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -203,9 +159,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -73.3,
+    "hours_to_lock": -80.5,
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -226,9 +182,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -32.5,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -242,13 +198,13 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -32.5,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 95,
+    "confidence": 93,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
@@ -276,12 +232,6 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0g5aFZZQVRia0pWT1o2Vng0dkQxRWtMekJNa1ZpbXB2NnhRancxVHZpTy04ZWxwN1g4Z05XSkRVZDlNcV9JY2d0U2lOWTQ0T3ZacU1vTGpiS3hlUEE1cFZKWW5CN05iUnVadERHSlhqNzVVcWswbUF4QnRFVHFqNnNNTHhyYmtDUjNVZGpvS1Y?oc=5",
         "published": "2026-12-25T13:54:33+00:00",
         "source": "Yahoo Sports"
-      },
-      {
-        "title": "Drake London Stays limited at practice - Fantasy Footballers Podcast",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzRPc2g2VlBKMC15bEx3MFBXREgxU0FJNW9fQlkyazhZX29GMU5hRUQ1Q2pUZmVGbUl6czI0OEdZZHFCczF3U09qU0ZRa0N1eHcwcnloR1JWaEpaU282SXRyNG5DdFhZdk1KdndoOVc4bkNzbE9jelFxdWw3Uk9JQWlZZEpvU1Z3Ung2dEE5ZUY2Tlk?oc=5",
-        "published": "2026-12-24T23:30:49+00:00",
-        "source": "Fantasy Footballers Podcast"
       }
     ],
     "reason": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers - Atlanta Falcons"
@@ -289,9 +239,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -32.5,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -305,9 +255,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -42.3,
+    "hours_to_lock": -49.5,
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -321,24 +271,17 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-28T19:20:14.681459+00:00",
+    "generated_at": "2026-12-29T02:32:15.569557+00:00",
     "urgency": "LOCKED",
-    "hours_to_lock": -25.3,
+    "hours_to_lock": -32.5,
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 52,
+    "confidence": 45,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [
-      {
-        "title": "New Orleans Saints 2026 NFL Depth Chart - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MHFtdHNRdzR1ZktTcklZYXJPTEROZnRNd2V1RmplNHBEeFVNSHhKSHFsdHEzZHNtaGI2OWxQbnZyU2tpclJyNTBzVDdLdzVJRHhXNzh3NVdRRk83dGVyblN5U0lIMThzS05BSG5DOHprQ1IzMEE?oc=5",
-        "published": "2026-12-25T00:48:14+00:00",
-        "source": "ESPN"
-      }
-    ],
+    "headlines": [],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   }
 ]
