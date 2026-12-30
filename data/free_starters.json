@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-30T03:12:52.296723+00:00",
+  "generated_at": "2026-12-30T10:42:38.972960+00:00",
   "league_id": "1388315713940262912",
-  "count": 3,
+  "count": 4,
   "players": [
+    {
+      "player_id": "9225",
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "team": "PHI",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": 6.69,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 29204,
+      "drops_24h": 121835,
+      "next_game": {
+        "week": 17,
+        "date": "2027-01-03",
+        "time": "16:25",
+        "home": "SF",
+        "away": "PHI",
+        "spread": 16.5,
+        "total": 40.5,
+        "opponent": "SF",
+        "home_game": false,
+        "implied_team_points": 28.5
+      }
+    },
     {
       "player_id": "8121",
       "name": "Romeo Doubs",
@@ -22,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 19960,
+      "drops_24h": 21824,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -54,7 +87,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 11214,
+      "adds_24h": 12397,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -87,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 220140,
+      "adds_24h": 280008,
       "drops_24h": 0,
       "next_game": null
     }
