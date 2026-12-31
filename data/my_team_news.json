@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 57.7,
+    "hours_to_lock": 50.5,
     "kickoff_utc": "2027-01-02T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 85.6,
+    "hours_to_lock": 78.3,
     "kickoff_utc": "2027-01-04T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -34,9 +34,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,9 +50,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -66,9 +66,9 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 81.7,
+    "hours_to_lock": 74.4,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
@@ -82,9 +82,9 @@
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -98,9 +98,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -114,25 +114,32 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 81.7,
+    "hours_to_lock": 74.4,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "49ers vs. Rams final injury report: George Kittle, Nick Bosa appear good to go - 49ers Webzone",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGkzOXJYZFpuaGY3LUZlVWcyUWxFUzhyc1lORU5ITmZsS1E1U2tZR29Mcjk5TjVZUmlrZDJDSmctelI5MmMtaWFBT3BVSkh0dEdtTTJVMmZudUkwWWVmeHZTVExzSVFndDdTRE1oN3VQLTVEb0Z2Yng4VVNRYk1ObHBtUnVEbVVXZmNVSWRpQVc?oc=5",
+        "published": "2026-12-31T11:53:16+00:00",
+        "source": "49ers Webzone"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   },
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -166,10 +173,10 @@
         "source": "Sports Illustrated"
       },
       {
-        "title": "Jerry Jones’ latest injury update on Cowboys star CeeDee Lamb catches attention of NY Giants’ John Harbaugh - Bolavip US",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWoyN3FlRkhvSVB3U05HeE5RMUVZTlJmZlh0X0RRMG9NVjFRckVzLUJJRVgySmdmd0JOazZORGxkVU1nYlFycC1jZGZmdFlmTUJRTVB6ME0yTWZIb296RWhyNTVpU1h0NWxmMzlyLW9SRDBUams5NmF4Vm9UZm9Bc0Z5a0pzRllpX2pGdlZJTXB3cm5WNUhQOGllanBPdUxQNG1FeDVtSU0wVk9ZZVE0Qm1CWVo2VjhzWUdfY2lyVUlMMm91YmZsZENEakbSAdIBQVVfeXFMTm0wZEhXd0s4ZGE3NURnM1NMQjdqRzhfSGF4SnJwZTNzejVmbW9ZQ1lQU3pybXNRNloxSmtRZnNwZ2hjWE1XTTNvU3ozQlJWdFIxYm9ZS3BPS0lZSWxPbUtRS1paM0pkUXU1NS02dnlIc3AtU2tDZmhyZkZBWkU2cDlWMWhhN2pkVXdfeWEyRks5NTg4bFlMd0o4QWVZRXpDWGdMMTBkaDZuU3c3UFZXd3pZRi1sellzYU5hTGQ2UDlNY2JyT0NrRFJ5ZjYwZUxRaFR3?oc=5",
-        "published": "2026-12-30T15:40:33+00:00",
-        "source": "Bolavip US"
+        "title": "Cowboys update on CeeDee Lamb is concerning sign for Week 17 status - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTE10UUhXdG1nZGpHUW5qVjBxNEMxQm5hczNnWVNjcW5Eb3JCU2FVX1l1cm83M3ZNVmV0SG5YMkJFUjNVczh5dU93Y05nMldJVlQ5UklSNzcwZ1hCclhINnJ2aHdzTHloR1I2cEg1M1NXS1hKQ01fTWR4RG56Rk9CbVEtTWdJNEg3LVkzRTk3N3FkZw?oc=5",
+        "published": "2026-12-30T18:38:22+00:00",
+        "source": "Yahoo Sports"
       },
       {
         "title": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Jahmyr Gibbs and more players for fantasy football championship week - Yahoo Sports",
@@ -183,9 +190,9 @@
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 81.7,
+    "hours_to_lock": 74.4,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -199,9 +206,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -215,9 +222,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": -2,
     "model_modifier": -0.5,
@@ -256,9 +263,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -272,9 +279,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -288,17 +295,24 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2026-12-31T11:45:01.239114+00:00",
+    "generated_at": "2026-12-31T19:02:58.067780+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 78.2,
+    "hours_to_lock": 71.0,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
-    "confidence": 45,
+    "confidence": 52,
     "label": "No material negative news found",
     "injury": null,
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Falcons depth chart for Week 17 game vs. New Orleans Saints - Falcons Wire",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVNzMU1KaGVQZ3g5V2dUdEdDWEltU0hTZ3FZTHFmSjFUbi10ci1yNmRtZTlFeXphemdxc0VGUWNFb25LN0xuRUdzdjN6cE0yQ3ZTU3VueURqcHNPSHNJUTRCZXpNbmxOU1I3ZVI1eUhrZGZQUy1ZYmNjZ1ZxZG8yT1pPOTFpbER3LURYUFFRUDBHUmN1S2d6bWR0TXFSMkhscUROa0k3SlJ6TkRhc2tKWQ?oc=5",
+        "published": "2026-12-31T13:01:00+00:00",
+        "source": "Falcons Wire"
+      }
+    ],
     "reason": "No material roster-specific risk headline found in the last 3 days."
   }
 ]

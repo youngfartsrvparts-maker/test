@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:45:03.431303+00:00",
+  "generated_at": "2026-12-31T19:03:00.357896+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 17801,
-      "drops_24h": 94185,
+      "adds_24h": 12411,
+      "drops_24h": 60228,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 18680,
+      "drops_24h": 13376,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -87,7 +87,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 7371,
+      "adds_24h": 5775,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -95,11 +95,11 @@
         "time": "13:00",
         "home": "CLE",
         "away": "IND",
-        "spread": 6.0,
+        "spread": 6.5,
         "total": 41.5,
         "opponent": "CLE",
         "home_game": false,
-        "implied_team_points": 23.8
+        "implied_team_points": 24.0
       }
     },
     {
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 240066,
+      "adds_24h": 180441,
       "drops_24h": 0,
       "next_game": null
     }
