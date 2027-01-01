@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T19:02:56.979318+00:00",
+  "generated_at": "2027-01-01T00:25:46.513212+00:00",
   "season": "2025",
-  "missing_count": 753,
+  "missing_count": 755,
   "players": [
     {
       "player_id": "11533",
@@ -299,6 +299,15 @@
       "sleeper_gsis_id": null,
       "rookie_year": "2024",
       "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "13898",
+      "name": "Corey Rucker",
+      "pos": "WR",
+      "team": "PHI",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
     },
     {
       "player_id": "12925",
@@ -919,6 +928,15 @@
       "team": "CAR",
       "sleeper_gsis_id": null,
       "rookie_year": "2022",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
+      "player_id": "9483",
+      "name": "Zack Kuntz",
+      "pos": "TE",
+      "team": "DAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2023",
       "reason": "no nflverse 2025 weekly match"
     },
     {
@@ -2281,6 +2299,15 @@
       "reason": "no nflverse 2025 weekly match"
     },
     {
+      "player_id": "12909",
+      "name": "Eli Pancol",
+      "pos": "WR",
+      "team": "DAL",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2025",
+      "reason": "no nflverse 2025 weekly match"
+    },
+    {
       "player_id": "13335",
       "name": "Cole Payton",
       "pos": "QB",
@@ -2690,15 +2717,6 @@
       "name": "Roman Hemby",
       "pos": "RB",
       "team": "LV",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2026",
-      "reason": "2026 rookie — correctly has no 2025 NFL stats"
-    },
-    {
-      "player_id": "13356",
-      "name": "Trebor Peña",
-      "pos": "WR",
-      "team": "JAX",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -3454,7 +3472,7 @@
       "player_id": "13313",
       "name": "Emmanuel Henderson Jr.",
       "pos": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -3482,6 +3500,15 @@
       "name": "Seydou Traore",
       "pos": "TE",
       "team": "MIA",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13904",
+      "name": "Jacob De Jesus",
+      "pos": "WR",
+      "team": "SEA",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"
@@ -5806,15 +5833,6 @@
       "team": "MIA",
       "sleeper_gsis_id": null,
       "rookie_year": "2020",
-      "reason": "no nflverse 2025 weekly match"
-    },
-    {
-      "player_id": "8756",
-      "name": "Brandon Johnson",
-      "pos": "WR",
-      "team": "PIT",
-      "sleeper_gsis_id": null,
-      "rookie_year": "2022",
       "reason": "no nflverse 2025 weekly match"
     },
     {
