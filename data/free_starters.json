@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:24:00.737246+00:00",
+  "generated_at": "2027-01-01T15:56:49.548438+00:00",
   "league_id": "1388315713940262912",
   "count": 4,
   "players": [
@@ -21,8 +21,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 15099,
-      "drops_24h": 85799,
+      "adds_24h": 14056,
+      "drops_24h": 82593,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -55,7 +55,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 14040,
+      "drops_24h": 13312,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -87,7 +87,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5061,
+      "adds_24h": 4410,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -120,8 +120,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 115875,
-      "drops_24h": 20772,
+      "adds_24h": 94905,
+      "drops_24h": 21357,
       "next_game": null
     }
   ],
