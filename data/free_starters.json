@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:20:20.512251+00:00",
+  "generated_at": "2027-01-02T09:25:48.857138+00:00",
   "league_id": "1388315713940262912",
   "count": 6,
   "players": [
@@ -21,7 +21,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 757246,
+      "adds_24h": 375312,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -29,11 +29,11 @@
         "time": "16:25",
         "home": "SF",
         "away": "PHI",
-        "spread": 16.5,
+        "spread": 15.5,
         "total": 38.5,
         "opponent": "PHI",
         "home_game": true,
-        "implied_team_points": 11.0
+        "implied_team_points": 11.5
       }
     },
     {
@@ -54,19 +54,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 12103,
-      "drops_24h": 45808,
+      "adds_24h": 10738,
+      "drops_24h": 32025,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
         "time": "16:25",
         "home": "SF",
         "away": "PHI",
-        "spread": 16.5,
+        "spread": 15.5,
         "total": 38.5,
         "opponent": "SF",
         "home_game": false,
-        "implied_team_points": 27.5
+        "implied_team_points": 27.0
       }
     },
     {
@@ -88,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 9224,
+      "drops_24h": 6704,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -120,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5474,
+      "adds_24h": 6279,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -153,8 +153,8 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 82809,
-      "drops_24h": 14391,
+      "adds_24h": 74898,
+      "drops_24h": 10503,
       "next_game": null
     },
     {
@@ -175,7 +175,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 6624,
+      "adds_24h": 7292,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -183,11 +183,11 @@
         "time": "16:25",
         "home": "SF",
         "away": "PHI",
-        "spread": 16.5,
+        "spread": 15.5,
         "total": 38.5,
         "opponent": "SF",
         "home_game": false,
-        "implied_team_points": 27.5
+        "implied_team_points": 27.0
       }
     }
   ],

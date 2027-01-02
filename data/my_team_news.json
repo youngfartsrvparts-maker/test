@@ -2,9 +2,9 @@
   {
     "player_id": "12490",
     "name": "Bhayshul Tuten",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "TODAY",
-    "hours_to_lock": 19.2,
+    "hours_to_lock": 12.1,
     "kickoff_utc": "2027-01-02T21:30:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -18,9 +18,9 @@
   {
     "player_id": "12492",
     "name": "Pat Bryant",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 47.0,
+    "hours_to_lock": 39.9,
     "kickoff_utc": "2027-01-04T01:20:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -34,9 +34,9 @@
   {
     "player_id": "12499",
     "name": "Elic Ayomanor",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -50,9 +50,9 @@
   {
     "player_id": "12522",
     "name": "Cam Ward",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -66,25 +66,32 @@
   {
     "player_id": "12534",
     "name": "Kyle Monangai",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 43.1,
+    "hours_to_lock": 36.0,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": -5,
     "model_modifier": -1.25,
-    "confidence": 65,
+    "confidence": 72,
     "label": "Negative availability signal",
     "injury": "Out",
     "practice": null,
-    "headlines": [],
+    "headlines": [
+      {
+        "title": "Bears' Friday Injury Report: Kyle Monangai Among 7 Players With Designations - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWEwT0lKblVIekVQN2JsMmpWUk1FMHltd0ZXd1EyaTBJZnhTbE84eEtVWGQ3LUJxWF9seG1aTDJ2cTRtdWN5VE1aZmh6eThISWZCMVZFTHVYVHN3bXJNQWpGUWlnOWdDT0RuZkgzTC1rRGZvRWo1VFJRZksxblV0OW5LVExBQWs4TjkzcTVhZ1VmV1EwUURiR0kwRGZiQQ?oc=5",
+        "published": "2027-01-01T20:07:58+00:00",
+        "source": "Sports Illustrated"
+      }
+    ],
     "reason": "Sleeper injury/practice status is the main signal."
   },
   {
     "player_id": "13320",
     "name": "Zachariah Branch",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -98,9 +105,9 @@
   {
     "player_id": "2747",
     "name": "Jason Myers",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -114,9 +121,9 @@
   {
     "player_id": "4217",
     "name": "George Kittle",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 43.1,
+    "hours_to_lock": 36.0,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -130,22 +137,28 @@
   {
     "player_id": "6786",
     "name": "CeeDee Lamb",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
-    "score": -5,
-    "model_modifier": -1.25,
+    "score": -3,
+    "model_modifier": -0.75,
     "confidence": 95,
     "label": "Negative availability signal",
     "injury": "Doubtful",
     "practice": null,
     "headlines": [
       {
-        "title": "NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go' - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOWmg5Q3Fuek9jeU1ZODVNYXBYUWpvWlFTbk9yOTVWQ0ZvMDVTWXE1S3A1SmR4QlhKZWJpUm5NSjk0OW9UNjU4WFBSOC10cjZPdEhxZHVNTmZOYkhPajc0MHJoOXZ1MlFLbmJzdmhBRG8yckJaQUN2ZGJ1M08xQk13S2tQcVdWWHFuRGhGNzVyemZ3U0ZjSnA4X3BsUHpjQ0g1RHAtRzE1UGo2emNzTlJEMEdMSy16X1NzVHU0VUtqVGw1SVdYTTQwZXFVTHBVSHR4SjhkUVVSWHE4V3I5QkZMZm5oaDU5T0RiTXVOMmVGWVFQSkw2cFpsWUtDdFVUaWNYcTZELVNxU3VObXlQa3JIOUExNU42bDZvU3pTMnhOSHlWUVdGaWxOamtFWkFJeE5iRl94cmxfaFF3NFI5Z2Y4U0hXSFA?oc=5",
-        "published": "2027-01-01T22:48:36+00:00",
+        "title": "NFL Injury Report, Week 17: Latest news, updates as CeeDee Lamb, Christian McCaffrey expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go' despite ankle injury - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOUVhncGZweEJFdWhkUXdKZk1nZklnWWkycUo0Z3pMbGkzVlZOa1U4TUJhb1pzTnlHUzNkS3R5TUcxY0JxdzRwRWxsb3NGR2xpcGVGOFVWRGJmMVhGWFk1YlZEc1Z3eGloM0Vpd2Rmc0MySG44SktGekFXbElpdV9xOGxLUnE4NkdfbmpXTjhqZ0QyZmFXeWxSVV85OExVVTBmZ0gybkFYblJOOHB3UldjOW1hVXlrTWx3R2tESEpmakM1TzBScWx2Y2d6LW5CUTVnRnY2MGxIVVo2R3F4WGFiUUthMkRmYl96T1NKY1ZUandaQnVFcGcxbzFUd0ozUm1wdG1YSjN4Mk14LVFsOTZEa2FGRFZhUUZxS1RFVlhfTDJYVWNiWEVaaDRvTy1ZUkczMzJVUjZUa25xemdNb3JIZE90ajFXVmtzTEIzOHBrdTNiRlk?oc=5",
+        "published": "2027-01-01T21:51:50+00:00",
         "source": "Yahoo Sports"
+      },
+      {
+        "title": "Dallas Cowboys drop injury update on WR CeeDee Lamb ahead of Week 17 matchup versus New York Giants - A to Z Sports",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWdJUV84SVN6TmNIN01NTjA4VWxuUGdJbVBiN0xUZWEyVFR6cy13N08zamo2eEUxYmtJQmdrd3dBTjVEWmJZS05tbUx0M0NzZWpoejJtTUx5OTBQRHFnSmpROERqbGFTSUprcENBalBRbVpOOUlUWW1kcHlFTnhzUW1leW0xNGgyUE5YcW91Y0dZWXdsTVlsUzUzczNUX0tHbTRSVUlpSVJuMWg1dy1kWEtpWWVDdmFrQXI4X043NDJENlB5RGc?oc=5",
+        "published": "2027-01-01T17:18:08+00:00",
+        "source": "A to Z Sports"
       },
       {
         "title": "NFL Week 17 Injury Report: Bijan Robinson Probable for Falcons, CeeDee Lamb Questionable for Cowboys - Lineups",
@@ -170,22 +183,16 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDkyVW1XbU5XTGtMQ1lkcTlSclpNTnlFY0NxZTg5MHlINlVBUzVFZ3dhYkFDOHc4QTk2TUZZUWpKSmVVQ1RaY2lkYm9OU2ZnNFJnZUtMR1RLY3NlelB3aUZkN1Q2OVB6YzlIMWNuVThFS1pQNjRfNmNoZGZ6LUpiVW42NEo3TlpUOUdFaS1wa1RrRGozVUFvcTE3Z1RxbWtHTTJmYnV6TUEzR1VKV0U4VWVvUFd4SXVwNVcwR1RPTUFaSVQzM2JZMUZPYw?oc=5",
         "published": "2026-12-31T01:58:47+00:00",
         "source": "NBC Sports"
-      },
-      {
-        "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmQ1em1GYTJVYWhOUTdCeVpJTDBKUDVxV0FhUHFKdFBwdkhIamxrd1gwcUZIeDlTTzkwTmE2VkJLWHQ4MFhjWDZsQ0h2Rm1PUHg1RmtGbnphc0dOUVktb0Z0VUpKZ2hYWklZN1hZZDRCM3didHhLTFpjaGIxd05FN2RSaXYxRUJyVzczMFhDYTdKQ2RLQkktZWpvUnk?oc=5",
-        "published": "2026-12-31T00:20:32+00:00",
-        "source": "CBS Sports"
       }
     ],
-    "reason": "NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go' - Yahoo Sports"
+    "reason": "NFL Week 17 Injury Report: Bijan Robinson Probable for Falcons, CeeDee Lamb Questionable for Cowboys - Lineups"
   },
   {
     "player_id": "6790",
     "name": "D'Andre Swift",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 43.1,
+    "hours_to_lock": 36.0,
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -199,9 +206,9 @@
   {
     "player_id": "7543",
     "name": "Travis Etienne Jr.",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -215,9 +222,9 @@
   {
     "player_id": "8112",
     "name": "Drake London",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": -1,
     "model_modifier": -0.25,
@@ -235,7 +242,7 @@
       {
         "title": "Falcons-Saints injury report: Latest on Drake London's Week 17 status - Falcons Wire",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWtHZkF6UFhEYUNXSTdYUVlwWnZSNVNuNGhWZVZseUlTQldKeVc2U3pTWWF5LTNYM0h6VWFib3ktVTZ2X3BMT2NxZ3gzbjFBVnpqMGZMeHlXX2M0RXFrU2FEWng5cWd2cU91Wk54RjhwcVg1NkJCYmVoWlVuM1QxbWtHQTdxemhLY2ZHal9DOFJBd3daY2s0SG9SQTZsLXhadUphaWk5dkg2cW5yRFlqZ0lDVGQ3MXM?oc=5",
-        "published": "2026-12-31T22:29:00+00:00",
+        "published": "2026-12-31T21:21:08+00:00",
         "source": "Falcons Wire"
       },
       {
@@ -268,9 +275,9 @@
   {
     "player_id": "8154",
     "name": "Brian Robinson Jr.",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -284,9 +291,9 @@
   {
     "player_id": "9756",
     "name": "Jordan Addison",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
@@ -300,9 +307,9 @@
   {
     "player_id": "NO",
     "name": "New Orleans Saints",
-    "generated_at": "2027-01-02T02:20:18.238593+00:00",
+    "generated_at": "2027-01-02T09:25:46.649533+00:00",
     "urgency": "MONITOR",
-    "hours_to_lock": 39.7,
+    "hours_to_lock": 32.6,
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "score": 0,
     "model_modifier": 0.0,
