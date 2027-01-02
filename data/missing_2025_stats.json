@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T21:55:33.104942+00:00",
+  "generated_at": "2027-01-02T02:20:17.098951+00:00",
   "season": "2025",
-  "missing_count": 755,
+  "missing_count": 756,
   "players": [
     {
       "player_id": "11533",
@@ -2717,6 +2717,15 @@
       "name": "Roman Hemby",
       "pos": "RB",
       "team": "LV",
+      "sleeper_gsis_id": null,
+      "rookie_year": "2026",
+      "reason": "2026 rookie — correctly has no 2025 NFL stats"
+    },
+    {
+      "player_id": "13356",
+      "name": "Trebor Peña",
+      "pos": "WR",
+      "team": "KC",
       "sleeper_gsis_id": null,
       "rookie_year": "2026",
       "reason": "2026 rookie — correctly has no 2025 NFL stats"

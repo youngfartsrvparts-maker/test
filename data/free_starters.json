@@ -1,8 +1,41 @@
 {
-  "generated_at": "2027-01-01T21:55:36.049425+00:00",
+  "generated_at": "2027-01-02T02:20:20.512251+00:00",
   "league_id": "1388315713940262912",
-  "count": 4,
+  "count": 6,
   "players": [
+    {
+      "player_id": "13414",
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "team": "SF",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": "Fresh positive role signal",
+      "role_confidence": 58,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": null,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 757246,
+      "drops_24h": 0,
+      "next_game": {
+        "week": 17,
+        "date": "2027-01-03",
+        "time": "16:25",
+        "home": "SF",
+        "away": "PHI",
+        "spread": 16.5,
+        "total": 38.5,
+        "opponent": "PHI",
+        "home_game": true,
+        "implied_team_points": 11.0
+      }
+    },
     {
       "player_id": "9225",
       "name": "Tank Bigsby",
@@ -21,19 +54,19 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 14588,
-      "drops_24h": 80171,
+      "adds_24h": 12103,
+      "drops_24h": 45808,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
         "time": "16:25",
         "home": "SF",
         "away": "PHI",
-        "spread": 15.5,
+        "spread": 16.5,
         "total": 38.5,
         "opponent": "SF",
         "home_game": false,
-        "implied_team_points": 27.0
+        "implied_team_points": 27.5
       }
     },
     {
@@ -55,7 +88,7 @@
       "targets_pg": null,
       "carries_pg": null,
       "adds_24h": 0,
-      "drops_24h": 12904,
+      "drops_24h": 9224,
       "next_game": {
         "week": 17,
         "date": "2027-01-03",
@@ -87,7 +120,7 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 5005,
+      "adds_24h": 5474,
       "drops_24h": 0,
       "next_game": {
         "week": 17,
@@ -120,9 +153,42 @@
       "ceiling_2025": null,
       "targets_pg": null,
       "carries_pg": null,
-      "adds_24h": 90981,
-      "drops_24h": 22869,
+      "adds_24h": 82809,
+      "drops_24h": 14391,
       "next_game": null
+    },
+    {
+      "player_id": "13294",
+      "name": "Makai Lemon",
+      "pos": "WR",
+      "team": "PHI",
+      "depth": 1,
+      "injury": null,
+      "status": "Active",
+      "role": null,
+      "role_confidence": null,
+      "why_flagged": [
+        "Sleeper depth order 1"
+      ],
+      "ppg_2025": null,
+      "floor_2025": null,
+      "ceiling_2025": null,
+      "targets_pg": null,
+      "carries_pg": null,
+      "adds_24h": 6624,
+      "drops_24h": 0,
+      "next_game": {
+        "week": 17,
+        "date": "2027-01-03",
+        "time": "16:25",
+        "home": "SF",
+        "away": "PHI",
+        "spread": 16.5,
+        "total": 38.5,
+        "opponent": "SF",
+        "home_game": false,
+        "implied_team_points": 27.5
+      }
     }
   ],
   "policy": "Free means not rostered by any team in this Sleeper league. Starter flag requires Sleeper depth order 1 or an active lead/starter role signal; external verification is still recommended before acting."
